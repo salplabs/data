@@ -3,7 +3,7 @@
 		"attachable": ["animationIdentifier", "animationReference", "geometryIdentifier", "locator", "particleReference", "soundEffectReference"],
 		"clientEntity": ["animationIdentifier", "animationReference", "geometryIdentifier", "locator", "particleReference", "soundEffectReference"],
 		"entity": ["componentGroup", "event"],
-		"geometry": ["bone", "locator"]
+		"geometry": ["bone", "locator", "parentIdentifier"]
 	},
 	"lists": {
 		"biomeTagEnum.json": {"from": ["biome.tags"]},

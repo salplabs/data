@@ -11,8 +11,29 @@
 		"cacheKey": "identifier",
 		"path": "$",
 		"filter": [
+			"debug",
 			"format_version",
 			"minecraft:geometry"
+		],
+		"transform": [
+			{
+				"op": "truncateAt",
+				"value": ":"
+			}
+		]
+	},
+	{
+		"cacheKey": "parentIdentifier",
+		"path": "$",
+		"filter": [
+			"format_version",
+			"minecraft:geometry"
+		],
+		"transform": [
+			{
+				"op": "textAfter",
+				"value": ":"
+			}
 		]
 	},
 	{
