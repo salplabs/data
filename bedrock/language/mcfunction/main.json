@@ -2671,7 +2671,7 @@
 						},
 						{
 							"argumentName": "to",
-							"description": "The corner of the area where the structure is placed with the lowest coordinates (bottom, northwest).",
+							"description": "Where to place the structure. Its corner with the lowest coordinates (bottom, northwest) goes here.",
 							"type": "$coordinates"
 						},
 						{
@@ -2749,7 +2749,7 @@
 						},
 						{
 							"argumentName": "to",
-							"description": "The corner of the area where the structure is placed with the lowest coordinates (bottom, northwest).",
+							"description": "Where to place the structure. Its corner with the lowest coordinates (bottom, northwest) goes here.",
 							"type": "$coordinates"
 						},
 						{
@@ -3282,7 +3282,7 @@
 						},
 						{
 							"argumentName": "destination",
-							"description": "The corner of the area to check with the lowest coordinates (bottom, northwest). The two areas can overlap.",
+							"description": "Where the area to check starts: its corner with the lowest coordinates (bottom, northwest). The two areas can overlap.",
 							"type": "$coordinates"
 						},
 						{
@@ -4851,7 +4851,7 @@
 						},
 						{
 							"argumentName": "name",
-							"description": "Name of the ticking area whose preload setting to change.",
+							"description": "Name of the ticking area whose preload setting to change or show.",
 							"type": "string"
 						},
 						{
@@ -4875,7 +4875,7 @@
 						},
 						{
 							"argumentName": "position",
-							"description": "A position inside the ticking areas whose preload setting to change.",
+							"description": "A position inside the ticking areas whose preload setting to change or show.",
 							"type": "$coordinates"
 						},
 						{
