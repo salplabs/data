@@ -1,0 +1,40 @@
+name: Test
+
+on:
+  # Manual-only while this repository is private. Once public, add:
+  #   pull_request:
+  #   push:
+  #     branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    if: ${{ !github.event.repository.private }}
+    name: Test with Salp's main
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: salplabs/salp
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          path: target/data
+          persist-credentials: false
+      - name: Install the pinned Rust toolchain
+        run: rustup show
+      - uses: Swatinem/rust-cache@v2
+      - name: Check the data and its examples
+        run: cargo run --locked -p salp_cli -- data test target/data
+      - name: Build Salp with this data
+        run: |
+          echo '{ "path": "target/data" }' > data.local.json
+          cargo bedrock-data
+      - name: Test what reads the data
+        run: >-
+          cargo test --locked -p salp_bedrock_catalog -p salp_bedrock -p salp_mcfunction
+          -p salp_molang -p salp_analysis -p salp_lsp
