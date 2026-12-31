@@ -23,7 +23,7 @@
 		},
 		"max_slots": {
 			"title": "Max Slots",
-			"description": "The maximum number of different item stacks. Maximum is 64. Default is 64.",
+			"description": "How many separate item stacks fit into this item: 64 by default, and never more than 64.",
 			"type": "integer",
 			"default": 64,
 			"maximum": 64

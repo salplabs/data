@@ -5,7 +5,7 @@
 			"x-salp-requires": { "formatVersion": { "exclusiveMaximum": "1.20.20" } },
 			"additionalProperties": false,
 			"type": "boolean",
-			"description": "Is this a hand equipped item."
+			"description": "Whether the item is held in the hand like a tool."
 		},
 		{
 			"x-salp-requires": { "formatVersion": { "minimum": "1.20.20" } },

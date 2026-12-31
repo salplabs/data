@@ -50,7 +50,7 @@
 			}
 		},
 		"effects": {
-			"description": "Effects to apply on eat.",
+			"description": "The effects a player gets from eating this item.",
 			"allOf": [
 				{
 					"if": { "x-salp-requires": { "formatVersion": { "minimum": "1.20.30" } } },
@@ -86,7 +86,7 @@
 			]
 		},
 		"remove_effects": {
-			"description": "Effects to remove on eat.",
+			"description": "The effects that eating this item takes away.",
 			"allOf": [
 				{
 					"if": { "x-salp-requires": { "formatVersion": { "minimum": "1.20.30" } } },

@@ -1,7 +1,7 @@
 {
 	"$schema": "http://json-schema.org/draft-07/schema",
 	"title": "Foot Size",
-	"description": "Sets the number of blocks the entity can step without jumping.",
+	"description": "How many blocks high a step can be for the entity to walk up it without a jump.",
 	"doNotSuggest": true,
 	"anyOf": [
 		{

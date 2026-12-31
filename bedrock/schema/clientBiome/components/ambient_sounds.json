@@ -46,7 +46,7 @@
 		"underwater_addition": {
 			"x-salp-requires": { "formatVersion": { "minimum": "1.21.120" } },
 			"title": "Underwater Addition",
-			"description": "Named sound that occasionally plays at the listener position when underwater",
+			"description": "A named sound to play now and then where the listener is, while they are under water.",
 			"type": "object",
 			"properties": {
 				"asset": {
@@ -65,13 +65,13 @@
 		"underwater_loop": {
 			"x-salp-requires": { "formatVersion": { "minimum": "1.21.120" } },
 			"title": "Underwater Loop",
-			"description": "Named sound that loops while the listener position is inside the biome and underwater",
+			"description": "A named sound to repeat for as long as the listener is under water in this biome.",
 			"$ref": "../../general/reference/namedSound.json"
 		},
 		"underwater_mood": {
 			"x-salp-requires": { "formatVersion": { "minimum": "1.21.120" } },
 			"title": "Underwater Mood",
-			"description": "Named sound that rarely plays at a nearby water block position when the light level is low. Biomes without an underwater ambient mood sound will use the 'ambient.underwater.loop' sound.",
+			"description": "A named sound for dark places under water. It plays rarely, from a water block near the listener. If a biome doesn't set it, the game uses 'ambient.underwater.loop'.",
 			"$ref": "../../general/reference/namedSound.json"
 		}
 	},

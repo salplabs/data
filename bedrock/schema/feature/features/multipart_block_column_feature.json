@@ -27,19 +27,19 @@
 			"additionalProperties": false
 		},
 		"tip_block": {
-			"description": "The topmost block in the column.",
+			"description": "The block at the tip of the column.",
 			"$ref": "../../general/blockDescriptor.json"
 		},
 		"frustum_block": {
-			"description": "The block below the tip when the column has at least two blocks.",
+			"description": "The block next to the tip. Only used if the column is 2 or more blocks long.",
 			"$ref": "../../general/blockDescriptor.json"
 		},
 		"middle_block": {
-			"description": "The block placed between the base and frustum for columns at least four blocks tall.",
+			"description": "Fills the space between `frustum_block` and `base_block`. Only used if the column is 4 or more blocks long.",
 			"$ref": "../../general/blockDescriptor.json"
 		},
 		"base_block": {
-			"description": "The bottom block when the column has at least three blocks.",
+			"description": "The block the column starts with. Only used if the column is 3 or more blocks long.",
 			"$ref": "../../general/blockDescriptor.json"
 		},
 		"height_range": {

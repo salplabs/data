@@ -2,7 +2,7 @@
 	"$schema": "http://json-schema.org/draft-07/schema",
 	"additionalProperties": false,
 	"type": "number",
-	"description": "Max damage item has, this is used like item max health.",
+	"description": "How much damage the item can take before it breaks, like a maximum health for items.",
 	"allOf": [
 		{
 			"if": { "x-salp-requires": { "formatVersion": { "minimum": "1.20.0" } } },

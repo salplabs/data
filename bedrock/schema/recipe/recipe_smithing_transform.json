@@ -36,7 +36,7 @@
 		"minecraft:recipe_smithing_transform": {
 			"title": "Smithing Transform Recipe",
 			"additionalProperties": false,
-			"description": "Represents a Smithing Transform Recipe for the Smithing Table. This recipe transforms an item into another one, while retaining its properties.",
+			"description": "A smithing table recipe that turns one item into another. The new item keeps the properties of the old one.",
 			"type": "object",
 			"properties": {
 				"description": {

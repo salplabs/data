@@ -399,7 +399,7 @@
 							},
 							"gradient_blocks": {
 								"title": "Gradient Blocks",
-								"description": "A list of block names that will be sampled according to a Perlin noise distribution. Specifying `minecraft:air`-blocks is permitted, and will result in the original block not being replaced, meaning it is possible to adjust the density/intensity of block replacement in the biome using this surface builder type.",
+								"description": "The blocks to place, chosen by Perlin noise. Where the noise picks `minecraft:air`, the original block stays, so more or fewer `minecraft:air` entries control how many blocks are replaced.",
 								"type": "array",
 								"items": {
 									"$ref": "../../general/blockReference.json"

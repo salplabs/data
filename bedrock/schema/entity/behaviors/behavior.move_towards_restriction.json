@@ -3,7 +3,7 @@
 	"additionalProperties": false,
 	"type": "object",
 	"title": "Move towards restriction",
-	"description": "Allows Guardians, Iron Golems and Villagers to move within their pre-defined area that the mob should be restricted to. Other mobs don't have a restriction defined.",
+	"description": "Makes the mob move inside the area it is bound to. Only guardians, iron golems and villagers have such an area.",
 	"properties": {
 		"priority": { "$ref": "../general/behaviorPriority.json" },
 		"speed_multiplier": {
