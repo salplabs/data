@@ -284,5 +284,1040 @@
   "minecraft:geometry.full_block": {"description":{"identifier":"minecraft:geometry.full_block","texture_width":16,"texture_height":16},"bones":[{"name":"root","cubes":[{"origin":[-8,0,-8],"size":[16,16,16],"uv":{"north":{"uv":[0,0],"uv_size":[16,16]},"east":{"uv":[0,0],"uv_size":[16,16]},"south":{"uv":[0,0],"uv_size":[16,16]},"west":{"uv":[0,0],"uv_size":[16,16]},"up":{"uv":[0,0],"uv_size":[16,16]},"down":{"uv":[0,0],"uv_size":[16,16]}}}]}]},
   "minecraft:geometry.full_block_v1": {"description":{"identifier":"minecraft:geometry.full_block_v1","texture_width":16,"texture_height":16},"bones":[{"name":"root","cubes":[{"origin":[-8,0,-8],"size":[16,16,16],"uv":{"north":{"uv":[0,0],"uv_size":[16,16]},"east":{"uv":[0,0],"uv_size":[16,16]},"south":{"uv":[0,0],"uv_size":[16,16]},"west":{"uv":[0,0],"uv_size":[16,16]},"up":{"uv":[0,0],"uv_size":[16,16]},"down":{"uv":[0,0],"uv_size":[16,16]}}}]}]},
   "minecraft:geometry.full_cube": {"description":{"identifier":"minecraft:geometry.full_cube","texture_width":16,"texture_height":16},"bones":[{"name":"root","cubes":[{"origin":[-8,0,-8],"size":[16,16,16],"uv":{"north":{"uv":[0,0],"uv_size":[16,16]},"east":{"uv":[0,0],"uv_size":[16,16]},"south":{"uv":[0,0],"uv_size":[16,16]},"west":{"uv":[0,0],"uv_size":[16,16]},"up":{"uv":[0,0],"uv_size":[16,16]},"down":{"uv":[0,0],"uv_size":[16,16]}}}]}]},
-  "minecraft:geometry.cross": {"description":{"identifier":"minecraft:geometry.cross","texture_width":16,"texture_height":16},"bones":[{"name":"root","cubes":[{"origin":[-11.313708498984761,0,0],"size":[22.627416997969522,16,0],"pivot":[0,0,0],"rotation":[0,-45,0],"uv":{"north":{"uv":[0,0],"uv_size":[16,16]},"south":{"uv":[0,0],"uv_size":[16,16]}}},{"origin":[-11.313708498984761,0,0],"size":[22.627416997969522,16,0],"pivot":[0,0,0],"rotation":[0,45,0],"uv":{"north":{"uv":[0,0],"uv_size":[16,16]},"south":{"uv":[0,0],"uv_size":[16,16]}}}]}]}
+  "minecraft:geometry.cross": {"description":{"identifier":"minecraft:geometry.cross","texture_width":16,"texture_height":16},"bones":[{"name":"root","cubes":[{"origin":[-11.313708498984761,0,0],"size":[22.627416997969522,16,0],"pivot":[0,0,0],"rotation":[0,-45,0],"uv":{"north":{"uv":[0,0],"uv_size":[16,16]},"south":{"uv":[0,0],"uv_size":[16,16]}}},{"origin":[-11.313708498984761,0,0],"size":[22.627416997969522,16,0],"pivot":[0,0,0],"rotation":[0,45,0],"uv":{"north":{"uv":[0,0],"uv_size":[16,16]},"south":{"uv":[0,0],"uv_size":[16,16]}}}]}]},
+  "cross": {"boxes": [
+    {"box": [-2.18, 0, 8, 18.18, 16, 8], "faces": {"north": [0, 0, 16, 16], "south": [0, 0, 16, 16]}, "rotation": [0, 45, 0]},
+    {"box": [-2.18, 0, 8, 18.18, 16, 8], "faces": {"north": [0, 0, 16, 16], "south": [0, 0, 16, 16]}, "rotation": [0, -45, 0]}
+  ]},
+  "crop": {"boxes": [
+    {"box": [0, -1, 4, 16, 15, 4], "faces": {"north": [0, 0, 16, 16], "south": [16, 0, 0, 16]}},
+    {"box": [0, -1, 12, 16, 15, 12], "faces": {"north": [16, 0, 0, 16], "south": [0, 0, 16, 16]}},
+    {"box": [4, -1, 0, 4, 15, 16], "faces": {"west": [0, 0, 16, 16], "east": [16, 0, 0, 16]}},
+    {"box": [12, -1, 0, 12, 15, 16], "faces": {"west": [16, 0, 0, 16], "east": [0, 0, 16, 16]}}
+  ]},
+  "amethyst_cluster": {"like": "cross", "textures": {"*": "textures/blocks/amethyst_cluster"}},
+  "small_amethyst_bud": {"like": "cross", "textures": {"*": "textures/blocks/small_amethyst_bud"}},
+  "medium_amethyst_bud": {"like": "cross", "textures": {"*": "textures/blocks/medium_amethyst_bud"}},
+  "large_amethyst_bud": {"like": "cross", "textures": {"*": "textures/blocks/large_amethyst_bud"}},
+  "cactus_flower": {"like": "cross", "textures": {"*": "textures/blocks/cactus_flower"}},
+  "cave_vines": {"like": "cross", "textures": {"*": "textures/blocks/cave_vines_head"}},
+  "cave_vines_lit": {"like": "cross", "textures": {"*": "textures/blocks/cave_vines_head_berries"}},
+  "cave_vines_plant": {"like": "cross", "textures": {"*": "textures/blocks/cave_vines_body"}},
+  "cave_vines_plant_lit": {"like": "cross", "textures": {"*": "textures/blocks/cave_vines_body_berries"}},
+  "hanging_roots": {"like": "cross", "textures": {"*": "textures/blocks/hanging_roots"}},
+  "kelp": {"like": "cross", "textures": {"*": "textures/blocks/kelp_a"}},
+  "kelp_plant": {"like": "cross", "textures": {"*": "textures/blocks/kelp_b"}},
+  "pale_hanging_moss": {"like": "cross", "textures": {"*": "textures/blocks/pale_hanging_moss_middle"}},
+  "pale_hanging_moss_tip": {"like": "cross", "textures": {"*": "textures/blocks/pale_hanging_moss_tip"}},
+  "twisting_vines": {"like": "cross", "textures": {"*": "textures/blocks/twisting_vines_bottom"}},
+  "twisting_vines_plant": {"like": "cross", "textures": {"*": "textures/blocks/twisting_vines_base"}},
+  "weeping_vines": {"like": "cross", "textures": {"*": "textures/blocks/weeping_vines"}},
+  "weeping_vines_plant": {"like": "cross", "textures": {"*": "textures/blocks/weeping_vines_plant"}},
+  "torchflower_crop_stage0": {"like": "cross", "textures": {"*": "textures/blocks/torchflower_crop_stage_0"}},
+  "torchflower_crop_stage1": {"like": "cross", "textures": {"*": "textures/blocks/torchflower_crop_stage_1"}},
+  "large_fern_bottom": {"like": "cross", "textures": {"*": "textures/blocks/double_plant_fern_bottom"}},
+  "large_fern_top": {"like": "cross", "textures": {"*": "textures/blocks/double_plant_fern_top"}},
+  "tall_grass_bottom": {"like": "cross", "textures": {"*": "textures/blocks/double_plant_grass_bottom"}},
+  "tall_grass_top": {"like": "cross", "textures": {"*": "textures/blocks/double_plant_grass_top"}},
+  "peony_bottom": {"like": "cross", "textures": {"*": "textures/blocks/double_plant_paeonia_bottom"}},
+  "peony_top": {"like": "cross", "textures": {"*": "textures/blocks/double_plant_paeonia_top"}},
+  "rose_bush_bottom": {"like": "cross", "textures": {"*": "textures/blocks/double_plant_rose_bottom"}},
+  "rose_bush_top": {"like": "cross", "textures": {"*": "textures/blocks/double_plant_rose_top"}},
+  "lilac_bottom": {"like": "cross", "textures": {"*": "textures/blocks/double_plant_syringa_bottom"}},
+  "lilac_top": {"like": "cross", "textures": {"*": "textures/blocks/double_plant_syringa_top"}},
+  "sunflower_bottom": {"like": "cross", "textures": {"*": "textures/blocks/double_plant_sunflower_bottom"}},
+  "sweet_berry_bush_stage0": {"like": "cross", "textures": {"*": "textures/blocks/sweet_berry_bush_stage0"}},
+  "sweet_berry_bush_stage1": {"like": "cross", "textures": {"*": "textures/blocks/sweet_berry_bush_stage1"}},
+  "sweet_berry_bush_stage2": {"like": "cross", "textures": {"*": "textures/blocks/sweet_berry_bush_stage2"}},
+  "sweet_berry_bush_stage3": {"like": "cross", "textures": {"*": "textures/blocks/sweet_berry_bush_stage3"}},
+  "pointed_dripstone_up_tip": {"like": "cross", "textures": {"*": "textures/blocks/pointed_dripstone_up_tip"}},
+  "pointed_dripstone_up_frustum": {"like": "cross", "textures": {"*": "textures/blocks/pointed_dripstone_up_frustum"}},
+  "pointed_dripstone_up_middle": {"like": "cross", "textures": {"*": "textures/blocks/pointed_dripstone_up_middle"}},
+  "pointed_dripstone_up_base": {"like": "cross", "textures": {"*": "textures/blocks/pointed_dripstone_up_base"}},
+  "pointed_dripstone_up_tip_merge": {"like": "cross", "textures": {"*": "textures/blocks/pointed_dripstone_up_merge"}},
+  "pointed_dripstone_down_tip": {"like": "cross", "textures": {"*": "textures/blocks/pointed_dripstone_down_tip"}},
+  "pointed_dripstone_down_frustum": {"like": "cross", "textures": {"*": "textures/blocks/pointed_dripstone_down_frustum"}},
+  "pointed_dripstone_down_middle": {"like": "cross", "textures": {"*": "textures/blocks/pointed_dripstone_down_middle"}},
+  "pointed_dripstone_down_base": {"like": "cross", "textures": {"*": "textures/blocks/pointed_dripstone_down_base"}},
+  "pointed_dripstone_down_tip_merge": {"like": "cross", "textures": {"*": "textures/blocks/pointed_dripstone_down_merge"}},
+  "wheat_stage0": {"like": "crop", "textures": {"*": "textures/blocks/wheat_stage_0"}},
+  "wheat_stage1": {"like": "crop", "textures": {"*": "textures/blocks/wheat_stage_1"}},
+  "wheat_stage2": {"like": "crop", "textures": {"*": "textures/blocks/wheat_stage_2"}},
+  "wheat_stage3": {"like": "crop", "textures": {"*": "textures/blocks/wheat_stage_3"}},
+  "wheat_stage4": {"like": "crop", "textures": {"*": "textures/blocks/wheat_stage_4"}},
+  "wheat_stage5": {"like": "crop", "textures": {"*": "textures/blocks/wheat_stage_5"}},
+  "wheat_stage6": {"like": "crop", "textures": {"*": "textures/blocks/wheat_stage_6"}},
+  "wheat_stage7": {"like": "crop", "textures": {"*": "textures/blocks/wheat_stage_7"}},
+  "carrots_stage0": {"like": "crop", "textures": {"*": "textures/blocks/carrots_stage_0"}},
+  "carrots_stage1": {"like": "crop", "textures": {"*": "textures/blocks/carrots_stage_1"}},
+  "carrots_stage2": {"like": "crop", "textures": {"*": "textures/blocks/carrots_stage_2"}},
+  "carrots_stage3": {"like": "crop", "textures": {"*": "textures/blocks/carrots_stage_3"}},
+  "potatoes_stage0": {"like": "crop", "textures": {"*": "textures/blocks/potatoes_stage_0"}},
+  "potatoes_stage1": {"like": "crop", "textures": {"*": "textures/blocks/potatoes_stage_1"}},
+  "potatoes_stage2": {"like": "crop", "textures": {"*": "textures/blocks/potatoes_stage_2"}},
+  "potatoes_stage3": {"like": "crop", "textures": {"*": "textures/blocks/potatoes_stage_3"}},
+  "beetroots_stage0": {"like": "crop", "textures": {"*": "textures/blocks/beetroots_stage_0"}},
+  "beetroots_stage1": {"like": "crop", "textures": {"*": "textures/blocks/beetroots_stage_1"}},
+  "beetroots_stage2": {"like": "crop", "textures": {"*": "textures/blocks/beetroots_stage_2"}},
+  "beetroots_stage3": {"like": "crop", "textures": {"*": "textures/blocks/beetroots_stage_3"}},
+  "nether_wart_stage0": {"like": "crop", "textures": {"*": "textures/blocks/nether_wart_stage_0"}},
+  "nether_wart_stage1": {"like": "crop", "textures": {"*": "textures/blocks/nether_wart_stage_1"}},
+  "nether_wart_stage2": {"like": "crop", "textures": {"*": "textures/blocks/nether_wart_stage_2"}},
+  "seagrass": {"textures": {"*": "textures/blocks/seagrass"}, "boxes": [
+    {"box": [0, 0, 4, 16, 16, 4], "faces": {"north": [0, 0, 16, 16], "south": [0, 0, 16, 16]}},
+    {"box": [0, 0, 12, 16, 16, 12], "faces": {"north": [0, 0, 16, 16], "south": [0, 0, 16, 16]}},
+    {"box": [4, 0, 0, 4, 16, 16], "faces": {"east": [0, 0, 16, 16], "west": [0, 0, 16, 16]}},
+    {"box": [12, 0, 0, 12, 16, 16], "faces": {"east": [0, 0, 16, 16], "west": [0, 0, 16, 16]}}
+  ]},
+  "tall_seagrass_bottom": {"like": "seagrass", "textures": {"*": "textures/blocks/seagrass_doubletall_bottom_a"}},
+  "tall_seagrass_top": {"like": "seagrass", "textures": {"*": "textures/blocks/seagrass_doubletall_top_a"}},
+  "nether_sprouts": {"like": "cross", "textures": {"*": "textures/blocks/nether_sprouts"}},
+  "tube_coral": {"like": "cross", "textures": {"*": "textures/blocks/coral_plant_blue"}},
+  "tube_coral_fan": {"like": "coral_fan", "textures": {"*": "textures/blocks/coral_fan_blue"}},
+  "tube_coral_wall_fan": {"like": "coral_wall_fan", "textures": {"*": "textures/blocks/coral_fan_blue"}},
+  "brain_coral": {"like": "cross", "textures": {"*": "textures/blocks/coral_plant_pink"}},
+  "brain_coral_fan": {"like": "coral_fan", "textures": {"*": "textures/blocks/coral_fan_pink"}},
+  "brain_coral_wall_fan": {"like": "coral_wall_fan", "textures": {"*": "textures/blocks/coral_fan_pink"}},
+  "bubble_coral": {"like": "cross", "textures": {"*": "textures/blocks/coral_plant_purple"}},
+  "bubble_coral_fan": {"like": "coral_fan", "textures": {"*": "textures/blocks/coral_fan_purple"}},
+  "bubble_coral_wall_fan": {"like": "coral_wall_fan", "textures": {"*": "textures/blocks/coral_fan_purple"}},
+  "fire_coral": {"like": "cross", "textures": {"*": "textures/blocks/coral_plant_red"}},
+  "fire_coral_fan": {"like": "coral_fan", "textures": {"*": "textures/blocks/coral_fan_red"}},
+  "fire_coral_wall_fan": {"like": "coral_wall_fan", "textures": {"*": "textures/blocks/coral_fan_red"}},
+  "horn_coral": {"like": "cross", "textures": {"*": "textures/blocks/coral_plant_yellow"}},
+  "horn_coral_fan": {"like": "coral_fan", "textures": {"*": "textures/blocks/coral_fan_yellow"}},
+  "horn_coral_wall_fan": {"like": "coral_wall_fan", "textures": {"*": "textures/blocks/coral_fan_yellow"}},
+  "dead_tube_coral": {"like": "cross", "textures": {"*": "textures/blocks/coral_plant_blue_dead"}},
+  "dead_tube_coral_fan": {"like": "coral_fan", "textures": {"*": "textures/blocks/coral_fan_blue_dead"}},
+  "dead_tube_coral_wall_fan": {"like": "coral_wall_fan", "textures": {"*": "textures/blocks/coral_fan_blue_dead"}},
+  "dead_brain_coral": {"like": "cross", "textures": {"*": "textures/blocks/coral_plant_pink_dead"}},
+  "dead_brain_coral_fan": {"like": "coral_fan", "textures": {"*": "textures/blocks/coral_fan_pink_dead"}},
+  "dead_brain_coral_wall_fan": {"like": "coral_wall_fan", "textures": {"*": "textures/blocks/coral_fan_pink_dead"}},
+  "dead_bubble_coral": {"like": "cross", "textures": {"*": "textures/blocks/coral_plant_purple_dead"}},
+  "dead_bubble_coral_fan": {"like": "coral_fan", "textures": {"*": "textures/blocks/coral_fan_purple_dead"}},
+  "dead_bubble_coral_wall_fan": {"like": "coral_wall_fan", "textures": {"*": "textures/blocks/coral_fan_purple_dead"}},
+  "dead_fire_coral": {"like": "cross", "textures": {"*": "textures/blocks/coral_plant_red_dead"}},
+  "dead_fire_coral_fan": {"like": "coral_fan", "textures": {"*": "textures/blocks/coral_fan_red_dead"}},
+  "dead_fire_coral_wall_fan": {"like": "coral_wall_fan", "textures": {"*": "textures/blocks/coral_fan_red_dead"}},
+  "dead_horn_coral": {"like": "cross", "textures": {"*": "textures/blocks/coral_plant_yellow_dead"}},
+  "dead_horn_coral_fan": {"like": "coral_fan", "textures": {"*": "textures/blocks/coral_fan_yellow_dead"}},
+  "dead_horn_coral_wall_fan": {"like": "coral_wall_fan", "textures": {"*": "textures/blocks/coral_fan_yellow_dead"}},
+  "coral_fan": {"boxes": [
+    {"box": [8, 0, 0, 24, 0, 16], "faces": {"up": {"uv": [0, 0, 16, 16], "turn": 90}, "down": {"uv": [16, 0, 0, 16], "turn": 90}}, "rotation": [0, 0, 22.5], "around": [8, 0, 8]},
+    {"box": [-8, 0, 0, 8, 0, 16], "faces": {"up": {"uv": [0, 0, 16, 16], "turn": 270}, "down": {"uv": [16, 0, 0, 16], "turn": 270}}, "rotation": [0, 0, -22.5], "around": [8, 0, 8]},
+    {"box": [0, 0, 8, 16, 0, 24], "faces": {"up": [16, 16, 0, 0], "down": [16, 0, 0, 16]}, "rotation": [22.5, 0, 0], "around": [8, 0, 8]},
+    {"box": [0, 0, -8, 16, 0, 8], "faces": {"up": [0, 0, 16, 16], "down": [0, 16, 16, 0]}, "rotation": [-22.5, 0, 0], "around": [8, 0, 8]}
+  ]},
+  "coral_wall_fan": {"boxes": [
+    {"box": [0, 8, -1.15, 16, 8, 16.16], "faces": {"up": [0, 0, 16, 16], "down": [16, 16, 0, 0]}, "rotation": [22.5, 0, 0], "around": [8, 8, 14]},
+    {"box": [0, 8, -1.15, 16, 8, 16.16], "faces": {"up": [0, 0, 16, 16], "down": [16, 16, 0, 0]}, "rotation": [-22.5, 0, 0], "around": [8, 8, 14]}
+  ]},
+  "melon_stem_stage0": {"textures": {"*": "textures/blocks/melon_stem_disconnected"}, "boxes": [
+    {"box": [-3.31, -1, 8, 19.31, 1, 8], "faces": {"north": [16, 0, 0, 2], "south": [0, 0, 16, 2]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, -1, 8, 19.31, 1, 8], "faces": {"north": [0, 0, 16, 2], "south": [16, 0, 0, 2]}, "rotation": [0, -45, 0]}
+  ]},
+  "melon_stem_stage1": {"textures": {"*": "textures/blocks/melon_stem_disconnected"}, "boxes": [
+    {"box": [-3.31, -1, 8, 19.31, 3, 8], "faces": {"north": [16, 0, 0, 4], "south": [0, 0, 16, 4]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, -1, 8, 19.31, 3, 8], "faces": {"north": [0, 0, 16, 4], "south": [16, 0, 0, 4]}, "rotation": [0, -45, 0]}
+  ]},
+  "melon_stem_stage2": {"textures": {"*": "textures/blocks/melon_stem_disconnected"}, "boxes": [
+    {"box": [-3.31, -1, 8, 19.31, 5, 8], "faces": {"north": [16, 0, 0, 6], "south": [0, 0, 16, 6]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, -1, 8, 19.31, 5, 8], "faces": {"north": [0, 0, 16, 6], "south": [16, 0, 0, 6]}, "rotation": [0, -45, 0]}
+  ]},
+  "melon_stem_stage3": {"textures": {"*": "textures/blocks/melon_stem_disconnected"}, "boxes": [
+    {"box": [-3.31, -1, 8, 19.31, 7, 8], "faces": {"north": [16, 0, 0, 8], "south": [0, 0, 16, 8]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, -1, 8, 19.31, 7, 8], "faces": {"north": [0, 0, 16, 8], "south": [16, 0, 0, 8]}, "rotation": [0, -45, 0]}
+  ]},
+  "melon_stem_stage4": {"textures": {"*": "textures/blocks/melon_stem_disconnected"}, "boxes": [
+    {"box": [-3.31, -1, 8, 19.31, 9, 8], "faces": {"north": [16, 0, 0, 10], "south": [0, 0, 16, 10]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, -1, 8, 19.31, 9, 8], "faces": {"north": [0, 0, 16, 10], "south": [16, 0, 0, 10]}, "rotation": [0, -45, 0]}
+  ]},
+  "melon_stem_stage5": {"textures": {"*": "textures/blocks/melon_stem_disconnected"}, "boxes": [
+    {"box": [-3.31, -1, 8, 19.31, 11, 8], "faces": {"north": [16, 0, 0, 12], "south": [0, 0, 16, 12]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, -1, 8, 19.31, 11, 8], "faces": {"north": [0, 0, 16, 12], "south": [16, 0, 0, 12]}, "rotation": [0, -45, 0]}
+  ]},
+  "melon_stem_stage6": {"textures": {"*": "textures/blocks/melon_stem_disconnected"}, "boxes": [
+    {"box": [-3.31, -1, 8, 19.31, 13, 8], "faces": {"north": [16, 0, 0, 14], "south": [0, 0, 16, 14]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, -1, 8, 19.31, 13, 8], "faces": {"north": [0, 0, 16, 14], "south": [16, 0, 0, 14]}, "rotation": [0, -45, 0]}
+  ]},
+  "melon_stem_stage7": {"textures": {"*": "textures/blocks/melon_stem_disconnected"}, "boxes": [
+    {"box": [-3.31, -1, 8, 19.31, 15, 8], "faces": {"north": [16, 0, 0, 16], "south": [0, 0, 16, 16]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, -1, 8, 19.31, 15, 8], "faces": {"north": [0, 0, 16, 16], "south": [16, 0, 0, 16]}, "rotation": [0, -45, 0]}
+  ]},
+  "pumpkin_stem_stage0": {"textures": {"*": "textures/blocks/pumpkin_stem_disconnected"}, "boxes": [
+    {"box": [-3.31, -1, 8, 19.31, 1, 8], "faces": {"north": [16, 0, 0, 2], "south": [0, 0, 16, 2]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, -1, 8, 19.31, 1, 8], "faces": {"north": [0, 0, 16, 2], "south": [16, 0, 0, 2]}, "rotation": [0, -45, 0]}
+  ]},
+  "pumpkin_stem_stage1": {"textures": {"*": "textures/blocks/pumpkin_stem_disconnected"}, "boxes": [
+    {"box": [-3.31, -1, 8, 19.31, 3, 8], "faces": {"north": [16, 0, 0, 4], "south": [0, 0, 16, 4]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, -1, 8, 19.31, 3, 8], "faces": {"north": [0, 0, 16, 4], "south": [16, 0, 0, 4]}, "rotation": [0, -45, 0]}
+  ]},
+  "pumpkin_stem_stage2": {"textures": {"*": "textures/blocks/pumpkin_stem_disconnected"}, "boxes": [
+    {"box": [-3.31, -1, 8, 19.31, 5, 8], "faces": {"north": [16, 0, 0, 6], "south": [0, 0, 16, 6]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, -1, 8, 19.31, 5, 8], "faces": {"north": [0, 0, 16, 6], "south": [16, 0, 0, 6]}, "rotation": [0, -45, 0]}
+  ]},
+  "pumpkin_stem_stage3": {"textures": {"*": "textures/blocks/pumpkin_stem_disconnected"}, "boxes": [
+    {"box": [-3.31, -1, 8, 19.31, 7, 8], "faces": {"north": [16, 0, 0, 8], "south": [0, 0, 16, 8]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, -1, 8, 19.31, 7, 8], "faces": {"north": [0, 0, 16, 8], "south": [16, 0, 0, 8]}, "rotation": [0, -45, 0]}
+  ]},
+  "pumpkin_stem_stage4": {"textures": {"*": "textures/blocks/pumpkin_stem_disconnected"}, "boxes": [
+    {"box": [-3.31, -1, 8, 19.31, 9, 8], "faces": {"north": [16, 0, 0, 10], "south": [0, 0, 16, 10]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, -1, 8, 19.31, 9, 8], "faces": {"north": [0, 0, 16, 10], "south": [16, 0, 0, 10]}, "rotation": [0, -45, 0]}
+  ]},
+  "pumpkin_stem_stage5": {"textures": {"*": "textures/blocks/pumpkin_stem_disconnected"}, "boxes": [
+    {"box": [-3.31, -1, 8, 19.31, 11, 8], "faces": {"north": [16, 0, 0, 12], "south": [0, 0, 16, 12]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, -1, 8, 19.31, 11, 8], "faces": {"north": [0, 0, 16, 12], "south": [16, 0, 0, 12]}, "rotation": [0, -45, 0]}
+  ]},
+  "pumpkin_stem_stage6": {"textures": {"*": "textures/blocks/pumpkin_stem_disconnected"}, "boxes": [
+    {"box": [-3.31, -1, 8, 19.31, 13, 8], "faces": {"north": [16, 0, 0, 14], "south": [0, 0, 16, 14]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, -1, 8, 19.31, 13, 8], "faces": {"north": [0, 0, 16, 14], "south": [16, 0, 0, 14]}, "rotation": [0, -45, 0]}
+  ]},
+  "pumpkin_stem_stage7": {"textures": {"*": "textures/blocks/pumpkin_stem_disconnected"}, "boxes": [
+    {"box": [-3.31, -1, 8, 19.31, 15, 8], "faces": {"north": [16, 0, 0, 16], "south": [0, 0, 16, 16]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, -1, 8, 19.31, 15, 8], "faces": {"north": [0, 0, 16, 16], "south": [16, 0, 0, 16]}, "rotation": [0, -45, 0]}
+  ]},
+  "surface": {"boxes": [
+    {"box": [0, 0.1, 0, 16, 0.1, 16], "texture": "texture"}
+  ]},
+  "lily_pad": {"textures": {"*": "textures/blocks/waterlily"}, "boxes": [
+    {"box": [0, 0.25, 0, 16, 0.25, 16], "faces": {"up": [0, 0, 16, 16], "down": [0, 16, 16, 0]}}
+  ]},
+  "redstone_dust_dot": {"textures": {"*": "textures/blocks/redstone_dust_cross"}, "boxes": [
+    {"box": [0, 0.25, 0, 16, 0.25, 16], "faces": {"up": [0, 0, 16, 16], "down": [0, 16, 16, 0]}}
+  ]},
+  "portal": {"textures": {"texture": "textures/blocks/portal"}, "boxes": [
+    {"box": [0, 0, 8, 16, 16, 8], "texture": "texture"}
+  ]},
+  "vine": {"textures": {"vine": "textures/blocks/vine"}, "boxes": [
+    {"box": [0, 0, 0.8, 16, 16, 0.8], "texture": "vine", "faces": {"north": [16, 0, 0, 16], "south": [0, 0, 16, 16]}}
+  ]},
+  "glow_lichen": {"textures": {"glow_lichen": "textures/blocks/glow_lichen"}, "boxes": [
+    {"box": [0, 0, 0.1, 16, 16, 0.1], "texture": "glow_lichen", "faces": {"north": [16, 0, 0, 16], "south": [0, 0, 16, 16]}}
+  ]},
+  "sculk_vein": {"textures": {"sculk_vein": "textures/blocks/sculk_vein"}, "boxes": [
+    {"box": [0, 0, 0.1, 16, 16, 0.1], "texture": "sculk_vein", "faces": {"north": [16, 0, 0, 16], "south": [0, 0, 16, 16]}}
+  ]},
+  "rail": {"textures": {"*": "textures/blocks/rail_normal"}, "boxes": [
+    {"box": [0, 1, 0, 16, 1, 16], "faces": {"up": [0, 0, 16, 16], "down": [0, 16, 16, 0]}}
+  ]},
+  "rail_corner": {"like": "rail", "textures": {"*": "textures/blocks/rail_normal_turned"}},
+  "rail_raised_ne": {"textures": {"*": "textures/blocks/rail_normal"}, "boxes": [
+    {"box": [0, 9, -3.31, 16, 9, 19.31], "faces": {"up": [0, 0, 16, 16], "down": [0, 16, 16, 0]}, "rotation": [-45, 0, 0], "around": [8, 9, 8]}
+  ]},
+  "rail_raised_sw": {"textures": {"*": "textures/blocks/rail_normal"}, "boxes": [
+    {"box": [0, 9, -3.31, 16, 9, 19.31], "faces": {"up": [0, 0, 16, 16], "down": [0, 16, 16, 0]}, "rotation": [45, 0, 0], "around": [8, 9, 8]}
+  ]},
+  "activator_rail": {"like": "rail", "textures": {"*": "textures/blocks/rail_activator"}},
+  "activator_rail_raised_ne": {"like": "rail_raised_ne", "textures": {"*": "textures/blocks/rail_activator"}},
+  "activator_rail_raised_sw": {"like": "rail_raised_sw", "textures": {"*": "textures/blocks/rail_activator"}},
+  "activator_rail_on": {"like": "rail", "textures": {"*": "textures/blocks/rail_activator_powered"}},
+  "activator_rail_on_raised_ne": {"like": "rail_raised_ne", "textures": {"*": "textures/blocks/rail_activator_powered"}},
+  "activator_rail_on_raised_sw": {"like": "rail_raised_sw", "textures": {"*": "textures/blocks/rail_activator_powered"}},
+  "detector_rail": {"like": "rail", "textures": {"*": "textures/blocks/rail_detector"}},
+  "detector_rail_raised_ne": {"like": "rail_raised_ne", "textures": {"*": "textures/blocks/rail_detector"}},
+  "detector_rail_raised_sw": {"like": "rail_raised_sw", "textures": {"*": "textures/blocks/rail_detector"}},
+  "detector_rail_on": {"like": "rail", "textures": {"*": "textures/blocks/rail_detector_powered"}},
+  "detector_rail_on_raised_ne": {"like": "rail_raised_ne", "textures": {"*": "textures/blocks/rail_detector_powered"}},
+  "detector_rail_on_raised_sw": {"like": "rail_raised_sw", "textures": {"*": "textures/blocks/rail_detector_powered"}},
+  "powered_rail": {"like": "rail", "textures": {"*": "textures/blocks/rail_golden"}},
+  "powered_rail_raised_ne": {"like": "rail_raised_ne", "textures": {"*": "textures/blocks/rail_golden"}},
+  "powered_rail_raised_sw": {"like": "rail_raised_sw", "textures": {"*": "textures/blocks/rail_golden"}},
+  "powered_rail_on": {"like": "rail", "textures": {"*": "textures/blocks/rail_golden_powered"}},
+  "powered_rail_on_raised_ne": {"like": "rail_raised_ne", "textures": {"*": "textures/blocks/rail_golden_powered"}},
+  "powered_rail_on_raised_sw": {"like": "rail_raised_sw", "textures": {"*": "textures/blocks/rail_golden_powered"}},
+  "snow_height2": {"textures": {"*": "textures/blocks/snow"}, "boxes": [
+    {"box": [0, 0, 0, 16, 2, 16]}
+  ]},
+  "snow_height4": {"textures": {"*": "textures/blocks/snow"}, "boxes": [
+    {"box": [0, 0, 0, 16, 4, 16]}
+  ]},
+  "snow_height6": {"textures": {"*": "textures/blocks/snow"}, "boxes": [
+    {"box": [0, 0, 0, 16, 6, 16]}
+  ]},
+  "snow_height8": {"textures": {"*": "textures/blocks/snow"}, "boxes": [
+    {"box": [0, 0, 0, 16, 8, 16]}
+  ]},
+  "snow_height10": {"textures": {"*": "textures/blocks/snow"}, "boxes": [
+    {"box": [0, 0, 0, 16, 10, 16]}
+  ]},
+  "snow_height12": {"textures": {"*": "textures/blocks/snow"}, "boxes": [
+    {"box": [0, 0, 0, 16, 12, 16]}
+  ]},
+  "snow_height14": {"textures": {"*": "textures/blocks/snow"}, "boxes": [
+    {"box": [0, 0, 0, 16, 14, 16]}
+  ]},
+  "snow_block": {"textures": {"*": "textures/blocks/snow"}, "boxes": [
+    {"box": [0, 0, 0, 16, 16, 16]}
+  ]},
+  "dirt_path": {"textures": {"side": "textures/blocks/grass_path_side", "top": "textures/blocks/grass_path_top", "bottom": "textures/blocks/dirt"}, "boxes": [
+    {"box": [0, 0, 0, 16, 15, 16], "faces": {"sides": "side", "up": "top", "down": "bottom"}}
+  ]},
+  "farmland": {"textures": {"dirt": "textures/blocks/dirt", "top": "textures/blocks/farmland_dry"}, "boxes": [
+    {"box": [0, 0, 0, 16, 15, 16], "faces": {"sides": "dirt", "up": "top", "down": "dirt"}}
+  ]},
+  "farmland_moist": {"like": "farmland", "textures": {"top": "textures/blocks/farmland_wet"}},
+  "enchanting_table": {"textures": {"side": "textures/blocks/enchanting_table_side", "top": "textures/blocks/enchanting_table_top", "bottom": "textures/blocks/enchanting_table_bottom"}, "boxes": [
+    {"box": [0, 0, 0, 16, 12, 16], "faces": {"sides": "side", "up": "top", "down": "bottom"}}
+  ]},
+  "daylight_detector": {"textures": {"side": "textures/blocks/daylight_detector_side", "top": "textures/blocks/daylight_detector_top"}, "boxes": [
+    {"box": [0, 0, 0, 16, 6, 16], "faces": {"sides": "side", "up": "top", "down": "side"}}
+  ]},
+  "daylight_detector_inverted": {"like": "daylight_detector", "textures": {"top": "textures/blocks/daylight_detector_inverted_top"}},
+  "heavy_core": {"textures": {"*": "textures/blocks/heavy_core"}, "boxes": [
+    {"box": [4, 0, 4, 12, 8, 12], "faces": {"sides": [0, 8, 8, 16], "up": [0, 0, 8, 8], "down": [8, 0, 16, 8]}}
+  ]},
+  "end_portal_frame": {"textures": {"side": "textures/blocks/endframe_side", "top": "textures/blocks/endframe_top", "bottom": "textures/blocks/end_stone"}, "boxes": [
+    {"box": [0, 0, 0, 16, 13, 16], "faces": {"sides": "side", "up": "top", "down": "bottom"}}
+  ]},
+  "end_portal_frame_filled": {"like": "end_portal_frame", "textures": {"eye": "textures/blocks/endframe_eye"}, "boxes": [
+    {"box": [4, 13, 4, 12, 16, 12], "texture": "eye", "faces": {"sides": [4, 0, 12, 3], "up": [4, 4, 12, 12], "down": null}}
+  ]},
+  "sniffer_egg_not_cracked": {"textures": {"north": "textures/blocks/sniffer_egg_not_cracked_north", "south": "textures/blocks/sniffer_egg_not_cracked_south", "east": "textures/blocks/sniffer_egg_not_cracked_east", "west": "textures/blocks/sniffer_egg_not_cracked_west", "up": "textures/blocks/sniffer_egg_not_cracked_top", "down": "textures/blocks/sniffer_egg_not_cracked_bottom"}, "boxes": [
+    {"box": [1, 0, 2, 15, 16, 14], "faces": {"north": {"texture": "north", "uv": [0, 0, 14, 16]}, "south": {"texture": "south", "uv": [0, 0, 14, 16]}, "east": {"texture": "east", "uv": [0, 0, 12, 16]}, "west": {"texture": "west", "uv": [0, 0, 12, 16]}, "up": {"texture": "up", "uv": [0, 0, 14, 12]}, "down": {"texture": "down", "uv": [0, 0, 14, 12]}}}
+  ]},
+  "sniffer_egg_slightly_cracked": {"textures": {"north": "textures/blocks/sniffer_egg_slightly_cracked_north", "south": "textures/blocks/sniffer_egg_slightly_cracked_south", "east": "textures/blocks/sniffer_egg_slightly_cracked_east", "west": "textures/blocks/sniffer_egg_slightly_cracked_west", "up": "textures/blocks/sniffer_egg_slightly_cracked_top", "down": "textures/blocks/sniffer_egg_slightly_cracked_bottom"}, "boxes": [
+    {"box": [1, 0, 2, 15, 16, 14], "faces": {"north": {"texture": "north", "uv": [0, 0, 14, 16]}, "south": {"texture": "south", "uv": [0, 0, 14, 16]}, "east": {"texture": "east", "uv": [0, 0, 12, 16]}, "west": {"texture": "west", "uv": [0, 0, 12, 16]}, "up": {"texture": "up", "uv": [0, 0, 14, 12]}, "down": {"texture": "down", "uv": [0, 0, 14, 12]}}}
+  ]},
+  "sniffer_egg_very_cracked": {"textures": {"north": "textures/blocks/sniffer_egg_very_cracked_north", "south": "textures/blocks/sniffer_egg_very_cracked_south", "east": "textures/blocks/sniffer_egg_very_cracked_east", "west": "textures/blocks/sniffer_egg_very_cracked_west", "up": "textures/blocks/sniffer_egg_very_cracked_top", "down": "textures/blocks/sniffer_egg_very_cracked_bottom"}, "boxes": [
+    {"box": [1, 0, 2, 15, 16, 14], "faces": {"north": {"texture": "north", "uv": [0, 0, 14, 16]}, "south": {"texture": "south", "uv": [0, 0, 14, 16]}, "east": {"texture": "east", "uv": [0, 0, 12, 16]}, "west": {"texture": "west", "uv": [0, 0, 12, 16]}, "up": {"texture": "up", "uv": [0, 0, 14, 12]}, "down": {"texture": "down", "uv": [0, 0, 14, 12]}}}
+  ]},
+  "cactus": {"textures": {"side": "textures/blocks/cactus_side", "top": "textures/blocks/cactus_top", "bottom": "textures/blocks/cactus_bottom"}, "boxes": [
+    {"box": [0, 0, 1, 16, 16, 15], "texture": "side", "faces": {"east": null, "west": null, "up": null, "down": null}},
+    {"box": [1, 0, 0, 15, 16, 16], "texture": "side", "faces": {"north": null, "south": null, "up": null, "down": null}},
+    {"box": [0, 0, 0, 16, 16, 16], "faces": {"sides": null, "up": "top", "down": "bottom"}}
+  ]},
+  "dragon_egg": {"textures": {"*": "textures/blocks/dragon_egg"}, "boxes": [
+    {"box": [6, 15, 6, 10, 16, 10]},
+    {"box": [5, 14, 5, 11, 15, 11]},
+    {"box": [4, 13, 4, 12, 14, 12]},
+    {"box": [3, 11, 3, 13, 13, 13]},
+    {"box": [2, 8, 2, 14, 11, 14]},
+    {"box": [1, 3, 1, 15, 8, 15]},
+    {"box": [2, 1, 2, 14, 3, 14]},
+    {"box": [3, 0, 3, 13, 1, 13]}
+  ]},
+  "beacon": {"textures": {"glass": "textures/blocks/glass", "obsidian": "textures/blocks/obsidian", "beacon": "textures/blocks/beacon"}, "boxes": [
+    {"box": [0, 0, 0, 16, 16, 16], "texture": "glass"},
+    {"box": [2, 0.1, 2, 14, 3, 14], "texture": "obsidian"},
+    {"box": [3, 3, 3, 13, 14, 13], "texture": "beacon"}
+  ]},
+  "template_fence_gate": {"boxes": [
+    {"box": [0, 5, 7, 2, 16, 9], "texture": "texture", "faces": {"north": [0, 0, 2, 11]}},
+    {"box": [14, 5, 7, 16, 16, 9], "texture": "texture", "faces": {"north": [14, 0, 16, 11]}},
+    {"box": [6, 6, 7, 8, 15, 9], "texture": "texture", "faces": {"north": [6, 1, 8, 10]}},
+    {"box": [8, 6, 7, 10, 15, 9], "texture": "texture", "faces": {"north": [8, 1, 10, 10]}},
+    {"box": [2, 6, 7, 6, 9, 9], "texture": "texture", "faces": {"north": [2, 7, 6, 10]}},
+    {"box": [2, 12, 7, 6, 15, 9], "texture": "texture", "faces": {"north": [2, 1, 6, 4]}},
+    {"box": [10, 6, 7, 14, 9, 9], "texture": "texture", "faces": {"north": [10, 7, 14, 10]}},
+    {"box": [10, 12, 7, 14, 15, 9], "texture": "texture", "faces": {"north": [10, 1, 14, 4]}}
+  ]},
+  "template_fence_gate_open": {"boxes": [
+    {"box": [0, 5, 7, 2, 16, 9], "texture": "texture", "faces": {"north": [0, 0, 2, 11]}},
+    {"box": [14, 5, 7, 16, 16, 9], "texture": "texture", "faces": {"north": [14, 0, 16, 11]}},
+    {"box": [0, 6, 13, 2, 15, 15], "texture": "texture", "faces": {"north": [0, 1, 2, 10], "east": [13, 1, 15, 10], "west": [13, 1, 15, 10], "down": [0, 13, 2, 15]}},
+    {"box": [0, 6, 9, 2, 9, 13], "texture": "texture", "faces": {"north": [0, 7, 2, 10], "east": [13, 7, 15, 10], "west": [13, 7, 15, 10], "down": [0, 9, 2, 13]}},
+    {"box": [0, 12, 9, 2, 15, 13], "texture": "texture", "faces": {"north": [0, 1, 2, 4], "east": [13, 1, 15, 4], "west": [13, 1, 15, 4], "down": [0, 9, 2, 13]}},
+    {"box": [14, 6, 13, 16, 15, 15], "texture": "texture", "faces": {"north": [14, 1, 16, 10], "east": [13, 1, 15, 10], "west": [13, 1, 15, 10], "down": [14, 13, 16, 15]}},
+    {"box": [14, 6, 9, 16, 9, 13], "texture": "texture", "faces": {"north": [14, 7, 16, 10], "east": [13, 7, 15, 10], "west": [13, 7, 15, 10], "down": [14, 9, 16, 13]}},
+    {"box": [14, 12, 9, 16, 15, 13], "texture": "texture", "faces": {"north": [14, 1, 16, 4], "east": [13, 1, 15, 4], "west": [13, 1, 15, 4], "down": [14, 9, 16, 13]}}
+  ]},
+  "template_fence_gate_wall": {"like": "template_fence_gate", "move": [0, -3, 0]},
+  "cherry_fence_gate": {"like": "template_fence_gate", "textures": {"texture": "textures/blocks/cherry_planks"}},
+  "bamboo_fence_gate": {"textures": {"*": "textures/blocks/bamboo_fence_gate"}, "boxes": [
+    {"box": [0, 5, 7, 2, 16, 9], "faces": {"north": [0, 0, 2, 11], "south": [0, 0, 2, 11], "east": [0, 0, 2, 11], "west": [0, 0, 2, 11], "up": [0, 0, 2, 2], "down": [0, 9, 2, 11]}},
+    {"box": [14, 5, 7, 16, 16, 9], "faces": {"north": [0, 0, 2, 11], "south": [0, 0, 2, 11], "east": [0, 0, 2, 11], "west": [0, 0, 2, 11], "up": [0, 0, 2, 2], "down": [0, 9, 2, 11]}},
+    {"box": [6, 6, 7, 8, 15, 9], "faces": {"north": [11, 1, 13, 10], "south": [11, 1, 13, 10], "east": [11, 1, 13, 10], "west": [11, 1, 13, 10], "up": [11, 1, 13, 3], "down": [11, 8, 13, 10]}},
+    {"box": [8, 6, 7, 10, 15, 9], "faces": {"north": [8, 1, 10, 10], "south": [8, 1, 10, 10], "east": [8, 1, 10, 10], "west": [8, 1, 10, 10], "up": [8, 1, 10, 3], "down": [8, 8, 10, 10]}},
+    {"box": [2, 6, 7, 6, 9, 9], "faces": {"north": [3, 9, 7, 12], "south": [3, 9, 7, 12], "east": [3, 9, 5, 12], "west": [3, 9, 5, 12], "up": [3, 9, 7, 11], "down": [3, 10, 7, 12]}},
+    {"box": [2, 12, 7, 6, 15, 9], "faces": {"north": [3, 1, 7, 4], "south": [3, 1, 7, 4], "east": [3, 1, 5, 4], "west": [3, 1, 5, 4], "up": [3, 1, 7, 3], "down": [3, 2, 7, 4]}},
+    {"box": [10, 6, 7, 14, 9, 9], "faces": {"north": [3, 9, 7, 12], "south": [3, 9, 7, 12], "east": [3, 9, 5, 12], "west": [3, 9, 5, 12], "up": [3, 9, 7, 11], "down": [3, 10, 7, 12]}},
+    {"box": [10, 12, 7, 14, 15, 9], "faces": {"north": [3, 1, 7, 4], "south": [3, 1, 7, 4], "east": [3, 1, 5, 4], "west": [3, 1, 5, 4], "up": [3, 1, 7, 3], "down": [3, 2, 7, 4]}}
+  ]},
+  "cherry_fence_gate_wall": {"like": "template_fence_gate_wall", "textures": {"texture": "textures/blocks/cherry_planks"}},
+  "bamboo_fence_gate_wall": {"like": "bamboo_fence_gate", "move": [0, -3, 0]},
+  "template_fence_gate_wall_open": {"like": "template_fence_gate_open", "move": [0, -3, 0]},
+  "cherry_fence_gate_open": {"like": "template_fence_gate_open", "textures": {"texture": "textures/blocks/cherry_planks"}},
+  "bamboo_fence_gate_open": {"textures": {"*": "textures/blocks/bamboo_fence_gate"}, "boxes": [
+    {"box": [0, 5, 7, 2, 16, 9], "faces": {"north": [0, 0, 2, 11], "south": [0, 0, 2, 11], "east": [0, 0, 2, 11], "west": [0, 0, 2, 11], "up": [0, 0, 2, 2], "down": [0, 9, 2, 11]}},
+    {"box": [14, 5, 7, 16, 16, 9], "faces": {"north": [0, 0, 2, 11], "south": [0, 0, 2, 11], "east": [0, 0, 2, 11], "west": [0, 0, 2, 11], "up": [0, 0, 2, 2], "down": [0, 9, 2, 11]}},
+    {"box": [0, 6, 13, 2, 15, 15], "faces": {"north": [11, 1, 13, 10], "south": [11, 1, 13, 10], "east": [11, 1, 13, 10], "west": [11, 1, 13, 10], "up": [11, 1, 13, 3], "down": [11, 8, 13, 10]}},
+    {"box": [0, 6, 9, 2, 9, 13], "faces": {"north": [3, 9, 5, 12], "south": [3, 9, 5, 12], "east": [3, 9, 7, 12], "west": [3, 9, 7, 12], "up": {"uv": [3, 9, 7, 11], "turn": 90}, "down": {"uv": [3, 10, 7, 12], "turn": 90}}},
+    {"box": [0, 12, 9, 2, 15, 13], "faces": {"north": [3, 1, 5, 4], "south": [3, 1, 5, 4], "east": [3, 1, 7, 4], "west": [3, 1, 7, 4], "up": {"uv": [3, 1, 7, 3], "turn": 90}, "down": {"uv": [3, 2, 7, 4], "turn": 90}}},
+    {"box": [14, 6, 13, 16, 15, 15], "faces": {"north": [8, 1, 10, 10], "south": [8, 1, 10, 10], "east": [8, 1, 10, 10], "west": [8, 1, 10, 10], "up": [8, 1, 10, 3], "down": [8, 8, 10, 10]}},
+    {"box": [14, 6, 9, 16, 9, 13], "faces": {"north": [3, 9, 5, 12], "south": [3, 9, 5, 12], "east": [3, 9, 7, 12], "west": [3, 9, 7, 12], "up": {"uv": [3, 9, 7, 11], "turn": 90}, "down": {"uv": [3, 10, 7, 12], "turn": 90}}},
+    {"box": [14, 12, 9, 16, 15, 13], "faces": {"north": [3, 1, 5, 4], "south": [3, 1, 5, 4], "east": [3, 1, 7, 4], "west": [3, 1, 7, 4], "up": {"uv": [3, 1, 7, 3], "turn": 90}, "down": {"uv": [3, 2, 7, 4], "turn": 90}}}
+  ]},
+  "cherry_fence_gate_wall_open": {"like": "template_fence_gate_wall_open", "textures": {"texture": "textures/blocks/cherry_planks"}},
+  "bamboo_fence_gate_wall_open": {"like": "bamboo_fence_gate_open", "move": [0, -3, 0]},
+  "bamboo_fence_inventory": {"textures": {"*": "textures/blocks/bamboo_fence"}, "boxes": [
+    {"box": [6, 0, 0, 10, 16, 4], "faces": {"sides": [0, 0, 4, 16], "up": [4, 0, 8, 4], "down": [4, 0, 8, 4]}},
+    {"box": [6, 0, 12, 10, 16, 16], "faces": {"sides": [0, 0, 4, 16], "up": [4, 0, 8, 4], "down": [4, 0, 8, 4]}},
+    {"box": [7, 6, 4, 9, 9, 12], "faces": {"sides": [8, 0, 16, 3], "north": [11, 2, 13, 3], "south": [11, 2, 13, 3], "up": {"uv": [16, 3, 8, 1], "turn": 270}, "down": {"uv": [8, 1, 16, 3], "turn": 90}}},
+    {"box": [7, 6, -2, 9, 9, 0], "faces": {"sides": [8, 0, 10, 3], "north": [11, 2, 13, 3], "south": [11, 2, 13, 3], "up": {"uv": [10, 3, 8, 1], "turn": 270}, "down": {"uv": [8, 1, 10, 3], "turn": 90}}},
+    {"box": [7, 6, 16, 9, 9, 18], "faces": {"sides": [14, 0, 16, 3], "north": [11, 2, 13, 3], "south": [11, 2, 13, 3], "up": {"uv": [16, 3, 14, 1], "turn": 270}, "down": {"uv": [14, 1, 16, 3], "turn": 90}}},
+    {"box": [7, 12, 4, 9, 15, 12], "faces": {"sides": [8, 0, 16, 3], "north": [11, 2, 13, 3], "south": [11, 2, 13, 3], "up": {"uv": [16, 3, 8, 1], "turn": 270}, "down": {"uv": [8, 1, 16, 3], "turn": 90}}},
+    {"box": [7, 12, -2, 9, 15, 0], "faces": {"sides": [8, 0, 10, 3], "north": [11, 2, 13, 3], "south": [11, 2, 13, 3], "up": {"uv": [10, 3, 8, 1], "turn": 270}, "down": {"uv": [8, 1, 10, 3], "turn": 90}}},
+    {"box": [7, 12, 16, 9, 15, 18], "faces": {"sides": [14, 0, 16, 3], "north": [11, 2, 13, 3], "south": [11, 2, 13, 3], "up": {"uv": [16, 3, 14, 1], "turn": 270}, "down": {"uv": [14, 1, 16, 3], "turn": 90}}}
+  ]},
+  "repeater_plate": {"textures": {"side": "textures/blocks/stone_slab_top", "top": "textures/blocks/repeater_off", "torch": "textures/blocks/redstone_torch_off"}, "boxes": [
+    {"box": [0, 0, 0, 16, 2, 16], "faces": {"sides": "side", "up": "top", "down": "side"}}
+  ]},
+  "repeater_1tick": {"like": "repeater_plate", "boxes": [
+    {"box": [7, 2, 2, 9, 7, 4], "texture": "torch", "faces": {"sides": [7, 6, 9, 11], "up": [7, 6, 9, 8], "down": null}},
+    {"box": [7, 2, 6, 9, 7, 8], "texture": "torch", "faces": {"sides": [7, 6, 9, 11], "up": [7, 6, 9, 8], "down": null}}
+  ]},
+  "repeater_1tick_on": {"like": "repeater_1tick", "textures": {"top": "textures/blocks/repeater_on", "torch": "textures/blocks/redstone_torch_on"}, "boxes": [
+    {"box": [6.5, 4.5, 1.5, 9.5, 7.5, 4.5], "texture": "torch", "faces": {"sides": [7, 5, 9, 6], "up": [7, 5, 9, 6], "down": [7, 5, 9, 6]}, "inside": true},
+    {"box": [6.5, 4.5, 5.5, 9.5, 7.5, 8.5], "texture": "torch", "faces": {"sides": [7, 5, 9, 6], "up": [7, 5, 9, 6], "down": [7, 5, 9, 6]}, "inside": true}
+  ]},
+  "repeater_2tick": {"like": "repeater_plate", "boxes": [
+    {"box": [7, 2, 2, 9, 7, 4], "texture": "torch", "faces": {"sides": [7, 6, 9, 11], "up": [7, 6, 9, 8], "down": null}},
+    {"box": [7, 2, 8, 9, 7, 10], "texture": "torch", "faces": {"sides": [7, 6, 9, 11], "up": [7, 6, 9, 8], "down": null}}
+  ]},
+  "repeater_2tick_on": {"like": "repeater_2tick", "textures": {"top": "textures/blocks/repeater_on", "torch": "textures/blocks/redstone_torch_on"}, "boxes": [
+    {"box": [6.5, 4.5, 1.5, 9.5, 7.5, 4.5], "texture": "torch", "faces": {"sides": [7, 5, 9, 6], "up": [7, 5, 9, 6], "down": [7, 5, 9, 6]}, "inside": true},
+    {"box": [6.5, 4.5, 7.5, 9.5, 7.5, 10.5], "texture": "torch", "faces": {"sides": [7, 5, 9, 6], "up": [7, 5, 9, 6], "down": [7, 5, 9, 6]}, "inside": true}
+  ]},
+  "repeater_3tick": {"like": "repeater_plate", "boxes": [
+    {"box": [7, 2, 2, 9, 7, 4], "texture": "torch", "faces": {"sides": [7, 6, 9, 11], "up": [7, 6, 9, 8], "down": null}},
+    {"box": [7, 2, 10, 9, 7, 12], "texture": "torch", "faces": {"sides": [7, 6, 9, 11], "up": [7, 6, 9, 8], "down": null}}
+  ]},
+  "repeater_3tick_on": {"like": "repeater_3tick", "textures": {"top": "textures/blocks/repeater_on", "torch": "textures/blocks/redstone_torch_on"}, "boxes": [
+    {"box": [6.5, 4.5, 1.5, 9.5, 7.5, 4.5], "texture": "torch", "faces": {"sides": [7, 5, 9, 6], "up": [7, 5, 9, 6], "down": [7, 5, 9, 6]}, "inside": true},
+    {"box": [6.5, 4.5, 9.5, 9.5, 7.5, 12.5], "texture": "torch", "faces": {"sides": [7, 5, 9, 6], "up": [7, 5, 9, 6], "down": [7, 5, 9, 6]}, "inside": true}
+  ]},
+  "repeater_4tick": {"like": "repeater_plate", "boxes": [
+    {"box": [7, 2, 2, 9, 7, 4], "texture": "torch", "faces": {"sides": [7, 6, 9, 11], "up": [7, 6, 9, 8], "down": null}},
+    {"box": [7, 2, 12, 9, 7, 14], "texture": "torch", "faces": {"sides": [7, 6, 9, 11], "up": [7, 6, 9, 8], "down": null}}
+  ]},
+  "repeater_4tick_on": {"like": "repeater_4tick", "textures": {"top": "textures/blocks/repeater_on", "torch": "textures/blocks/redstone_torch_on"}, "boxes": [
+    {"box": [6.5, 4.5, 1.5, 9.5, 7.5, 4.5], "texture": "torch", "faces": {"sides": [7, 5, 9, 6], "up": [7, 5, 9, 6], "down": [7, 5, 9, 6]}, "inside": true},
+    {"box": [6.5, 4.5, 11.5, 9.5, 7.5, 14.5], "texture": "torch", "faces": {"sides": [7, 5, 9, 6], "up": [7, 5, 9, 6], "down": [7, 5, 9, 6]}, "inside": true}
+  ]},
+  "comparator": {"like": "repeater_plate", "textures": {"side": "textures/blocks/stone_slab_top", "top": "textures/blocks/comparator_off", "torch": "textures/blocks/redstone_torch_off", "mode": "textures/blocks/redstone_torch_off"}, "boxes": [
+    {"box": [4, 2, 11, 6, 7, 13], "texture": "torch", "faces": {"sides": [7, 6, 9, 11], "up": [7, 6, 9, 8], "down": null}},
+    {"box": [10, 2, 11, 12, 7, 13], "texture": "torch", "faces": {"sides": [7, 6, 9, 11], "up": [7, 6, 9, 8], "down": null}},
+    {"box": [7, 2, 2, 9, 5, 4], "texture": "mode", "faces": {"sides": [7, 6, 9, 9], "up": [7, 6, 9, 8], "down": null}}
+  ]},
+  "comparator_on": {"like": "comparator", "textures": {"top": "textures/blocks/comparator_on", "torch": "textures/blocks/redstone_torch_on"}},
+  "comparator_subtract": {"like": "comparator", "textures": {"mode": "textures/blocks/redstone_torch_on"}},
+  "comparator_on_subtract": {"like": "comparator_on", "textures": {"mode": "textures/blocks/redstone_torch_on"}},
+  "lever": {"textures": {"base": "textures/blocks/cobblestone", "lever": "textures/blocks/lever"}, "boxes": [
+    {"box": [5, 0, 4, 11, 3, 12], "texture": "base", "faces": {"north": [5, 0, 11, 3], "south": [5, 0, 11, 3], "east": [4, 0, 12, 3], "west": [4, 0, 12, 3]}},
+    {"box": [7, 1, 7, 9, 11, 9], "texture": "lever", "faces": {"sides": [7, 6, 9, 16], "up": [7, 6, 9, 8], "down": null}, "rotation": [45, 0, 0], "around": [8, 1, 8]}
+  ]},
+  "lever_on": {"textures": {"base": "textures/blocks/cobblestone", "lever": "textures/blocks/lever"}, "boxes": [
+    {"box": [5, 0, 4, 11, 3, 12], "texture": "base", "faces": {"north": [5, 0, 11, 3], "south": [5, 0, 11, 3], "east": [4, 0, 12, 3], "west": [4, 0, 12, 3]}},
+    {"box": [7, 1, 7, 9, 11, 9], "texture": "lever", "faces": {"sides": [7, 6, 9, 16], "up": [7, 6, 9, 8], "down": null}, "rotation": [-45, 0, 0], "around": [8, 1, 8]}
+  ]},
+  "piston": {"textures": {"side": "textures/blocks/piston_side", "front": "textures/blocks/piston_top_normal", "back": "textures/blocks/piston_bottom"}, "boxes": [
+    {"box": [0, 0, 0, 16, 16, 16], "texture": "side", "faces": {"north": "front", "south": "back", "east": {"uv": [0, 0, 16, 16], "turn": 90}, "west": {"uv": [0, 0, 16, 16], "turn": 270}, "up": [0, 0, 16, 16], "down": {"uv": [0, 0, 16, 16], "turn": 180}}}
+  ]},
+  "sticky_piston": {"like": "piston", "textures": {"front": "textures/blocks/piston_top_sticky"}},
+  "piston_base": {"textures": {"side": "textures/blocks/piston_side", "inner": "textures/blocks/piston_inner", "back": "textures/blocks/piston_bottom"}, "boxes": [
+    {"box": [0, 0, 4, 16, 16, 16], "texture": "side", "faces": {"north": "inner", "south": "back", "east": {"uv": [0, 4, 16, 16], "turn": 90}, "west": {"uv": [0, 4, 16, 16], "turn": 270}, "up": [0, 4, 16, 16], "down": {"uv": [0, 4, 16, 16], "turn": 180}}}
+  ]},
+  "piston_head": {"textures": {"side": "textures/blocks/piston_side", "front": "textures/blocks/piston_top_normal", "plate": "textures/blocks/piston_top_normal"}, "boxes": [
+    {"box": [0, 0, 0, 16, 16, 4], "texture": "side", "faces": {"north": "front", "south": "plate", "east": {"uv": [0, 0, 16, 4], "turn": 90}, "west": {"uv": [0, 0, 16, 4], "turn": 270}, "up": [0, 0, 16, 4], "down": {"uv": [0, 0, 16, 4], "turn": 180}}},
+    {"box": [6, 6, 4, 10, 10, 20], "texture": "side", "faces": {"north": null, "south": null, "east": [0, 0, 16, 4], "west": [16, 4, 0, 0], "up": {"uv": [0, 0, 16, 4], "turn": 270}, "down": {"uv": [0, 0, 16, 4], "turn": 90}}}
+  ]},
+  "piston_head_sticky": {"like": "piston_head", "textures": {"front": "textures/blocks/piston_top_sticky"}},
+  "anvil": {"textures": {"*": "textures/blocks/anvil_base", "top": "textures/blocks/anvil_top_damaged_0"}, "boxes": [
+    {"box": [2, 0, 2, 14, 4, 14], "faces": {"east": {"uv": [0, 14, 4, 2], "turn": 90}, "west": {"uv": [0, 2, 4, 14], "turn": 90}, "up": {"turn": 180}, "down": {"turn": 180}}},
+    {"box": [4, 4, 3, 12, 5, 13], "faces": {"east": {"uv": [4, 13, 5, 3], "turn": 90}, "west": {"uv": [4, 3, 5, 13], "turn": 90}, "up": {"turn": 180}, "down": {"turn": 180}}},
+    {"box": [6, 5, 4, 10, 10, 12], "faces": {"east": {"uv": [5, 12, 10, 4], "turn": 90}, "west": {"uv": [5, 4, 10, 12], "turn": 90}, "up": {"turn": 180}, "down": {"turn": 180}}},
+    {"box": [3, 10, 0, 13, 16, 16], "faces": {"east": {"uv": [10, 16, 16, 0], "turn": 90}, "west": {"uv": [10, 0, 16, 16], "turn": 90}, "up": {"texture": "top", "turn": 180}, "down": {"turn": 180}}}
+  ]},
+  "chipped_anvil": {"like": "anvil", "textures": {"top": "textures/blocks/anvil_top_damaged_1"}},
+  "damaged_anvil": {"like": "anvil", "textures": {"top": "textures/blocks/anvil_top_damaged_2"}},
+  "bell": {"textures": {"side": "textures/blocks/bell_side", "top": "textures/blocks/bell_top", "bottom": "textures/blocks/bell_bottom", "bar": "textures/blocks/planks_big_oak", "post": "textures/blocks/stone"}, "boxes": [
+    {"box": [5, 6, 5, 11, 13, 11], "faces": {"sides": {"texture": "side", "uv": [1, 0, 7, 7]}, "up": {"texture": "top", "uv": [1, 1, 7, 7]}, "down": null}},
+    {"box": [4, 4, 4, 12, 6, 12], "faces": {"sides": {"texture": "side", "uv": [0, 7, 8, 9]}, "up": {"texture": "top", "uv": [0, 0, 8, 8]}, "down": {"texture": "bottom", "uv": [0, 0, 8, 8]}}}
+  ]},
+  "bell_floor": {"like": "bell", "boxes": [
+    {"box": [2, 13, 7, 14, 15, 9], "texture": "bar", "faces": {"north": [2, 2, 14, 4], "south": [2, 3, 14, 5], "up": [2, 3, 14, 5], "down": [2, 3, 14, 5], "east": [5, 4, 7, 6], "west": [5, 4, 7, 6]}},
+    {"box": [14, 0, 6, 16, 16, 10], "texture": "post", "faces": {"north": [0, 1, 2, 16], "south": [0, 1, 2, 16], "east": [0, 1, 4, 16], "west": [0, 1, 4, 16], "up": [0, 0, 2, 4], "down": [0, 0, 2, 4]}},
+    {"box": [0, 0, 6, 2, 16, 10], "texture": "post", "faces": {"north": [0, 1, 2, 16], "south": [0, 1, 2, 16], "east": [0, 1, 4, 16], "west": [0, 1, 4, 16], "up": [0, 0, 2, 4], "down": [0, 0, 2, 4]}}
+  ]},
+  "bell_ceiling": {"like": "bell", "boxes": [
+    {"box": [7, 13, 7, 9, 16, 9], "texture": "bar", "faces": {"north": [6, 2, 8, 5], "south": [4, 2, 6, 5], "east": [4, 2, 6, 5], "west": [4, 2, 6, 5], "up": [1, 3, 3, 5]}}
+  ]},
+  "bell_wall": {"like": "bell", "boxes": [
+    {"box": [3, 13, 7, 16, 15, 9], "texture": "bar", "faces": {"north": [2, 2, 14, 4], "south": [2, 3, 14, 5], "up": [2, 3, 14, 5], "down": [2, 3, 14, 5], "east": [5, 4, 7, 6], "west": [5, 4, 7, 6]}}
+  ]},
+  "bell_between_walls": {"like": "bell", "boxes": [
+    {"box": [0, 13, 7, 16, 15, 9], "texture": "bar", "faces": {"north": [2, 2, 14, 4], "south": [2, 3, 14, 5], "up": [2, 3, 14, 5], "down": [2, 3, 14, 5], "east": [5, 4, 7, 6], "west": [5, 4, 7, 6]}}
+  ]},
+  "grindstone": {"textures": {"leg": "textures/blocks/log_big_oak", "pivot": "textures/blocks/grindstone_pivot", "round": "textures/blocks/grindstone_round", "side": "textures/blocks/grindstone_side"}, "boxes": [
+    {"box": [2, 0, 6, 4, 7, 10], "texture": "leg", "faces": {"east": [10, 16, 6, 9]}},
+    {"box": [12, 0, 6, 14, 7, 10], "texture": "leg", "faces": {"east": [10, 16, 6, 9]}},
+    {"box": [2, 7, 5, 4, 13, 11], "texture": "pivot", "faces": {"east": [0, 0, 6, 6], "west": [0, 0, 6, 6], "north": [6, 0, 8, 6], "south": [6, 0, 8, 6], "up": [8, 0, 10, 6], "down": [8, 0, 10, 6]}},
+    {"box": [12, 7, 5, 14, 13, 11], "texture": "pivot", "faces": {"east": [0, 0, 6, 6], "west": [0, 0, 6, 6], "north": [6, 0, 8, 6], "south": [6, 0, 8, 6], "up": [8, 0, 10, 6], "down": [8, 0, 10, 6]}},
+    {"box": [4, 4, 2, 12, 16, 14], "faces": {"north": {"texture": "round", "uv": [0, 0, 8, 12]}, "south": {"texture": "round", "uv": [0, 0, 8, 12]}, "up": {"texture": "round", "uv": [0, 0, 8, 12]}, "down": {"texture": "round", "uv": [0, 0, 8, 12]}, "east": {"texture": "side", "uv": [0, 0, 12, 12]}, "west": {"texture": "side", "uv": [0, 0, 12, 12]}}}
+  ]},
+  "stonecutter": {"textures": {"side": "textures/blocks/stonecutter2_side", "top": "textures/blocks/stonecutter2_top", "bottom": "textures/blocks/stonecutter2_bottom", "saw": "textures/blocks/stonecutter2_saw"}, "boxes": [
+    {"box": [0, 0, 0, 16, 9, 16], "faces": {"sides": "side", "up": "top", "down": "bottom"}},
+    {"box": [1, 9, 8, 15, 16, 8], "texture": "saw", "faces": {"north": [1, 9, 15, 16], "south": [15, 9, 1, 16]}}
+  ]},
+  "brewing_stand": {"textures": {"stand": "textures/blocks/brewing_stand", "base": "textures/blocks/brewing_stand_base"}, "boxes": [
+    {"box": [7, 0, 7, 9, 14, 9], "texture": "stand"},
+    {"box": [9, 0, 5, 15, 2, 11], "texture": "base"},
+    {"box": [1, 0, 1, 7, 2, 7], "texture": "base"},
+    {"box": [1, 0, 9, 7, 2, 15], "texture": "base"},
+    {"box": [8, 0, 8, 16, 16, 8], "texture": "stand", "faces": {"north": [16, 0, 8, 16], "south": [8, 0, 16, 16]}},
+    {"box": [8, 0, 8, 16, 16, 8], "texture": "stand", "faces": {"north": [16, 0, 8, 16], "south": [8, 0, 16, 16]}, "rotation": [0, 135, 0], "around": [8, 0, 8]},
+    {"box": [8, 0, 8, 16, 16, 8], "texture": "stand", "faces": {"north": [16, 0, 8, 16], "south": [8, 0, 16, 16]}, "rotation": [0, -135, 0], "around": [8, 0, 8]}
+  ]},
+  "cauldron": {"textures": {"side": "textures/blocks/cauldron_side", "top": "textures/blocks/cauldron_top", "bottom": "textures/blocks/cauldron_bottom", "inner": "textures/blocks/cauldron_inner"}, "boxes": [
+    {"box": [0, 3, 0, 2, 16, 16], "texture": "side", "faces": {"up": "top", "down": "inner"}},
+    {"box": [14, 3, 0, 16, 16, 16], "texture": "side", "faces": {"up": "top", "down": "inner"}},
+    {"box": [2, 3, 0, 14, 16, 2], "texture": "side", "faces": {"up": "top", "down": "inner"}},
+    {"box": [2, 3, 14, 14, 16, 16], "texture": "side", "faces": {"up": "top", "down": "inner"}},
+    {"box": [2, 3, 2, 14, 4, 14], "texture": "inner", "faces": {"sides": null}},
+    {"box": [0, 0, 0, 4, 3, 2], "texture": "side", "faces": {"down": "bottom"}},
+    {"box": [0, 0, 2, 2, 3, 4], "texture": "side", "faces": {"down": "bottom"}},
+    {"box": [12, 0, 0, 16, 3, 2], "texture": "side", "faces": {"down": "bottom"}},
+    {"box": [14, 0, 2, 16, 3, 4], "texture": "side", "faces": {"down": "bottom"}},
+    {"box": [0, 0, 14, 4, 3, 16], "texture": "side", "faces": {"down": "bottom"}},
+    {"box": [0, 0, 12, 2, 3, 14], "texture": "side", "faces": {"down": "bottom"}},
+    {"box": [12, 0, 14, 16, 3, 16], "texture": "side", "faces": {"down": "bottom"}},
+    {"box": [14, 0, 12, 16, 3, 14], "texture": "side", "faces": {"down": "bottom"}}
+  ]},
+  "water_cauldron_level1": {"like": "cauldron", "textures": {"content": "textures/blocks/water_still_grey"}, "boxes": [
+    {"box": [2, 9, 2, 14, 9, 14], "texture": "content", "faces": {"down": null}}
+  ]},
+  "water_cauldron_level2": {"like": "cauldron", "textures": {"content": "textures/blocks/water_still_grey"}, "boxes": [
+    {"box": [2, 12, 2, 14, 12, 14], "texture": "content", "faces": {"down": null}}
+  ]},
+  "water_cauldron_full": {"like": "cauldron", "textures": {"content": "textures/blocks/water_still_grey"}, "boxes": [
+    {"box": [2, 15, 2, 14, 15, 14], "texture": "content", "faces": {"down": null}}
+  ]},
+  "powder_snow_cauldron_level1": {"like": "cauldron", "textures": {"content": "textures/blocks/powder_snow"}, "boxes": [
+    {"box": [2, 9, 2, 14, 9, 14], "texture": "content", "faces": {"down": null}}
+  ]},
+  "powder_snow_cauldron_level2": {"like": "cauldron", "textures": {"content": "textures/blocks/powder_snow"}, "boxes": [
+    {"box": [2, 12, 2, 14, 12, 14], "texture": "content", "faces": {"down": null}}
+  ]},
+  "powder_snow_cauldron_full": {"like": "cauldron", "textures": {"content": "textures/blocks/powder_snow"}, "boxes": [
+    {"box": [2, 15, 2, 14, 15, 14], "texture": "content", "faces": {"down": null}}
+  ]},
+  "lava_cauldron": {"like": "water_cauldron_full", "textures": {"content": "textures/blocks/lava_still"}},
+  "hopper_bowl": {"textures": {"outside": "textures/blocks/hopper_outside", "inside": "textures/blocks/hopper_inside", "top": "textures/blocks/hopper_top"}, "boxes": [
+    {"box": [0, 10, 0, 16, 11, 16], "texture": "outside", "faces": {"up": "inside", "down": {"texture": "inside", "turn": 180}}},
+    {"box": [0, 11, 0, 2, 16, 16], "texture": "outside", "faces": {"up": "top", "down": null}},
+    {"box": [14, 11, 0, 16, 16, 16], "texture": "outside", "faces": {"up": "top", "down": null}},
+    {"box": [2, 11, 0, 14, 16, 2], "texture": "outside", "faces": {"up": "top", "down": null}},
+    {"box": [2, 11, 14, 14, 16, 16], "texture": "outside", "faces": {"up": "top", "down": null}},
+    {"box": [4, 4, 4, 12, 10, 12], "texture": "outside", "faces": {"down": {"texture": "inside", "turn": 180}}}
+  ]},
+  "hopper": {"like": "hopper_bowl", "boxes": [
+    {"box": [6, 0, 6, 10, 4, 10], "texture": "outside", "faces": {"down": {"texture": "inside", "turn": 180}}}
+  ]},
+  "hopper_side": {"like": "hopper_bowl", "boxes": [
+    {"box": [6, 4, 0, 10, 8, 4], "texture": "outside", "faces": {"down": {"texture": "inside", "turn": 180}}}
+  ]},
+  "lectern": {"textures": {"base": "textures/blocks/lectern_base", "front": "textures/blocks/lectern_front", "side": "textures/blocks/lectern_sides", "top": "textures/blocks/lectern_top", "wood": "textures/blocks/planks_oak"}, "boxes": [
+    {"box": [0, 0, 0, 16, 2, 16], "faces": {"north": {"texture": "base", "uv": [0, 14, 16, 16]}, "south": {"texture": "base", "uv": [0, 6, 16, 8]}, "east": {"texture": "base", "uv": [0, 6, 16, 8]}, "west": {"texture": "base", "uv": [0, 6, 16, 8]}, "up": {"texture": "base", "turn": 180}, "down": "wood"}},
+    {"box": [4, 2, 4, 12, 15, 12], "faces": {"north": {"texture": "front", "uv": [0, 0, 8, 13]}, "south": {"texture": "front", "uv": [8, 3, 16, 16]}, "east": {"texture": "side", "uv": [2, 16, 15, 8], "turn": 90}, "west": {"texture": "side", "uv": [2, 8, 15, 16], "turn": 90}, "up": null, "down": null}},
+    {"box": [0, 12, 3, 16, 16, 16], "faces": {"north": {"texture": "side", "uv": [0, 0, 16, 4]}, "south": {"texture": "side", "uv": [0, 4, 16, 8]}, "east": {"texture": "side", "uv": [0, 4, 13, 8]}, "west": {"texture": "side", "uv": [0, 4, 13, 8]}, "up": {"texture": "top", "uv": [0, 1, 16, 14], "turn": 180}, "down": "wood"}, "rotation": [22.5, 0, 0], "around": [8, 8, 8]}
+  ]},
+  "campfire_off": {"textures": {"log": "textures/blocks/campfire_log"}, "boxes": [
+    {"box": [1, 0, 0, 5, 4, 16], "texture": "log", "faces": {"north": [0, 4, 4, 8], "south": [0, 4, 4, 8], "east": [0, 0, 16, 4], "west": [16, 0, 0, 4], "up": {"uv": [0, 0, 16, 4], "turn": 90}, "down": {"uv": [0, 0, 16, 4], "turn": 90}}},
+    {"box": [11, 0, 0, 15, 4, 16], "texture": "log", "faces": {"north": [0, 4, 4, 8], "south": [0, 4, 4, 8], "east": [0, 0, 16, 4], "west": [0, 4, 16, 0], "up": {"uv": [0, 0, 16, 4], "turn": 90}, "down": {"uv": [0, 0, 16, 4], "turn": 90}}},
+    {"box": [0, 3, 1, 16, 7, 5], "texture": "log", "faces": {"east": [0, 4, 4, 8], "west": [0, 4, 4, 8], "north": [0, 0, 16, 4], "south": [16, 0, 0, 4], "up": {"uv": [0, 0, 16, 4], "turn": 180}, "down": [0, 0, 16, 4]}},
+    {"box": [0, 3, 11, 16, 7, 15], "texture": "log", "faces": {"east": [0, 4, 4, 8], "west": [0, 4, 4, 8], "north": [16, 0, 0, 4], "south": [0, 0, 16, 4], "up": {"uv": [0, 0, 16, 4], "turn": 180}, "down": [0, 0, 16, 4]}},
+    {"box": [5, 0, 0, 11, 1, 16], "texture": "log", "faces": {"north": [0, 15, 6, 16], "south": [10, 15, 16, 16], "east": null, "west": null, "up": {"texture": "log", "uv": [0, 8, 16, 14], "turn": 90}, "down": {"uv": [0, 8, 16, 14], "turn": 90}}}
+  ]},
+  "campfire": {"textures": {"log": "textures/blocks/campfire_log", "lit": "textures/blocks/campfire_log_lit", "fire": "textures/blocks/campfire"}, "boxes": [
+    {"box": [1, 0, 0, 5, 4, 16], "texture": "log", "faces": {"north": [0, 4, 4, 8], "south": [0, 4, 4, 8], "east": [0, 0, 16, 4], "west": [16, 0, 0, 4], "up": {"uv": [0, 0, 16, 4], "turn": 90}, "down": {"uv": [0, 0, 16, 4], "turn": 90}}},
+    {"box": [11, 0, 0, 15, 4, 16], "texture": "log", "faces": {"north": [0, 4, 4, 8], "south": [0, 4, 4, 8], "east": [0, 0, 16, 4], "west": [0, 4, 16, 0], "up": {"uv": [0, 0, 16, 4], "turn": 90}, "down": {"uv": [0, 0, 16, 4], "turn": 90}}},
+    {"box": [0, 3, 1, 16, 7, 5], "texture": "log", "faces": {"east": [0, 4, 4, 8], "west": [0, 4, 4, 8], "north": {"texture": "lit", "uv": [0, 0, 16, 4]}, "south": {"texture": "lit", "uv": [16, 0, 0, 4]}, "up": {"uv": [0, 0, 16, 4], "turn": 180}, "down": {"texture": "lit", "uv": [0, 4, 16, 8]}}},
+    {"box": [0, 3, 11, 16, 7, 15], "texture": "log", "faces": {"east": [0, 4, 4, 8], "west": [0, 4, 4, 8], "north": {"texture": "lit", "uv": [16, 0, 0, 4]}, "south": {"texture": "lit", "uv": [0, 0, 16, 4]}, "up": {"uv": [0, 0, 16, 4], "turn": 180}, "down": {"texture": "lit", "uv": [0, 4, 16, 8]}}},
+    {"box": [5, 0, 0, 11, 1, 16], "texture": "log", "faces": {"north": [0, 15, 6, 16], "south": [10, 15, 16, 16], "east": null, "west": null, "up": {"texture": "lit", "uv": [0, 8, 16, 14], "turn": 90}, "down": {"uv": [0, 8, 16, 14], "turn": 90}}},
+    {"box": [-2.18, 1, 8, 18.18, 17, 8], "texture": "fire", "faces": {"sides": [0, 0, 16, 16]}, "rotation": [0, 45, 0]},
+    {"box": [-2.18, 1, 8, 18.18, 17, 8], "texture": "fire", "faces": {"sides": [0, 0, 16, 16]}, "rotation": [0, -45, 0]}
+  ]},
+  "soul_campfire": {"like": "campfire", "textures": {"lit": "textures/blocks/soul_campfire_log_lit", "fire": "textures/blocks/soul_campfire"}},
+  "composter": {"textures": {"side": "textures/blocks/composter_side", "top": "textures/blocks/composter_top", "bottom": "textures/blocks/composter_bottom"}, "boxes": [
+    {"box": [0, 0, 0, 16, 2, 16], "faces": {"sides": "side", "up": "bottom", "down": "bottom"}},
+    {"box": [0, 2, 0, 2, 16, 16], "texture": "side", "faces": {"up": "top"}},
+    {"box": [14, 2, 0, 16, 16, 16], "texture": "side", "faces": {"up": "top"}},
+    {"box": [2, 2, 0, 14, 16, 2], "texture": "side", "faces": {"up": "top"}},
+    {"box": [2, 2, 14, 14, 16, 16], "texture": "side", "faces": {"up": "top"}}
+  ]},
+  "composter_contents1": {"textures": {"*": "textures/blocks/compost"}, "boxes": [
+    {"box": [2, 3, 2, 14, 3, 14], "faces": {"down": null}}
+  ]},
+  "composter_contents2": {"textures": {"*": "textures/blocks/compost"}, "boxes": [
+    {"box": [2, 5, 2, 14, 5, 14], "faces": {"down": null}}
+  ]},
+  "composter_contents3": {"textures": {"*": "textures/blocks/compost"}, "boxes": [
+    {"box": [2, 7, 2, 14, 7, 14], "faces": {"down": null}}
+  ]},
+  "composter_contents4": {"textures": {"*": "textures/blocks/compost"}, "boxes": [
+    {"box": [2, 9, 2, 14, 9, 14], "faces": {"down": null}}
+  ]},
+  "composter_contents5": {"textures": {"*": "textures/blocks/compost"}, "boxes": [
+    {"box": [2, 11, 2, 14, 11, 14], "faces": {"down": null}}
+  ]},
+  "composter_contents6": {"textures": {"*": "textures/blocks/compost"}, "boxes": [
+    {"box": [2, 13, 2, 14, 13, 14], "faces": {"down": null}}
+  ]},
+  "composter_contents7": {"textures": {"*": "textures/blocks/compost"}, "boxes": [
+    {"box": [2, 15, 2, 14, 15, 14], "faces": {"down": null}}
+  ]},
+  "composter_contents_ready": {"like": "composter_contents7", "textures": {"*": "textures/blocks/compost_ready"}},
+  "scaffolding_stable": {"textures": {"side": "textures/blocks/scaffolding_side", "top": "textures/blocks/scaffolding_top", "bottom": "textures/blocks/scaffolding_bottom"}, "boxes": [
+    {"box": [0, 16, 0, 16, 16, 16], "texture": "top", "faces": {"down": [0, 16, 16, 0]}},
+    {"box": [0, 0, 0, 2, 16, 2], "texture": "side", "faces": {"down": "bottom"}},
+    {"box": [0, 0, 14, 2, 16, 16], "texture": "side", "faces": {"down": "bottom"}},
+    {"box": [14, 0, 0, 16, 16, 2], "texture": "side", "faces": {"down": "bottom"}},
+    {"box": [14, 0, 14, 16, 16, 16], "texture": "side", "faces": {"down": "bottom"}},
+    {"box": [2, 14, 0, 14, 16, 2], "texture": "side", "faces": {"north": [2, 0, 14, 2], "south": null, "east": [14, 0, 2, 2], "west": [14, 0, 2, 2], "up": null, "down": "bottom"}},
+    {"box": [2, 14, 14, 14, 16, 16], "texture": "side", "faces": {"north": [14, 0, 2, 2], "south": [2, 0, 14, 2], "east": [14, 0, 2, 2], "west": [14, 0, 2, 2], "up": null, "down": "bottom"}},
+    {"box": [0, 14, 2, 2, 16, 14], "texture": "side", "faces": {"north": [2, 0, 14, 2], "south": [2, 0, 14, 2], "east": [2, 0, 14, 2], "west": [14, 0, 2, 2], "up": null, "down": "bottom"}},
+    {"box": [14, 14, 2, 16, 16, 14], "texture": "side", "faces": {"north": [2, 0, 14, 2], "south": [2, 0, 14, 2], "east": [14, 0, 2, 2], "west": null, "up": null, "down": "bottom"}}
+  ]},
+  "scaffolding_unstable": {"like": "scaffolding_stable", "boxes": [
+    {"box": [2, 0, 0, 14, 2, 2], "texture": "side", "faces": {"north": [2, 0, 14, 2], "south": null, "east": [14, 0, 2, 2], "west": [14, 0, 2, 2], "up": null, "down": "bottom"}},
+    {"box": [2, 0, 14, 14, 2, 16], "texture": "side", "faces": {"north": [14, 0, 2, 2], "south": [2, 0, 14, 2], "east": [14, 0, 2, 2], "west": [14, 0, 2, 2], "up": null, "down": "bottom"}},
+    {"box": [0, 0, 2, 2, 2, 14], "texture": "side", "faces": {"north": [2, 0, 14, 2], "south": [2, 0, 14, 2], "east": [2, 0, 14, 2], "west": [14, 0, 2, 2], "up": null, "down": "bottom"}},
+    {"box": [14, 0, 2, 16, 2, 14], "texture": "side", "faces": {"north": [2, 0, 14, 2], "south": [2, 0, 14, 2], "east": [14, 0, 2, 2], "west": null, "up": null, "down": "bottom"}},
+    {"box": [0, 2, 0, 16, 2, 16], "texture": "top", "faces": {"down": [0, 16, 16, 0]}}
+  ]},
+  "skull": {"textureSize": [64, 32], "boxes": [
+    {"box": [4, 0, 4, 12, 8, 12], "unfold": [0, 0]}
+  ]},
+  "head": {"textureSize": [64, 64], "boxes": [
+    {"box": [4, 0, 4, 12, 8, 12], "unfold": [0, 0]},
+    {"box": [4, 0, 4, 12, 8, 12], "unfold": [32, 0], "grow": 0.25}
+  ]},
+  "sign_board": {"textureSize": [64, 32], "boxes": [
+    {"box": [0, 9, 7.33, 16, 17, 8.67], "texture": "skin", "faces": {"up": [2, 0, 26, 2], "down": [26, 0, 50, 2], "east": [26, 2, 28, 14], "west": [0, 2, 2, 14]}, "unfold": [0, 0, 24, 12, 2]}
+  ]},
+  "standing_sign": {"like": "sign_board", "boxes": [
+    {"box": [7.33, 0, 7.33, 8.67, 9, 8.67], "texture": "skin", "faces": {"sides": [0, 16, 2, 28], "down": [2, 16, 4, 28]}, "unfold": [0, 14, 2, 12, 2]}
+  ]},
+  "wall_sign": {"textureSize": [64, 32], "boxes": [
+    {"box": [0, 4, 14.67, 16, 12, 16], "texture": "skin", "faces": {"up": [2, 0, 26, 2], "down": [26, 0, 50, 2], "east": [26, 2, 28, 14], "west": [0, 2, 2, 14]}, "unfold": [0, 0, 24, 12, 2]}
+  ]},
+  "hanging_sign": {"textureSize": [64, 32], "boxes": [
+    {"box": [1, 0, 7, 15, 10, 9], "texture": "skin", "faces": {"sides": [2, 14, 16, 24], "up": [16, 24, 2, 14], "down": [16, 24, 2, 14]}},
+    {"box": [0, 10, 8, 3, 16, 8], "texture": "skin", "faces": {"north": [0, 6, 3, 12], "south": [0, 6, 3, 12]}},
+    {"box": [11, 10, 8, 14, 16, 8], "texture": "skin", "faces": {"north": [0, 6, 3, 12], "south": [0, 6, 3, 12]}}
+  ]},
+  "wall_hanging_sign": {"like": "hanging_sign", "boxes": [
+    {"box": [0, 14, 6, 16, 16, 10], "texture": "skin", "faces": {"sides": [4, 0, 20, 4], "up": [20, 4, 4, 0], "down": [20, 4, 4, 0]}}
+  ]},
+  "shulker": {"textureSize": [64, 64], "boxes": [
+    {"box": [0, 4, 0, 16, 16, 16], "unfold": [0, 0]},
+    {"box": [0, 0, 0, 16, 8, 16], "unfold": [0, 28]}
+  ]},
+  "conduit": {"textures": {"*": "textures/blocks/conduit_base"}, "textureSize": [24, 12], "boxes": [
+    {"box": [5, 5, 5, 11, 11, 11], "unfold": [0, 0]}
+  ]},
+  "piglin_head": {"textures": {"*": "textures/entity/piglin/piglin"}, "textureSize": [64, 64], "boxes": [
+    {"box": [3, 0, 4, 13, 8, 12], "unfold": [0, 0]},
+    {"box": [6, 0, 3, 10, 4, 4], "unfold": [31, 1]},
+    {"box": [5, 0, 3, 6, 2, 4], "unfold": [2, 4]},
+    {"box": [10, 0, 3, 11, 2, 4], "unfold": [2, 0]},
+    {"box": [12, 1, 6, 13, 6, 10], "unfold": [51, 6], "rotation": [0, 0, 30], "around": [13, 6, 8]},
+    {"box": [3, 1, 6, 4, 6, 10], "unfold": [39, 6], "rotation": [0, 0, -30], "around": [3, 6, 8]}
+  ]},
+  "pink_petals_1": {"textures": {"*": "textures/blocks/pink_petals", "stem": "textures/blocks/pink_petals_stem"}, "boxes": [
+    {"box": [0, 3, 0, 8, 3, 8], "faces": {"up": [0, 0, 8, 8], "down": [0, 8, 8, 0]}},
+    {"box": [3.98, 0, 1.5, 4.98, 3, 1.5], "texture": "stem", "faces": {"north": [0, 4, 1, 7], "south": [0, 4, 1, 7]}, "rotation": [0, 45, 0]},
+    {"box": [3.98, 0, 1.5, 4.98, 3, 1.5], "texture": "stem", "faces": {"north": [0, 4, 1, 7], "south": [0, 4, 1, 7]}, "rotation": [0, -45, 0]},
+    {"box": [0.98, 0, 5.5, 1.98, 3, 5.5], "texture": "stem", "faces": {"north": [0, 4, 1, 7], "south": [0, 4, 1, 7]}, "rotation": [0, 45, 0]},
+    {"box": [0.98, 0, 5.5, 1.98, 3, 5.5], "texture": "stem", "faces": {"north": [0, 4, 1, 7], "south": [0, 4, 1, 7]}, "rotation": [0, -45, 0]},
+    {"box": [5.98, 0, 6.5, 6.98, 3, 6.5], "texture": "stem", "faces": {"north": [0, 4, 1, 7], "south": [0, 4, 1, 7]}, "rotation": [0, 45, 0]},
+    {"box": [5.98, 0, 6.5, 6.98, 3, 6.5], "texture": "stem", "faces": {"north": [0, 4, 1, 7], "south": [0, 4, 1, 7]}, "rotation": [0, -45, 0]}
+  ]},
+  "pink_petals_2": {"textures": {"*": "textures/blocks/pink_petals", "stem": "textures/blocks/pink_petals_stem"}, "boxes": [
+    {"box": [0, 1, 8, 8, 1, 16], "faces": {"up": [0, 8, 8, 16], "down": [0, 16, 8, 8]}},
+    {"box": [3.98, 0, 11.5, 4.98, 1, 11.5], "texture": "stem", "faces": {"north": [0, 6, 1, 7], "south": [0, 6, 1, 7]}, "rotation": [0, 45, 0]},
+    {"box": [3.98, 0, 11.5, 4.98, 1, 11.5], "texture": "stem", "faces": {"north": [0, 6, 1, 7], "south": [0, 6, 1, 7]}, "rotation": [0, -45, 0]}
+  ]},
+  "pink_petals_3": {"textures": {"*": "textures/blocks/pink_petals", "stem": "textures/blocks/pink_petals_stem"}, "boxes": [
+    {"box": [8, 2, 8, 16, 2, 16], "faces": {"up": [8, 8, 16, 16], "down": [8, 16, 16, 8]}},
+    {"box": [8.98, 0, 9.5, 9.98, 2, 9.5], "texture": "stem", "faces": {"north": [0, 5, 1, 7], "south": [0, 5, 1, 7]}, "rotation": [0, 45, 0]},
+    {"box": [8.98, 0, 9.5, 9.98, 2, 9.5], "texture": "stem", "faces": {"north": [0, 5, 1, 7], "south": [0, 5, 1, 7]}, "rotation": [0, -45, 0]},
+    {"box": [13.98, 0, 10.5, 14.98, 2, 10.5], "texture": "stem", "faces": {"north": [0, 5, 1, 7], "south": [0, 5, 1, 7]}, "rotation": [0, 45, 0]},
+    {"box": [13.98, 0, 10.5, 14.98, 2, 10.5], "texture": "stem", "faces": {"north": [0, 5, 1, 7], "south": [0, 5, 1, 7]}, "rotation": [0, -45, 0]},
+    {"box": [11.48, 0, 14, 12.48, 2, 14], "texture": "stem", "faces": {"north": [0, 5, 1, 7], "south": [0, 5, 1, 7]}, "rotation": [0, 45, 0]},
+    {"box": [11.48, 0, 14, 12.48, 2, 14], "texture": "stem", "faces": {"north": [0, 5, 1, 7], "south": [0, 5, 1, 7]}, "rotation": [0, -45, 0]}
+  ]},
+  "pink_petals_4": {"textures": {"*": "textures/blocks/pink_petals", "stem": "textures/blocks/pink_petals_stem"}, "boxes": [
+    {"box": [8, 2, 0, 16, 2, 8], "faces": {"up": [8, 0, 16, 8], "down": [8, 8, 16, 0]}},
+    {"box": [10.98, 0, 3.5, 11.98, 2, 3.5], "texture": "stem", "faces": {"north": [0, 5, 1, 7], "south": [0, 5, 1, 7]}, "rotation": [0, 45, 0]},
+    {"box": [10.98, 0, 3.5, 11.98, 2, 3.5], "texture": "stem", "faces": {"north": [0, 5, 1, 7], "south": [0, 5, 1, 7]}, "rotation": [0, -45, 0]}
+  ]},
+  "wildflowers_1": {"textures": {"*": "textures/blocks/wildflowers", "stem": "textures/blocks/wildflowers_stem"}, "boxes": [
+    {"box": [0, 3, 0, 8, 3, 8], "faces": {"up": [0, 0, 8, 8], "down": [0, 8, 8, 0]}},
+    {"box": [3.98, 0, 1.5, 4.98, 3, 1.5], "texture": "stem", "faces": {"north": [0, 4, 1, 7], "south": [0, 4, 1, 7]}, "rotation": [0, 45, 0]},
+    {"box": [3.98, 0, 1.5, 4.98, 3, 1.5], "texture": "stem", "faces": {"north": [0, 4, 1, 7], "south": [0, 4, 1, 7]}, "rotation": [0, -45, 0]},
+    {"box": [0.98, 0, 5.5, 1.98, 3, 5.5], "texture": "stem", "faces": {"north": [0, 4, 1, 7], "south": [0, 4, 1, 7]}, "rotation": [0, 45, 0]},
+    {"box": [0.98, 0, 5.5, 1.98, 3, 5.5], "texture": "stem", "faces": {"north": [0, 4, 1, 7], "south": [0, 4, 1, 7]}, "rotation": [0, -45, 0]},
+    {"box": [5.98, 0, 6.5, 6.98, 3, 6.5], "texture": "stem", "faces": {"north": [0, 4, 1, 7], "south": [0, 4, 1, 7]}, "rotation": [0, 45, 0]},
+    {"box": [5.98, 0, 6.5, 6.98, 3, 6.5], "texture": "stem", "faces": {"north": [0, 4, 1, 7], "south": [0, 4, 1, 7]}, "rotation": [0, -45, 0]}
+  ]},
+  "wildflowers_2": {"textures": {"*": "textures/blocks/wildflowers", "stem": "textures/blocks/wildflowers_stem"}, "boxes": [
+    {"box": [0, 1, 8, 8, 1, 16], "faces": {"up": [0, 8, 8, 16], "down": [0, 16, 8, 8]}},
+    {"box": [3.98, 0, 11.5, 4.98, 1, 11.5], "texture": "stem", "faces": {"north": [0, 6, 1, 7], "south": [0, 6, 1, 7]}, "rotation": [0, 45, 0]},
+    {"box": [3.98, 0, 11.5, 4.98, 1, 11.5], "texture": "stem", "faces": {"north": [0, 6, 1, 7], "south": [0, 6, 1, 7]}, "rotation": [0, -45, 0]}
+  ]},
+  "wildflowers_3": {"textures": {"*": "textures/blocks/wildflowers", "stem": "textures/blocks/wildflowers_stem"}, "boxes": [
+    {"box": [8, 2, 8, 16, 2, 16], "faces": {"up": [8, 8, 16, 16], "down": [8, 16, 16, 8]}},
+    {"box": [8.98, 0, 9.5, 9.98, 2, 9.5], "texture": "stem", "faces": {"north": [0, 5, 1, 7], "south": [0, 5, 1, 7]}, "rotation": [0, 45, 0]},
+    {"box": [8.98, 0, 9.5, 9.98, 2, 9.5], "texture": "stem", "faces": {"north": [0, 5, 1, 7], "south": [0, 5, 1, 7]}, "rotation": [0, -45, 0]},
+    {"box": [13.98, 0, 10.5, 14.98, 2, 10.5], "texture": "stem", "faces": {"north": [0, 5, 1, 7], "south": [0, 5, 1, 7]}, "rotation": [0, 45, 0]},
+    {"box": [13.98, 0, 10.5, 14.98, 2, 10.5], "texture": "stem", "faces": {"north": [0, 5, 1, 7], "south": [0, 5, 1, 7]}, "rotation": [0, -45, 0]},
+    {"box": [11.48, 0, 14, 12.48, 2, 14], "texture": "stem", "faces": {"north": [0, 5, 1, 7], "south": [0, 5, 1, 7]}, "rotation": [0, 45, 0]},
+    {"box": [11.48, 0, 14, 12.48, 2, 14], "texture": "stem", "faces": {"north": [0, 5, 1, 7], "south": [0, 5, 1, 7]}, "rotation": [0, -45, 0]}
+  ]},
+  "wildflowers_4": {"textures": {"*": "textures/blocks/wildflowers", "stem": "textures/blocks/wildflowers_stem"}, "boxes": [
+    {"box": [8, 2, 0, 16, 2, 8], "faces": {"up": [8, 0, 16, 8], "down": [8, 8, 16, 0]}},
+    {"box": [10.98, 0, 3.5, 11.98, 2, 3.5], "texture": "stem", "faces": {"north": [0, 5, 1, 7], "south": [0, 5, 1, 7]}, "rotation": [0, 45, 0]},
+    {"box": [10.98, 0, 3.5, 11.98, 2, 3.5], "texture": "stem", "faces": {"north": [0, 5, 1, 7], "south": [0, 5, 1, 7]}, "rotation": [0, -45, 0]}
+  ]},
+  "leaf_litter_1": {"textures": {"*": "textures/blocks/leaf_litter"}, "boxes": [
+    {"box": [0, 0.25, 0, 8, 0.25, 8], "faces": {"up": [0, 0, 8, 8], "down": [0, 8, 8, 0]}}
+  ]},
+  "leaf_litter_2": {"textures": {"*": "textures/blocks/leaf_litter"}, "boxes": [
+    {"box": [0, 0.25, 0, 8, 0.25, 16], "faces": {"up": [0, 0, 8, 16], "down": [0, 16, 8, 0]}}
+  ]},
+  "leaf_litter_3": {"textures": {"*": "textures/blocks/leaf_litter"}, "boxes": [
+    {"box": [8, 0.25, 8, 16, 0.25, 16], "faces": {"up": [8, 8, 16, 16], "down": [8, 16, 16, 8]}}
+  ]},
+  "leaf_litter_4": {"textures": {"*": "textures/blocks/leaf_litter"}, "boxes": [
+    {"box": [0, 0.25, 0, 16, 0.25, 16], "faces": {"up": [0, 0, 16, 16], "down": [0, 16, 16, 0]}}
+  ]},
+  "turtle_egg": {"textures": {"*": "textures/blocks/turtle_egg_not_cracked"}, "boxes": [
+    {"box": [5, 0, 4, 9, 7, 8], "faces": {"sides": [1, 4, 5, 11], "up": [0, 0, 4, 4], "down": [0, 0, 4, 4]}}
+  ]},
+  "two_turtle_eggs": {"like": "turtle_egg", "boxes": [
+    {"box": [1, 0, 7, 5, 5, 11], "faces": {"sides": [10, 10, 14, 15], "up": [6, 7, 10, 11], "down": [6, 7, 10, 11]}}
+  ]},
+  "three_turtle_eggs": {"like": "two_turtle_eggs", "boxes": [
+    {"box": [11, 0, 7, 14, 4, 10], "faces": {"sides": [8, 3, 11, 7], "up": [5, 0, 8, 3], "down": [5, 0, 8, 3]}}
+  ]},
+  "four_turtle_eggs": {"like": "three_turtle_eggs", "boxes": [
+    {"box": [6, 0, 9, 10, 4, 13], "faces": {"sides": [4, 11, 8, 15], "up": [0, 11, 4, 15], "down": [0, 11, 4, 15]}}
+  ]},
+  "slightly_cracked_turtle_egg": {"like": "turtle_egg", "textures": {"*": "textures/blocks/turtle_egg_slightly_cracked"}},
+  "two_slightly_cracked_turtle_eggs": {"like": "two_turtle_eggs", "textures": {"*": "textures/blocks/turtle_egg_slightly_cracked"}},
+  "three_slightly_cracked_turtle_eggs": {"like": "three_turtle_eggs", "textures": {"*": "textures/blocks/turtle_egg_slightly_cracked"}},
+  "four_slightly_cracked_turtle_eggs": {"like": "four_turtle_eggs", "textures": {"*": "textures/blocks/turtle_egg_slightly_cracked"}},
+  "very_cracked_turtle_egg": {"like": "turtle_egg", "textures": {"*": "textures/blocks/turtle_egg_very_cracked"}},
+  "two_very_cracked_turtle_eggs": {"like": "two_turtle_eggs", "textures": {"*": "textures/blocks/turtle_egg_very_cracked"}},
+  "three_very_cracked_turtle_eggs": {"like": "three_turtle_eggs", "textures": {"*": "textures/blocks/turtle_egg_very_cracked"}},
+  "four_very_cracked_turtle_eggs": {"like": "four_turtle_eggs", "textures": {"*": "textures/blocks/turtle_egg_very_cracked"}},
+  "sea_pickle": {"textures": {"*": "textures/blocks/sea_pickle"}, "boxes": [
+    {"box": [6, 0, 6, 10, 6, 10], "faces": {"north": [4, 5, 8, 11], "east": [12, 5, 16, 11], "south": [0, 5, 4, 11], "west": [8, 5, 12, 11], "up": [4, 1, 8, 5], "down": [8, 1, 12, 5]}},
+    {"box": [6, 5.8, 6, 10, 5.8, 10], "faces": {"up": [8, 1, 12, 5], "down": null}},
+    {"box": [7.3, 5.2, 8, 8.7, 8.7, 8], "faces": {"north": [15, 0, 13, 5], "south": [13, 0, 15, 5]}, "rotation": [0, 45, 0]},
+    {"box": [7.3, 5.2, 8, 8.7, 8.7, 8], "faces": {"north": [1, 0, 3, 5], "south": [3, 0, 1, 5]}, "rotation": [0, -45, 0]}
+  ]},
+  "two_sea_pickles": {"textures": {"*": "textures/blocks/sea_pickle"}, "boxes": [
+    {"box": [3, 0, 3, 7, 6, 7], "faces": {"north": [4, 5, 8, 11], "east": [12, 5, 16, 11], "south": [0, 5, 4, 11], "west": [8, 5, 12, 11], "up": [4, 1, 8, 5], "down": [8, 1, 12, 5]}},
+    {"box": [3, 5.8, 3, 7, 5.8, 7], "faces": {"up": [8, 1, 12, 5], "down": null}},
+    {"box": [4.3, 5.2, 5, 5.7, 8.7, 5], "faces": {"north": [15, 0, 13, 5], "south": [13, 0, 15, 5]}, "rotation": [0, 45, 0]},
+    {"box": [4.3, 5.2, 5, 5.7, 8.7, 5], "faces": {"north": [1, 0, 3, 5], "south": [3, 0, 1, 5]}, "rotation": [0, -45, 0]},
+    {"box": [8, 0, 8, 12, 4, 12], "faces": {"north": [4, 5, 8, 9], "east": [12, 5, 16, 9], "south": [0, 5, 4, 9], "west": [8, 5, 12, 9], "up": [4, 1, 8, 5], "down": [8, 1, 12, 5]}},
+    {"box": [8, 3.8, 8, 12, 3.8, 12], "faces": {"up": [8, 1, 12, 5], "down": null}},
+    {"box": [9.3, 3.2, 10, 10.7, 6.7, 10], "faces": {"north": [15, 0, 13, 5], "south": [13, 0, 15, 5]}, "rotation": [0, 45, 0]},
+    {"box": [9.3, 3.2, 10, 10.7, 6.7, 10], "faces": {"north": [1, 0, 3, 5], "south": [3, 0, 1, 5]}, "rotation": [0, -45, 0]}
+  ]},
+  "three_sea_pickles": {"textures": {"*": "textures/blocks/sea_pickle"}, "boxes": [
+    {"box": [6, 0, 9, 10, 6, 13], "faces": {"north": [4, 5, 8, 11], "east": [12, 5, 16, 11], "south": [0, 5, 4, 11], "west": [8, 5, 12, 11], "up": [4, 1, 8, 5], "down": [8, 1, 12, 5]}},
+    {"box": [6, 5.8, 9, 10, 5.8, 13], "faces": {"up": [8, 1, 12, 5], "down": null}},
+    {"box": [7.3, 5.2, 11, 8.7, 8.7, 11], "faces": {"north": [15, 0, 13, 5], "south": [13, 0, 15, 5]}, "rotation": [0, 45, 0]},
+    {"box": [7.3, 5.2, 11, 8.7, 8.7, 11], "faces": {"north": [1, 0, 3, 5], "south": [3, 0, 1, 5]}, "rotation": [0, -45, 0]},
+    {"box": [2, 0, 2, 6, 4, 6], "faces": {"north": [4, 5, 8, 9], "east": [12, 5, 16, 9], "south": [0, 5, 4, 9], "west": [8, 5, 12, 9], "up": [4, 1, 8, 5], "down": [8, 1, 12, 5]}},
+    {"box": [2, 3.8, 2, 6, 3.8, 6], "faces": {"up": [8, 1, 12, 5], "down": null}},
+    {"box": [3.3, 3.2, 4, 4.7, 6.7, 4], "faces": {"north": [15, 0, 13, 5], "south": [13, 0, 15, 5]}, "rotation": [0, 45, 0]},
+    {"box": [3.3, 3.2, 4, 4.7, 6.7, 4], "faces": {"north": [1, 0, 3, 5], "south": [3, 0, 1, 5]}, "rotation": [0, -45, 0]},
+    {"box": [8, 0, 4, 12, 6, 8], "faces": {"north": [4, 5, 8, 11], "east": [12, 5, 16, 11], "south": [0, 5, 4, 11], "west": [8, 5, 12, 11], "up": [4, 1, 8, 5], "down": [8, 1, 12, 5]}},
+    {"box": [8, 5.8, 4, 12, 5.8, 8], "faces": {"up": [8, 1, 12, 5], "down": null}},
+    {"box": [9.3, 5.2, 6, 10.7, 8.7, 6], "faces": {"north": [15, 0, 13, 5], "south": [13, 0, 15, 5]}, "rotation": [0, 45, 0]},
+    {"box": [9.3, 5.2, 6, 10.7, 8.7, 6], "faces": {"north": [1, 0, 3, 5], "south": [3, 0, 1, 5]}, "rotation": [0, -45, 0]}
+  ]},
+  "four_sea_pickles": {"textures": {"*": "textures/blocks/sea_pickle"}, "boxes": [
+    {"box": [2, 0, 2, 6, 6, 6], "faces": {"north": [4, 5, 8, 11], "east": [12, 5, 16, 11], "south": [0, 5, 4, 11], "west": [8, 5, 12, 11], "up": [4, 1, 8, 5], "down": [8, 1, 12, 5]}},
+    {"box": [2, 5.8, 2, 6, 5.8, 6], "faces": {"up": [8, 1, 12, 5], "down": null}},
+    {"box": [3.3, 5.2, 4, 4.7, 8.7, 4], "faces": {"north": [15, 0, 13, 5], "south": [13, 0, 15, 5]}, "rotation": [0, 45, 0]},
+    {"box": [3.3, 5.2, 4, 4.7, 8.7, 4], "faces": {"north": [1, 0, 3, 5], "south": [3, 0, 1, 5]}, "rotation": [0, -45, 0]},
+    {"box": [9, 0, 10, 13, 4, 14], "faces": {"north": [4, 5, 8, 9], "east": [12, 5, 16, 9], "south": [0, 5, 4, 9], "west": [8, 5, 12, 9], "up": [4, 1, 8, 5], "down": [8, 1, 12, 5]}},
+    {"box": [9, 3.8, 10, 13, 3.8, 14], "faces": {"up": [8, 1, 12, 5], "down": null}},
+    {"box": [10.3, 3.2, 12, 11.7, 6.7, 12], "faces": {"north": [15, 0, 13, 5], "south": [13, 0, 15, 5]}, "rotation": [0, 45, 0]},
+    {"box": [10.3, 3.2, 12, 11.7, 6.7, 12], "faces": {"north": [1, 0, 3, 5], "south": [3, 0, 1, 5]}, "rotation": [0, -45, 0]},
+    {"box": [9, 0, 2, 13, 6, 6], "faces": {"north": [4, 5, 8, 11], "east": [12, 5, 16, 11], "south": [0, 5, 4, 11], "west": [8, 5, 12, 11], "up": [4, 1, 8, 5], "down": [8, 1, 12, 5]}},
+    {"box": [9, 5.8, 2, 13, 5.8, 6], "faces": {"up": [8, 1, 12, 5], "down": null}},
+    {"box": [10.3, 5.2, 4, 11.7, 8.7, 4], "faces": {"north": [15, 0, 13, 5], "south": [13, 0, 15, 5]}, "rotation": [0, 45, 0]},
+    {"box": [10.3, 5.2, 4, 11.7, 8.7, 4], "faces": {"north": [1, 0, 3, 5], "south": [3, 0, 1, 5]}, "rotation": [0, -45, 0]},
+    {"box": [2, 0, 8, 6, 7, 12], "faces": {"north": [4, 5, 8, 12], "east": [12, 5, 16, 12], "south": [0, 5, 4, 12], "west": [8, 5, 12, 12], "up": [4, 1, 8, 5], "down": [8, 1, 12, 5]}},
+    {"box": [2, 6.8, 8, 6, 6.8, 12], "faces": {"up": [8, 1, 12, 5], "down": null}},
+    {"box": [3.3, 6.2, 10, 4.7, 9.7, 10], "faces": {"north": [15, 0, 13, 5], "south": [13, 0, 15, 5]}, "rotation": [0, 45, 0]},
+    {"box": [3.3, 6.2, 10, 4.7, 9.7, 10], "faces": {"north": [1, 0, 3, 5], "south": [3, 0, 1, 5]}, "rotation": [0, -45, 0]}
+  ]},
+  "oak_shelf_inventory": {"textures": {"*": "textures/blocks/oak_shelf"}, "textureSize": [32, 32], "boxes": [
+    {"box": [0, 0, 13, 16, 16, 16], "faces": {"north": [0, 4, 16, 12], "south": [16, 0, 32, 16], "east": [16, 0, 19, 16], "west": [29, 0, 32, 16], "up": [32, 10, 16, 7], "down": [32, 12, 16, 9]}},
+    {"box": [0, 12, 11, 16, 16, 13], "faces": {"north": [0, 0, 16, 4], "south": null, "up": [32, 12, 16, 10], "down": [16, 10, 32, 12]}},
+    {"box": [0, 0, 11, 16, 4, 13], "faces": {"north": [0, 12, 16, 16], "south": null, "up": [16, 7, 32, 9], "down": [32, 9, 16, 7]}}
+  ]},
+  "acacia_shelf_inventory": {"like": "oak_shelf_inventory", "textures": {"*": "textures/blocks/acacia_shelf"}},
+  "bamboo_shelf_inventory": {"like": "oak_shelf_inventory", "textures": {"*": "textures/blocks/bamboo_shelf"}},
+  "birch_shelf_inventory": {"like": "oak_shelf_inventory", "textures": {"*": "textures/blocks/birch_shelf"}},
+  "cherry_shelf_inventory": {"like": "oak_shelf_inventory", "textures": {"*": "textures/blocks/cherry_shelf"}},
+  "crimson_shelf_inventory": {"like": "oak_shelf_inventory", "textures": {"*": "textures/blocks/crimson_shelf"}},
+  "dark_oak_shelf_inventory": {"like": "oak_shelf_inventory", "textures": {"*": "textures/blocks/dark_oak_shelf"}},
+  "jungle_shelf_inventory": {"like": "oak_shelf_inventory", "textures": {"*": "textures/blocks/jungle_shelf"}},
+  "mangrove_shelf_inventory": {"like": "oak_shelf_inventory", "textures": {"*": "textures/blocks/mangrove_shelf"}},
+  "pale_oak_shelf_inventory": {"like": "oak_shelf_inventory", "textures": {"*": "textures/blocks/pale_oak_shelf"}},
+  "spruce_shelf_inventory": {"like": "oak_shelf_inventory", "textures": {"*": "textures/blocks/spruce_shelf"}},
+  "warped_shelf_inventory": {"like": "oak_shelf_inventory", "textures": {"*": "textures/blocks/warped_shelf"}},
+  "tripwire_hook": {"textures": {"*": "textures/blocks/trip_wire_source", "wood": "textures/blocks/planks_oak"}, "boxes": [
+    {"box": [6, 1, 14, 10, 9, 16], "texture": "wood", "faces": {"up": [6, 0, 10, 2], "east": [14, 7, 16, 15], "west": [0, 7, 2, 15], "down": [6, 14, 10, 16]}},
+    {"box": [7.4, 5.2, 10, 8.8, 6.8, 14], "texture": "wood", "faces": {"east": [9, 9, 14, 11], "west": [2, 9, 7, 11], "up": [7, 2, 9, 7], "down": [7, 5, 9, 10]}, "rotation": [-45, 0, 0], "around": [8, 6, 14]},
+    {"box": [6.2, 7.5, 7.9, 9.8, 8.3, 9.1], "faces": {"sides": [5, 3, 11, 4], "east": [5, 3, 7, 4], "west": [5, 3, 7, 4], "up": [5, 3, 11, 5], "down": [5, 3, 11, 5]}, "rotation": [45, 0, 0], "around": [8, 7.9, 9.7]},
+    {"box": [6.2, 7.5, 10.3, 9.8, 8.3, 11.5], "faces": {"sides": [5, 3, 11, 4], "east": [5, 3, 7, 4], "west": [5, 3, 7, 4], "up": [5, 7, 11, 9], "down": [5, 7, 11, 9]}, "rotation": [45, 0, 0], "around": [8, 7.9, 9.7]},
+    {"box": [6.2, 7.5, 9.1, 7.4, 8.3, 10.3], "faces": {"sides": [5, 3, 7, 4], "east": [5, 3, 7, 4], "west": [5, 3, 7, 4], "up": [5, 5, 7, 7], "down": [5, 5, 7, 7]}, "rotation": [45, 0, 0], "around": [8, 7.9, 9.7]},
+    {"box": [8.6, 7.5, 9.1, 9.8, 8.3, 10.3], "faces": {"sides": [5, 3, 7, 4], "east": [5, 3, 7, 4], "west": [5, 3, 7, 4], "up": [9, 5, 11, 7], "down": [9, 5, 11, 7]}, "rotation": [45, 0, 0], "around": [8, 7.9, 9.7]}
+  ]},
+  "tripwire_hook_on": {"textures": {"*": "textures/blocks/trip_wire_source", "wood": "textures/blocks/planks_oak"}, "boxes": [
+    {"box": [6, 1, 14, 10, 9, 16], "texture": "wood", "faces": {"up": [6, 0, 10, 2], "east": [14, 7, 16, 15], "west": [0, 7, 2, 15], "down": [6, 14, 10, 16]}},
+    {"box": [7.4, 5.2, 10, 8.8, 6.8, 14], "texture": "wood", "faces": {"east": [9, 9, 14, 11], "west": [2, 9, 7, 11], "up": [7, 2, 9, 7], "down": [7, 5, 9, 10]}, "rotation": [22.5, 0, 0], "around": [8, 6, 14]},
+    {"box": [6.2, 4.2, 6.7, 9.8, 5.0, 7.9], "faces": {"sides": [5, 3, 11, 4], "east": [5, 3, 7, 4], "west": [5, 3, 7, 4], "up": [5, 3, 11, 5], "down": [5, 3, 11, 5]}, "rotation": [0, 0, 0], "around": [8, 4.6, 8.5]},
+    {"box": [6.2, 4.2, 9.1, 9.8, 5.0, 10.3], "faces": {"sides": [5, 3, 11, 4], "east": [5, 3, 7, 4], "west": [5, 3, 7, 4], "up": [5, 7, 11, 9], "down": [5, 7, 11, 9]}, "rotation": [0, 0, 0], "around": [8, 4.6, 8.5]},
+    {"box": [6.2, 4.2, 7.9, 7.4, 5.0, 9.1], "faces": {"sides": [5, 3, 7, 4], "east": [5, 3, 7, 4], "west": [5, 3, 7, 4], "up": [5, 5, 7, 7], "down": [5, 5, 7, 7]}, "rotation": [0, 0, 0], "around": [8, 4.6, 8.5]},
+    {"box": [8.6, 4.2, 7.9, 9.8, 5.0, 9.1], "faces": {"sides": [5, 3, 7, 4], "east": [5, 3, 7, 4], "west": [5, 3, 7, 4], "up": [9, 5, 11, 7], "down": [9, 5, 11, 7]}, "rotation": [0, 0, 0], "around": [8, 4.6, 8.5]}
+  ]},
+  "tripwire_hook_attached": {"textures": {"*": "textures/blocks/trip_wire_source", "wood": "textures/blocks/planks_oak", "wire": "textures/blocks/trip_wire"}, "boxes": [
+    {"box": [6, 1, 14, 10, 9, 16], "texture": "wood", "faces": {"up": [6, 0, 10, 2], "east": [14, 7, 16, 15], "west": [0, 7, 2, 15], "down": [6, 14, 10, 16]}},
+    {"box": [7.4, 5.2, 10, 8.8, 6.8, 14], "texture": "wood", "faces": {"east": [9, 9, 14, 11], "west": [2, 9, 7, 11], "up": [7, 2, 9, 7], "down": [7, 5, 9, 10]}, "rotation": [0, 0, 0], "around": [8, 6, 14]},
+    {"box": [6.2, 4.8, 6.39, 9.8, 5.6, 7.59], "faces": {"sides": [5, 3, 11, 4], "east": [5, 3, 7, 4], "west": [5, 3, 7, 4], "up": [5, 3, 11, 5], "down": [5, 3, 11, 5]}, "rotation": [22.5, 0, 0], "around": [8, 5.2, 8.19]},
+    {"box": [6.2, 4.8, 8.79, 9.8, 5.6, 9.99], "faces": {"sides": [5, 3, 11, 4], "east": [5, 3, 7, 4], "west": [5, 3, 7, 4], "up": [5, 7, 11, 9], "down": [5, 7, 11, 9]}, "rotation": [22.5, 0, 0], "around": [8, 5.2, 8.19]},
+    {"box": [6.2, 4.8, 7.59, 7.4, 5.6, 8.79], "faces": {"sides": [5, 3, 7, 4], "east": [5, 3, 7, 4], "west": [5, 3, 7, 4], "up": [5, 5, 7, 7], "down": [5, 5, 7, 7]}, "rotation": [22.5, 0, 0], "around": [8, 5.2, 8.19]},
+    {"box": [8.6, 4.8, 7.59, 9.8, 5.6, 8.79], "faces": {"sides": [5, 3, 7, 4], "east": [5, 3, 7, 4], "west": [5, 3, 7, 4], "up": [9, 5, 11, 7], "down": [9, 5, 11, 7]}, "rotation": [22.5, 0, 0], "around": [8, 5.2, 8.19]},
+    {"box": [7.75, 1.65, -0.6, 8.25, 1.65, 6.65], "texture": "wire", "faces": {"up": {"uv": [0, 2, 16, 4], "turn": 90}, "down": {"uv": [16, 2, 0, 4], "turn": 90}}, "rotation": [22.5, 0, 0], "around": [8, 1.65, 0]}
+  ]},
+  "tripwire_hook_attached_on": {"textures": {"*": "textures/blocks/trip_wire_source", "wood": "textures/blocks/planks_oak", "wire": "textures/blocks/trip_wire"}, "boxes": [
+    {"box": [6, 1, 14, 10, 9, 16], "texture": "wood", "faces": {"up": [6, 0, 10, 2], "east": [14, 7, 16, 15], "west": [0, 7, 2, 15], "down": [6, 14, 10, 16]}},
+    {"box": [7.4, 5.2, 10, 8.8, 6.8, 14], "texture": "wood", "faces": {"east": [9, 9, 14, 11], "west": [2, 9, 7, 11], "up": [7, 2, 9, 7], "down": [7, 5, 9, 10]}, "rotation": [22.5, 0, 0], "around": [8, 6, 14]},
+    {"box": [6.2, 3.4, 6.6, 9.8, 4.2, 7.8], "faces": {"sides": [5, 3, 11, 4], "east": [5, 3, 7, 4], "west": [5, 3, 7, 4], "up": [5, 3, 11, 5], "down": [5, 3, 11, 5]}, "rotation": [0, 0, 0], "around": [8, 3.8, 8.4]},
+    {"box": [6.2, 3.4, 9.0, 9.8, 4.2, 10.2], "faces": {"sides": [5, 3, 11, 4], "east": [5, 3, 7, 4], "west": [5, 3, 7, 4], "up": [5, 7, 11, 9], "down": [5, 7, 11, 9]}, "rotation": [0, 0, 0], "around": [8, 3.8, 8.4]},
+    {"box": [6.2, 3.4, 7.8, 7.4, 4.2, 9.0], "faces": {"sides": [5, 3, 7, 4], "east": [5, 3, 7, 4], "west": [5, 3, 7, 4], "up": [5, 5, 7, 7], "down": [5, 5, 7, 7]}, "rotation": [0, 0, 0], "around": [8, 3.8, 8.4]},
+    {"box": [8.6, 3.4, 7.8, 9.8, 4.2, 9.0], "faces": {"sides": [5, 3, 7, 4], "east": [5, 3, 7, 4], "west": [5, 3, 7, 4], "up": [9, 5, 11, 7], "down": [9, 5, 11, 7]}, "rotation": [0, 0, 0], "around": [8, 3.8, 8.4]},
+    {"box": [7.75, 0.7, -0.2, 8.25, 0.7, 7.05], "texture": "wire", "faces": {"up": {"uv": [0, 2, 16, 4], "turn": 90}, "down": {"uv": [16, 2, 0, 4], "turn": 90}}, "rotation": [22.5, 0, 0], "around": [8, 0.7, 0]}
+  ]},
+  "big_dripleaf_stem": {"textures": {"*": "textures/blocks/big_dripleaf_stem"}, "boxes": [
+    {"box": [3.75, 0, 12, 12.25, 16, 12], "faces": {"north": [3, 0, 14, 16], "south": [3, 0, 14, 16]}, "rotation": [0, 45, 0]},
+    {"box": [3.75, 0, 12, 12.25, 16, 12], "faces": {"north": [3, 0, 14, 16], "south": [3, 0, 14, 16]}, "rotation": [0, -45, 0]}
+  ]},
+  "big_dripleaf": {"textures": {"*": "textures/blocks/big_dripleaf_stem", "top": "textures/blocks/big_dripleaf_top", "tip": "textures/blocks/big_dripleaf_side2", "side": "textures/blocks/big_dripleaf_side1"}, "boxes": [
+    {"box": [3.75, 0, 12, 12.25, 15, 12], "faces": {"north": [3, 0, 14, 16], "south": [3, 0, 14, 16]}, "rotation": [0, 45, 0]},
+    {"box": [3.75, 0, 12, 12.25, 15, 12], "faces": {"north": [3, 0, 14, 16], "south": [3, 0, 14, 16]}, "rotation": [0, -45, 0]},
+    {"box": [0, 15, 0, 16, 15, 16], "texture": "top", "faces": {"up": [0, 0, 16, 16], "down": [0, 16, 16, 0]}},
+    {"box": [0, 11, 0, 16, 15, 0], "texture": "tip", "faces": {"north": [0, 0, 16, 4], "south": [16, 0, 0, 4]}},
+    {"box": [0, 11, 0, 0, 15, 16], "texture": "side", "faces": {"east": [16, 0, 0, 4], "west": [0, 0, 16, 4]}},
+    {"box": [16, 11, 0, 16, 15, 16], "texture": "side", "faces": {"east": [16, 0, 0, 4], "west": [0, 0, 16, 4]}}
+  ]},
+  "big_dripleaf_partial_tilt": {"textures": {"*": "textures/blocks/big_dripleaf_stem", "top": "textures/blocks/big_dripleaf_top", "tip": "textures/blocks/big_dripleaf_side2", "side": "textures/blocks/big_dripleaf_side1"}, "boxes": [
+    {"box": [3.75, 0, 12, 12.25, 15, 12], "faces": {"north": [3, 0, 14, 16], "south": [3, 0, 14, 16]}, "rotation": [0, 45, 0]},
+    {"box": [3.75, 0, 12, 12.25, 15, 12], "faces": {"north": [3, 0, 14, 16], "south": [3, 0, 14, 16]}, "rotation": [0, -45, 0]},
+    {"box": [0, 15, 0, 16, 15, 16], "texture": "top", "faces": {"up": [0, 0, 16, 16], "down": [16, 16, 0, 0]}, "rotation": [22.5, 0, 0], "around": [8, 15, 16]},
+    {"box": [0, 11, 0, 16, 15, 0], "texture": "tip", "faces": {"north": [0, 0, 16, 4], "south": [0, 0, 16, 4]}, "rotation": [22.5, 0, 0], "around": [8, 15, 16]},
+    {"box": [0, 11, 0, 0, 15, 16], "texture": "side", "faces": {"east": [16, 0, 0, 4], "west": [0, 0, 16, 4]}, "rotation": [22.5, 0, 0], "around": [8, 15, 16]},
+    {"box": [16, 11, 0, 16, 15, 16], "texture": "side", "faces": {"east": [16, 0, 0, 4], "west": [0, 0, 16, 4]}, "rotation": [22.5, 0, 0], "around": [8, 15, 16]}
+  ]},
+  "big_dripleaf_full_tilt": {"textures": {"*": "textures/blocks/big_dripleaf_stem", "top": "textures/blocks/big_dripleaf_top", "tip": "textures/blocks/big_dripleaf_side2", "side": "textures/blocks/big_dripleaf_side1"}, "boxes": [
+    {"box": [3.75, 0, 12, 12.25, 15, 12], "faces": {"north": [3, 0, 14, 16], "south": [3, 0, 14, 16]}, "rotation": [0, 45, 0]},
+    {"box": [3.75, 0, 12, 12.25, 15, 12], "faces": {"north": [3, 0, 14, 16], "south": [3, 0, 14, 16]}, "rotation": [0, -45, 0]},
+    {"box": [0, 15, 0, 16, 15, 16], "texture": "top", "faces": {"up": [0, 0, 16, 16], "down": [16, 16, 0, 0]}, "rotation": [45, 0, 0], "around": [8, 15, 16]},
+    {"box": [0, 11, 0, 16, 15, 0], "texture": "tip", "faces": {"north": [0, 0, 16, 4], "south": [0, 0, 16, 4]}, "rotation": [45, 0, 0], "around": [8, 15, 16]},
+    {"box": [0, 11, 0, 0, 15, 16], "texture": "side", "faces": {"east": [16, 0, 0, 4], "west": [0, 0, 16, 4]}, "rotation": [45, 0, 0], "around": [8, 15, 16]},
+    {"box": [16, 11, 0, 16, 15, 16], "texture": "side", "faces": {"east": [16, 0, 0, 4], "west": [0, 0, 16, 4]}, "rotation": [45, 0, 0], "around": [8, 15, 16]}
+  ]},
+  "small_dripleaf_bottom": {"textures": {"*": "textures/blocks/small_dripleaf_stem_bottom"}, "boxes": [
+    {"box": [4.5, 0, 8, 11.5, 16, 8], "faces": {"north": [5, 0, 12, 16], "south": [5, 0, 12, 16]}, "rotation": [0, 45, 0]},
+    {"box": [4.5, 0, 8, 11.5, 16, 8], "faces": {"north": [5, 0, 12, 16], "south": [5, 0, 12, 16]}, "rotation": [0, -45, 0]}
+  ]},
+  "small_dripleaf_top": {"textures": {"*": "textures/blocks/small_dripleaf_stem_top", "top": "textures/blocks/small_dripleaf_top", "side": "textures/blocks/small_dripleaf_side"}, "boxes": [
+    {"box": [4.5, 0, 8, 11.5, 14, 8], "faces": {"north": [4, 0, 12, 14], "south": [4, 0, 12, 14]}, "rotation": [0, 45, 0]},
+    {"box": [4.5, 0, 8, 11.5, 14, 8], "faces": {"north": [4, 0, 12, 14], "south": [4, 0, 12, 14]}, "rotation": [0, -45, 0]},
+    {"box": [8, 3, 8, 15, 3, 15], "texture": "top", "faces": {"up": {"uv": [0, 0, 8, 8], "turn": 180}, "down": {"uv": [0, 8, 8, 0], "turn": 180}}},
+    {"box": [8, 2, 8, 15, 3, 15], "texture": "side", "faces": {"sides": [0, 0, 8, 1], "up": null, "down": null}},
+    {"box": [1, 12, 8, 8, 12, 15], "texture": "top", "faces": {"up": {"uv": [0, 0, 8, 8], "turn": 270}, "down": {"uv": [0, 8, 8, 0], "turn": 90}}},
+    {"box": [1, 11, 8, 8, 12, 15], "texture": "side", "faces": {"sides": [0, 0, 8, 1], "up": null, "down": null}},
+    {"box": [1, 8, 1, 8, 8, 8], "texture": "top", "faces": {"up": {"uv": [0, 0, 8, 8]}, "down": {"uv": [0, 8, 8, 0]}}},
+    {"box": [1, 7, 1, 8, 8, 8], "texture": "side", "faces": {"sides": [0, 0, 8, 1], "up": null, "down": null}}
+  ]},
+  "azalea": {"textures": {"*": "textures/blocks/azalea_plant", "side": "textures/blocks/azalea_side", "top": "textures/blocks/azalea_top"}, "boxes": [
+    {"box": [0, 0, 0, 16, 16, 16], "texture": "side", "faces": {"up": "top", "down": null}},
+    {"box": [0, 0, 0, 16, 16, 16], "texture": "side", "faces": {"sides": [16, 0, 0, 16], "up": "top", "down": null}, "inside": true},
+    {"box": [-3.31, 0, 8, 19.31, 16, 8], "faces": {"north": [0, 0, 16, 16], "south": [0, 0, 16, 16]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, 0, 8, 19.31, 16, 8], "faces": {"north": [0, 0, 16, 16], "south": [0, 0, 16, 16]}, "rotation": [0, -45, 0]}
+  ]},
+  "flowering_azalea": {"like": "azalea", "textures": {"side": "textures/blocks/flowering_azalea_side", "top": "textures/blocks/flowering_azalea_top"}},
+  "pale_moss_carpet": {"textures": {"*": "textures/blocks/pale_moss"}, "boxes": [
+    {"box": [0, 0, 0, 16, 1, 16]}
+  ]},
+  "sunflower_top": {"textures": {"*": "textures/blocks/double_plant_sunflower_top", "front": "textures/blocks/double_plant_sunflower_front", "back": "textures/blocks/double_plant_sunflower_back"}, "boxes": [
+    {"box": [-2.18, 0, 8, 18.18, 8, 8], "faces": {"north": [0, 8, 16, 16], "south": [0, 8, 16, 16]}, "rotation": [0, 45, 0]},
+    {"box": [-2.18, 0, 8, 18.18, 8, 8], "faces": {"north": [0, 8, 16, 16], "south": [0, 8, 16, 16]}, "rotation": [0, -45, 0]},
+    {"box": [9.73, -1.74, 1, 9.73, 15.58, 15], "texture": "front", "faces": {"east": [0, 0, 16, 16], "west": {"texture": "back", "uv": [0, 0, 16, 16]}}, "rotation": [0, 0, 22.5], "around": [8, 8, 8]}
+  ]},
+  "spore_blossom": {"textures": {"*": "textures/blocks/spore_blossom", "base": "textures/blocks/spore_blossom_base"}, "boxes": [
+    {"box": [1, 15.9, 1, 15, 15.9, 15], "texture": "base", "faces": {"up": [1, 1, 15, 15], "down": [1, 1, 15, 15]}},
+    {"box": [8, 15.7, 0, 24, 15.7, 16], "faces": {"up": {"uv": [0, 0, 16, 16], "turn": 90}, "down": {"uv": [0, 0, 16, 16], "turn": 90}}, "rotation": [0, 0, -22.5], "around": [8, 16, 8]},
+    {"box": [-8, 15.7, 0, 8, 15.7, 16], "faces": {"up": {"uv": [0, 0, 16, 16], "turn": 270}, "down": {"uv": [0, 0, 16, 16], "turn": 270}}, "rotation": [0, 0, 22.5], "around": [8, 16, 8]},
+    {"box": [0, 15.7, 8, 16, 15.7, 24], "faces": {"up": {"uv": [0, 0, 16, 16], "turn": 180}, "down": [0, 0, 16, 16]}, "rotation": [-22.5, 0, 0], "around": [8, 16, 8]},
+    {"box": [0, 15.7, -8, 16, 15.7, 8], "faces": {"up": [0, 0, 16, 16], "down": {"uv": [0, 0, 16, 16], "turn": 180}}, "rotation": [22.5, 0, 0], "around": [8, 16, 8]}
+  ]},
+  "fire_floor0": {"textures": {"*": "textures/blocks/fire_0"}, "boxes": [
+    {"box": [0, -0.66, 8.87, 16, 23.59, 8.87], "faces": {"north": null, "south": [0, 0, 16, 16]}, "rotation": [22.5, 0, 0], "around": [8, 8, 8]},
+    {"box": [7.13, -0.66, 0, 7.13, 23.59, 16], "faces": {"east": [0, 0, 16, 16], "west": null}, "rotation": [0, 0, 22.5], "around": [8, 8, 8]},
+    {"box": [0, -0.66, 7.13, 16, 23.59, 7.13], "faces": {"north": [0, 0, 16, 16], "south": null}, "rotation": [-22.5, 0, 0], "around": [8, 8, 8]},
+    {"box": [8.87, -0.66, 0, 8.87, 23.59, 16], "faces": {"east": null, "west": [0, 0, 16, 16]}, "rotation": [0, 0, -22.5], "around": [8, 8, 8]}
+  ]},
+  "soul_fire_floor0": {"like": "fire_floor0", "textures": {"*": "textures/blocks/soul_fire_0"}},
+  "sculk_shrieker": {"textures": {"*": "textures/blocks/sculk_shrieker_side", "inner": "textures/blocks/sculk_shrieker_inner_top", "top": "textures/blocks/sculk_shrieker_top", "bottom": "textures/blocks/sculk_shrieker_bottom"}, "boxes": [
+    {"box": [0, 0, 0, 16, 8, 16], "faces": {"sides": "*", "up": "inner", "down": "bottom"}},
+    {"box": [1, 8, 1, 15, 15, 15], "faces": {"sides": [1, 1, 15, 8], "up": "top", "down": null}},
+    {"box": [1, 8, 1, 15, 15, 15], "faces": {"sides": [1, 1, 15, 8], "up": "top", "down": null}, "inside": true}
+  ]},
+  "sculk_sensor_inactive": {"textures": {"side": "textures/blocks/sculk_sensor_side", "input": "textures/blocks/sculk_sensor_side", "top": "textures/blocks/sculk_sensor_top", "bottom": "textures/blocks/sculk_sensor_bottom", "tendril": "textures/blocks/sculk_sensor_tendril_inactive"}, "boxes": [
+    {"box": [0, 0, 0, 16, 8, 16], "faces": {"sides": "side", "up": "top", "down": "bottom", "south": "input"}},
+    {"box": [-1, 8, 3, 7, 16, 3], "texture": "tendril", "faces": {"north": [4, 8, 12, 16], "south": [12, 8, 4, 16]}, "rotation": [0, -45, 0]},
+    {"box": [9, 8, 3, 17, 16, 3], "texture": "tendril", "faces": {"north": [12, 8, 4, 16], "south": [4, 8, 12, 16]}, "rotation": [0, 45, 0]},
+    {"box": [9, 8, 13, 17, 16, 13], "texture": "tendril", "faces": {"north": [12, 8, 4, 16], "south": [4, 8, 12, 16]}, "rotation": [0, -45, 0]},
+    {"box": [-1, 8, 13, 7, 16, 13], "texture": "tendril", "faces": {"north": [12, 8, 4, 16], "south": [12, 8, 4, 16]}, "rotation": [0, 45, 0]}
+  ]},
+  "sculk_sensor_active": {"like": "sculk_sensor_inactive", "textures": {"tendril": "textures/blocks/sculk_sensor_tendril_active"}},
+  "calibrated_sculk_sensor_inactive": {"like": "sculk_sensor_inactive", "textures": {"top": "textures/blocks/calibrated_sculk_sensor_top", "input": "textures/blocks/calibrated_sculk_sensor_input_side", "crystal": "textures/blocks/calibrated_sculk_sensor_amethyst"}, "boxes": [
+    {"box": [-3.31, 8, 8, 19.31, 20, 8], "texture": "crystal", "faces": {"north": [0, 4, 16, 16], "south": [0, 4, 16, 16]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, 8, 8, 19.31, 20, 8], "texture": "crystal", "faces": {"north": [0, 4, 16, 16], "south": [0, 4, 16, 16]}, "rotation": [0, -45, 0]}
+  ]},
+  "calibrated_sculk_sensor_active": {"like": "sculk_sensor_active", "textures": {"top": "textures/blocks/calibrated_sculk_sensor_top", "input": "textures/blocks/calibrated_sculk_sensor_input_side", "crystal": "textures/blocks/calibrated_sculk_sensor_amethyst"}, "boxes": [
+    {"box": [-3.31, 8, 8, 19.31, 20, 8], "texture": "crystal", "faces": {"north": [0, 4, 16, 16], "south": [0, 4, 16, 16]}, "rotation": [0, 45, 0]},
+    {"box": [-3.31, 8, 8, 19.31, 20, 8], "texture": "crystal", "faces": {"north": [0, 4, 16, 16], "south": [0, 4, 16, 16]}, "rotation": [0, -45, 0]}
+  ]},
+  "standing_banner": {"textures": {"pole": "textures/blocks/planks_oak", "cloth": "textures/blocks/wool_colored_white"}, "boxes": [
+    {"box": [7.33, 0, 7.33, 8.67, 28, 8.67], "texture": "pole", "faces": {"sides": [0, 0, 16, 16], "up": [0, 0, 16, 16], "down": [0, 0, 16, 16]}},
+    {"box": [1, 28, 7.05, 15, 29.33, 8.33], "texture": "pole", "faces": {"sides": [0, 0, 16, 16], "up": [0, 0, 16, 16], "down": [0, 0, 16, 16]}},
+    {"box": [1.33, 3, 7, 14.67, 29.67, 8], "texture": "cloth", "faces": {"sides": [0, 0, 16, 16], "up": [0, 0, 16, 16], "down": [0, 0, 16, 16]}}
+  ]},
+  "wall_banner": {"textures": {"pole": "textures/blocks/planks_oak", "cloth": "textures/blocks/wool_colored_white"}, "boxes": [
+    {"box": [1, 28, 7.05, 15, 29.33, 8.33], "texture": "pole", "faces": {"sides": [0, 0, 16, 16], "up": [0, 0, 16, 16], "down": [0, 0, 16, 16]}},
+    {"box": [1.33, 3, 7, 14.67, 29.67, 8], "texture": "cloth", "faces": {"sides": [0, 0, 16, 16], "up": [0, 0, 16, 16], "down": [0, 0, 16, 16]}}
+  ]},
+  "pitcher_crop_bottom_stage_0": {"textures": {"side": "textures/blocks/pitcher_crop_side", "top": "textures/blocks/pitcher_crop_top", "bottom": "textures/blocks/pitcher_crop_bottom"}, "boxes": [
+    {"box": [5, -1, 5, 11, 3, 11], "faces": {"sides": {"texture": "side", "uv": [3, 10, 9, 14]}, "up": "top", "down": "bottom"}}
+  ]},
+  "pitcher_crop_bottom_stage_1": {"textures": {"side": "textures/blocks/pitcher_crop_side", "top": "textures/blocks/pitcher_crop_top", "bottom": "textures/blocks/pitcher_crop_bottom", "*": "textures/blocks/pitcher_crop_bottom_stage_1"}, "boxes": [
+    {"box": [3, -1, 3, 13, 5, 13], "faces": {"sides": {"texture": "side", "uv": [3, 10, 13, 16]}, "up": "top", "down": "bottom"}},
+    {"box": [0.0, 5, 8, 16.0, 21, 8], "faces": {"north": [0, 0, 16, 16], "south": [0, 0, 16, 16]}, "rotation": [0, 45, 0]},
+    {"box": [0.0, 5, 8, 16.0, 21, 8], "faces": {"north": [0, 0, 16, 16], "south": [0, 0, 16, 16]}, "rotation": [0, -45, 0]}
+  ]},
+  "pitcher_crop_bottom_stage_2": {"textures": {"side": "textures/blocks/pitcher_crop_side", "top": "textures/blocks/pitcher_crop_top", "bottom": "textures/blocks/pitcher_crop_bottom", "*": "textures/blocks/pitcher_crop_bottom_stage_2"}, "boxes": [
+    {"box": [3, -1, 3, 13, 5, 13], "faces": {"sides": {"texture": "side", "uv": [3, 10, 13, 16]}, "up": "top", "down": "bottom"}},
+    {"box": [0.0, 5, 8, 16.0, 21, 8], "faces": {"north": [0, 0, 16, 16], "south": [0, 0, 16, 16]}, "rotation": [0, 45, 0]},
+    {"box": [0.0, 5, 8, 16.0, 21, 8], "faces": {"north": [0, 0, 16, 16], "south": [0, 0, 16, 16]}, "rotation": [0, -45, 0]}
+  ]},
+  "pitcher_crop_bottom_stage_3": {"textures": {"side": "textures/blocks/pitcher_crop_side", "top": "textures/blocks/pitcher_crop_top", "bottom": "textures/blocks/pitcher_crop_bottom", "*": "textures/blocks/pitcher_crop_bottom_stage_3"}, "boxes": [
+    {"box": [3, -1, 3, 13, 5, 13], "faces": {"sides": {"texture": "side", "uv": [3, 10, 13, 16]}, "up": "top", "down": "bottom"}},
+    {"box": [0.0, 0, 8, 16.0, 16, 8], "faces": {"north": [0, 0, 16, 16], "south": [0, 0, 16, 16]}, "rotation": [0, 45, 0]},
+    {"box": [0.0, 0, 8, 16.0, 16, 8], "faces": {"north": [0, 0, 16, 16], "south": [0, 0, 16, 16]}, "rotation": [0, -45, 0]}
+  ]},
+  "pitcher_crop_bottom_stage_4": {"textures": {"side": "textures/blocks/pitcher_crop_side", "top": "textures/blocks/pitcher_crop_top", "bottom": "textures/blocks/pitcher_crop_bottom", "*": "textures/blocks/pitcher_crop_bottom_stage_4"}, "boxes": [
+    {"box": [3, -1, 3, 13, 5, 13], "faces": {"sides": {"texture": "side", "uv": [3, 10, 13, 16]}, "up": "top", "down": "bottom"}},
+    {"box": [0.0, 0, 8, 16.0, 16, 8], "faces": {"north": [0, 0, 16, 16], "south": [0, 0, 16, 16]}, "rotation": [0, 45, 0]},
+    {"box": [0.0, 0, 8, 16.0, 16, 8], "faces": {"north": [0, 0, 16, 16], "south": [0, 0, 16, 16]}, "rotation": [0, -45, 0]}
+  ]},
+  "pitcher_crop_top_stage_3": {"textures": {"*": "textures/blocks/pitcher_crop_top_stage_3"}, "boxes": [
+    {"box": [0.0, 0, 8, 16.0, 16, 8], "faces": {"north": [0, 0, 16, 16], "south": [0, 0, 16, 16]}, "rotation": [0, 45, 0]},
+    {"box": [0.0, 0, 8, 16.0, 16, 8], "faces": {"north": [0, 0, 16, 16], "south": [0, 0, 16, 16]}, "rotation": [0, -45, 0]}
+  ]},
+  "pitcher_crop_top_stage_4": {"textures": {"*": "textures/blocks/pitcher_crop_top_stage_4"}, "boxes": [
+    {"box": [0.0, 0, 8, 16.0, 16, 8], "faces": {"north": [0, 0, 16, 16], "south": [0, 0, 16, 16]}, "rotation": [0, 45, 0]},
+    {"box": [0.0, 0, 8, 16.0, 16, 8], "faces": {"north": [0, 0, 16, 16], "south": [0, 0, 16, 16]}, "rotation": [0, -45, 0]}
+  ]},
+  "cocoa_stage0": {"textures": {"*": "textures/blocks/cocoa_stage_0"}, "boxes": [
+    {"box": [6.0, 7, 11, 10.0, 12, 15], "faces": {"sides": [11, 4, 15, 9], "up": [0, 0, 4, 4], "down": [0, 0, 4, 4]}},
+    {"box": [8, 12, 12, 8, 16, 16], "faces": {"east": [16, 0, 12, 4], "west": [12, 0, 16, 4]}}
+  ]},
+  "cocoa_stage1": {"textures": {"*": "textures/blocks/cocoa_stage_1"}, "boxes": [
+    {"box": [5.0, 5, 9, 11.0, 12, 15], "faces": {"sides": [9, 4, 15, 11], "up": [0, 0, 6, 6], "down": [0, 0, 6, 6]}},
+    {"box": [8, 12, 12, 8, 16, 16], "faces": {"east": [16, 0, 12, 4], "west": [12, 0, 16, 4]}}
+  ]},
+  "cocoa_stage2": {"textures": {"*": "textures/blocks/cocoa_stage_2"}, "boxes": [
+    {"box": [4.0, 3, 7, 12.0, 12, 15], "faces": {"sides": [7, 4, 15, 13], "up": [0, 0, 7, 7], "down": [0, 0, 7, 7]}},
+    {"box": [8, 12, 12, 8, 16, 16], "faces": {"east": [16, 0, 12, 4], "west": [12, 0, 16, 4]}}
+  ]},
+  "chorus_plant": {"textures": {"plant": "textures/blocks/chorus_plant"}, "boxes": [
+    {"box": [2, 2, 2, 14, 14, 14], "texture": "plant"},
+    {"box": [2, 14, 2, 14, 16, 14], "texture": "plant", "faces": {"up": "plant"}},
+    {"box": [2, 0, 2, 14, 2, 14], "texture": "plant", "faces": {"down": {"turn": 180}}},
+    {"box": [2, 2, 0, 14, 14, 2], "texture": "plant", "faces": {"north": "plant"}},
+    {"box": [2, 2, 14, 14, 14, 16], "texture": "plant", "faces": {"south": "plant"}},
+    {"box": [0, 2, 2, 2, 14, 14], "texture": "plant", "faces": {"west": "plant"}},
+    {"box": [14, 2, 2, 16, 14, 14], "texture": "plant", "faces": {"east": "plant"}}
+  ]},
+  "chorus_flower": {"textures": {"*": "textures/blocks/chorus_flower", "plant": "textures/blocks/chorus_plant"}, "boxes": [
+    {"box": [2, 2, 2, 14, 14, 14], "texture": "plant"},
+    {"box": [2, 14, 2, 14, 16, 14], "texture": "plant", "faces": {"up": "*"}},
+    {"box": [2, 0, 2, 14, 2, 14], "texture": "plant", "faces": {"down": {"turn": 180}}},
+    {"box": [2, 2, 0, 14, 14, 2], "texture": "plant", "faces": {"north": "*"}},
+    {"box": [2, 2, 14, 14, 14, 16], "texture": "plant", "faces": {"south": "*"}},
+    {"box": [0, 2, 2, 2, 14, 14], "texture": "plant", "faces": {"west": "*"}},
+    {"box": [14, 2, 2, 16, 14, 14], "texture": "plant", "faces": {"east": "*"}}
+  ]},
+  "chorus_flower_dead": {"like": "chorus_flower", "textures": {"*": "textures/blocks/chorus_flower_dead"}},
+  "bamboo1_age0": {"textures": {"*": "textures/blocks/bamboo_stem"}, "boxes": [
+    {"box": [7.0, 0, 7.0, 9.0, 16, 9.0], "faces": {"sides": [0, 0, 2, 16], "up": [13, 0, 15, 2], "down": [13, 4, 15, 6]}}
+  ]},
+  "bamboo1_age1": {"textures": {"*": "textures/blocks/bamboo_stem"}, "boxes": [
+    {"box": [6.5, 0, 6.5, 9.5, 16, 9.5], "faces": {"sides": [0, 0, 3, 16], "up": [13, 0, 16, 3], "down": [13, 4, 16, 7]}}
+  ]},
+  "bamboo_small_leaves": {"textures": {"*": "textures/blocks/bamboo_small_leaf"}, "boxes": [
+    {"box": [0.8, 0, 8, 15.2, 16, 8], "faces": {"sides": [0, 0, 16, 16]}},
+    {"box": [8, 0, 0.8, 8, 16, 15.2], "faces": {"sides": [0, 0, 16, 16]}}
+  ]},
+  "bamboo_large_leaves": {"like": "bamboo_small_leaves", "textures": {"*": "textures/blocks/bamboo_leaf"}},
+  "dried_ghast_hydration_0": {"textureSize": [32, 32], "textures": {"north": "textures/blocks/dried_ghast_state_1_front", "east": "textures/blocks/dried_ghast_state_1_right", "south": "textures/blocks/dried_ghast_state_1_back", "west": "textures/blocks/dried_ghast_state_1_left", "top": "textures/blocks/dried_ghast_state_1_top", "bottom": "textures/blocks/dried_ghast_state_1_bottom", "tentacles": "textures/blocks/dried_ghast_state_1_tentacles"}, "boxes": [
+    {"box": [3, 0, 3, 13, 10, 13], "faces": {"north": {"texture": "north", "uv": [0, 0, 20, 20]}, "east": {"texture": "east", "uv": [0, 0, 20, 20]}, "south": {"texture": "south", "uv": [0, 0, 20, 20]}, "west": {"texture": "west", "uv": [0, 0, 20, 20]}, "up": {"texture": "top", "uv": [20, 20, 0, 0]}, "down": {"texture": "bottom", "uv": [0, 0, 20, 20]}}},
+    {"box": [5, 0, 13, 7, 1, 16], "texture": "tentacles", "unfold": [0, 0]},
+    {"box": [9, 0, 13, 11, 1, 16], "texture": "tentacles", "unfold": [0, 4]},
+    {"box": [0, 0, 5, 3, 1, 7], "texture": "tentacles", "unfold": [10, 0]},
+    {"box": [0, 0, 9, 3, 1, 11], "texture": "tentacles", "unfold": [10, 3]},
+    {"box": [13, 0, 5, 16, 1, 7], "texture": "tentacles", "unfold": [10, 6]},
+    {"box": [13, 0, 9, 16, 1, 11], "texture": "tentacles", "unfold": [10, 3]}
+  ]},
+  "dried_ghast_hydration_1": {"like": "dried_ghast_hydration_0", "textures": {"north": "textures/blocks/dried_ghast_state_2_front", "east": "textures/blocks/dried_ghast_state_2_right", "south": "textures/blocks/dried_ghast_state_2_back", "west": "textures/blocks/dried_ghast_state_2_left", "top": "textures/blocks/dried_ghast_state_2_top", "bottom": "textures/blocks/dried_ghast_state_2_bottom", "tentacles": "textures/blocks/dried_ghast_state_2_tentacles"}},
+  "dried_ghast_hydration_2": {"like": "dried_ghast_hydration_0", "textures": {"north": "textures/blocks/dried_ghast_state_3_front", "east": "textures/blocks/dried_ghast_state_3_right", "south": "textures/blocks/dried_ghast_state_3_back", "west": "textures/blocks/dried_ghast_state_3_left", "top": "textures/blocks/dried_ghast_state_3_top", "bottom": "textures/blocks/dried_ghast_state_3_bottom", "tentacles": "textures/blocks/dried_ghast_state_3_tentacles"}},
+  "dried_ghast_hydration_3": {"like": "dried_ghast_hydration_0", "textures": {"north": "textures/blocks/dried_ghast_state_4_front", "east": "textures/blocks/dried_ghast_state_4_right", "south": "textures/blocks/dried_ghast_state_4_back", "west": "textures/blocks/dried_ghast_state_4_left", "top": "textures/blocks/dried_ghast_state_4_top", "bottom": "textures/blocks/dried_ghast_state_4_bottom", "tentacles": "textures/blocks/dried_ghast_state_4_tentacles"}},
+  "dragon_head": {"textures": {"skin": "textures/entity/dragon/dragon"}, "textureSize": [256, 256], "boxes": [
+    {"box": [4, 0, 7, 12.0, 8.0, 15.0], "texture": "skin", "unfold": [112, 30, 16, 16, 16]},
+    {"box": [5, 2, 0, 11.0, 4.5, 8.0], "texture": "skin", "unfold": [176, 44, 12, 5, 16]},
+    {"box": [5, 0, 0, 11.0, 2.0, 8.0], "texture": "skin", "unfold": [176, 65, 12, 4, 16]},
+    {"box": [5.5, 8, 10, 6.5, 10.0, 13.0], "texture": "skin", "faces": {"up": [6, 0, 8, 6]}, "unfold": [0, 0, 2, 4, 6]},
+    {"box": [5.5, 4.5, 1, 6.5, 5.5, 3.0], "texture": "skin", "unfold": [112, 0, 2, 2, 4]},
+    {"box": [9.5, 8, 10, 10.5, 10.0, 13.0], "texture": "skin", "faces": {"up": [6, 0, 8, 6]}, "unfold": [0, 0, 2, 4, 6]},
+    {"box": [9.5, 4.5, 1, 10.5, 5.5, 3.0], "texture": "skin", "unfold": [112, 0, 2, 2, 4]}
+  ]},
+  "decorated_pot": {"textures": {"side": "textures/blocks/decorated_pot_side", "base": "textures/blocks/decorated_pot_base"}, "textureSize": [32, 32], "boxes": [
+    {"box": [1, 0, 1, 15, 16, 15], "texture": "side", "faces": {"sides": [2, 0, 30, 32], "up": {"texture": "base", "uv": [0, 13, 14, 27]}, "down": {"texture": "base", "uv": [14, 13, 28, 27]}}},
+    {"box": [4, 16, 4, 12, 19, 12], "texture": "base", "faces": {"north": [0, 8, 8, 11], "east": [8, 8, 16, 11], "south": [16, 8, 24, 11], "west": [24, 8, 32, 11], "up": [8, 0, 16, 8]}}
+  ]},
+  "copper_golem_statue": {"textures": {"*": "textures/entity/copper_golem/copper_golem"}, "textureSize": [64, 64], "boxes": [
+    {"box": [4, 11, 3, 12, 16, 13], "unfold": [0, 0]},
+    {"box": [4, 5, 5, 12, 11, 11], "unfold": [0, 15]},
+    {"box": [4, 0, 6, 8, 5, 10], "unfold": [16, 27]},
+    {"box": [8, 0, 6, 12, 5, 10], "unfold": [0, 27]},
+    {"box": [1, 2, 6, 4, 12, 10], "unfold": [50, 16]},
+    {"box": [12, 2, 6, 15, 12, 10], "unfold": [36, 16]},
+    {"box": [7, 10, 2, 9, 13, 4], "unfold": [56, 0]},
+    {"box": [7, 16, 7, 9, 20, 9], "unfold": [37, 8]},
+    {"box": [6, 20, 6, 10, 24, 10], "unfold": [37, 0]}
+  ]}
 }
