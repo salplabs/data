@@ -3,7 +3,7 @@
 	"additionalProperties": false,
 	"type": "object",
 	"title": "Move towards restriction",
-	"description": "Makes the mob move inside the area it is bound to. Only guardians, iron golems and villagers have such an area.",
+	"description": "Makes the mob go back to the area it is bound to. Components such as minecraft:home set this area.",
 	"properties": {
 		"priority": { "$ref": "../general/behaviorPriority.json" },
 		"speed_multiplier": {

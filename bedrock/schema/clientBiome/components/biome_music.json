@@ -21,7 +21,7 @@
 		"underwater_music": {
 			"x-salp-requires": { "formatVersion": { "minimum": "1.21.110" } },
 			"title": "Underwater Music",
-			"description": "Whether music for being under water can play in this biome.",
+			"description": "Whether this biome can play underwater music.",
 			"type": "boolean"
 		}
 	},
