@@ -11,6 +11,7 @@
 		"cacheKey": "identifier",
 		"path": "$",
 		"filter": [
+			"debug",
 			"format_version",
 			"minecraft:geometry"
 		],
