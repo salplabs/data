@@ -1,15 +1,11 @@
 # Studio data
 
-What the studios of the Salp app offer:
+Data for the studios in the Salp app:
 
-| Folder | Holds | See your change with |
-| --- | --- | --- |
-| `particle/` | [Sprites and templates of Particle Studio](particle/README.md) | A Salp checkout |
-| `feature/` | The settings in **Create Feature** | A Salp checkout |
-| `voxel/` | The shapes of vanilla blocks | `salp data dev` |
+- `particle/` has the [sprites and templates of Particle Studio](particle/README.md).
+- `feature/` has the settings in **Create Feature**.
+- `voxel/` has the shapes of vanilla blocks. Edit `blockModels.json` by hand. `specialModels.json` is [generated](https://github.com/salplabs/salp/blob/main/docs/catalog-policy.md#block-shapes).
 
-`particle/` and `feature/` are built into the app, so you need a [Salp checkout that uses your data](../../CONTRIBUTING.md#changes-that-also-need-salp-code) to see changes to them.
+`particle/` and `feature/` are built into the app, so `salp data dev` doesn't show changes to them. Use a [Salp checkout with your data](../../CONTRIBUTING.md#working-on-salp-at-the-same-time) instead.
 
-In `voxel/`, edit only `blockModels.json`. `specialModels.json` is [generated](https://github.com/salplabs/salp/blob/main/docs/catalog-policy.md#block-shapes).
-
-`$schema` in a file lets your editor check it. Raise `formatVersion` only if Salp's code has to change with the file.
+Files with a `formatVersion` keep it until a change to their structure also needs a change in Salp's code.

@@ -1,12 +1,14 @@
 # Contributing
 
-You need an installed `salp`, nothing else. Run all commands in the folder of this repository.
+You need an installed `salp` and a clone of this repository. Run the commands in the clone.
 
-## 1. Try your change
+## Trying a change
 
 ```sh
 salp data dev
 ```
+
+This rebuilds the data each time you save a file, and prints how to use it:
 
 ```text
 ✓ Built in 0.7 s
@@ -16,52 +18,38 @@ VS Code      "salp.dataPath": "/home/you/data/target/bedrock.bin"
 Desktop app  SALP_BEDROCK_DATA=/home/you/data/target/bedrock.bin
 ```
 
-Open Salp in one of these ways, then edit the data. Salp gets the new data whenever you save:
+The web app reloads after each build. Use Chrome or Firefox for it, and allow access to the local network if the browser asks. In VS Code, add the printed line to your settings, and the language server restarts after each build. The desktop app reads the environment variable when it starts, so you have to restart it yourself.
 
-- **Web app:** open the link in Chrome or Firefox, and allow it to reach your local network if it asks. The page reloads by itself.
-- **VS Code:** add the line to your settings. The language server restarts by itself.
-- **Desktop app:** start it with this environment variable, and restart it after each change.
+If a file has an error, `salp data dev` prints its location and Salp continues with the last working build.
 
-If you make a mistake, the command prints the file and line, and Salp keeps the last data that worked.
+## Examples
 
-The [README](README.md#where-to-find-what) says which file to edit.
+Please add an example file for what you fixed. Examples are sorted by file type, which is the `id` in `bedrock/fileDefinition/`. For an entity, there are two folders:
 
-## 2. Add an example
+- `bedrock/tests/entity/valid/` is for files in which Salp shouldn't report anything.
+- `bedrock/tests/entity/invalid/` is for files with mistakes that Salp should report.
 
-Every fix needs an example file, so that the mistake can't come back. Put it into the folder of its file type, which is the `id` in `bedrock/fileDefinition/`:
-
-- **Salp reported something that is fine:** add the file to `bedrock/tests/entity/valid/`.
-- **Salp missed a mistake:** add the file to `bedrock/tests/entity/invalid/`, then write the expected problems with `salp data test --update`.
-
-That command writes `cow.expected` next to `cow.json`:
+Each file in `invalid/` has an `.expected` file with the problems Salp reports. `salp data test --update` writes it:
 
 ```text
 16:26 error [std/schema/invalid-value] Expected object or integer, found a string.
 17:4 warning [std/schema/unknown-property] Unknown property `minecraft:movemnt`. Did you mean `minecraft:movement`?
 ```
 
-Read it before you commit. It must list the mistakes of the file and nothing else.
+Check that the list is right before you commit it. `salp data test` then compares all examples with their `.expected` files, and also checks the data itself.
 
-## 3. Test everything
+## Pull requests
 
-```sh
-salp data test
-```
+Tell us how you know that the change is right, for example from Mojang's changelog, the sample packs or a test in the game. Don't add files from Mojang, including as examples.
 
-This checks the data itself and all examples.
+Commit messages start with `feat(bedrock):` or `fix(bedrock):`.
 
-## 4. Open a pull request
+## Working on Salp at the same time
 
-- Say where the change comes from: Mojang's changelog, the samples or a test in the game.
-- Never add Mojang's files, not even as an example.
-- Write commits as `feat(bedrock): …` or `fix(bedrock): …`.
-
-## Changes that also need Salp code
-
-Open a pull request here and one in [Salp](https://github.com/salplabs/salp). The one in Salp may use the commit of your open pull request, but the one here is merged first.
-
-To build Salp with your data, create `data.local.json` in your Salp checkout and run `cargo bedrock-data` there:
+Some changes also need new code in [Salp](https://github.com/salplabs/salp). To build Salp with your clone of the data, create a file named `data.local.json` in your Salp checkout and run `cargo bedrock-data` there:
 
 ```json
 { "path": "../data" }
 ```
+
+Then open one pull request in each repository. The one in Salp can point to your data commit during review. We merge the data first.
