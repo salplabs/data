@@ -1,0 +1,322 @@
+{
+  "materials": [
+    {
+      "looks": [],
+      "names": [
+        "alpha_block", "debug", "end_sky", "entity_flat_color_line", "entity_static",
+        "fullscreen_cube_overlay", "holo_coord_frame", "holo_hand", "holoscreen_stereoscopic_quad",
+        "living_room", "moving_block", "moving_block_seasons", "opaque_block", "opaque_block_color",
+        "opaque_block_color_uv2", "overlay_quad_clear", "particles_base", "particles_opaque",
+        "selection_box", "shadow_back", "shadow_front", "sign", "skyplane", "terrain_base",
+        "terrain_doubleside", "terrain_far", "terrain_inside_block", "terrain_opaque",
+        "terrain_opaque_seasons", "terrain_seasons_far", "terrain_seasons_far_alpha", "water_hole",
+        "windowsmr_holo_hand"
+      ]
+    },
+    {
+      "looks": ["cutout"],
+      "names": [
+        "alpha_block_color", "barrier", "hologram", "map_decoration", "map_marker",
+        "moving_block_alpha_single_side", "particles_alpha", "particles_effects", "particles_random_test",
+        "terrain_alpha_single_side"
+      ]
+    },
+    {
+      "looks": ["cutout", "blended"],
+      "names": [
+        "name_text_depth_tested", "sign_text"
+      ]
+    },
+    {
+      "looks": ["cutout", "blended", "additive", "doubleSided", "scrolls"],
+      "names": [
+        "charged_creeper", "wither_boss_armor"
+      ]
+    },
+    {
+      "looks": ["cutout", "blended", "doubleSided"],
+      "names": [
+        "cracks_overlay_alpha_test"
+      ]
+    },
+    {
+      "looks": ["cutout", "blended", "ignoresDepth"],
+      "names": [
+        "ui_banner", "ui_banner_pole", "ui_conduit", "ui_dragon_head", "ui_item", "ui_item_glint_stencil",
+        "ui_item_unglint_stencil", "ui_mob_head", "ui_shield", "ui_skinning_item"
+      ]
+    },
+    {
+      "looks": ["cutout", "blended", "ignoresDepth", "colorMask"],
+      "names": [
+        "ui_item_multicolor_tint"
+      ]
+    },
+    {
+      "looks": ["cutout", "blended", "ignoresDepth", "glint"],
+      "names": [
+        "ui_dragon_head_glint", "ui_mob_head_glint", "ui_shield_glint"
+      ]
+    },
+    {
+      "looks": ["cutout", "blended", "overlay"],
+      "names": [
+        "entity_custom"
+      ]
+    },
+    {
+      "looks": ["cutout", "doubleSided"],
+      "names": [
+        "moving_block_alpha", "moving_block_alpha_seasons", "terrain_alpha", "terrain_alpha_seasons"
+      ]
+    },
+    {
+      "looks": ["cutout", "doubleSided", "glows", "overlay"],
+      "names": [
+        "blaze_head", "drowned", "enderman", "enderman_invisible", "entity_emissive_alpha", "ghast",
+        "magma_cube", "phantom", "phantom_invisible", "spider", "spider_invisible"
+      ]
+    },
+    {
+      "looks": ["cutout", "doubleSided", "overlay"],
+      "names": [
+        "armor", "armor_stand", "arrow", "bat", "bed", "bee", "chicken_legs", "clownfish", "cod", "conduit",
+        "dragon_head", "egg", "elytra", "ender_crystal", "ender_pearl", "endermite", "entity_alphatest",
+        "evoker", "eye_of_ender_signal", "fang", "fireball", "fireworks_rocket", "fishing_hook", "goat",
+        "guardian", "hoglin", "horse_hair", "horse_saddle", "husk", "husk_clothes", "iron_golem",
+        "item_in_hand_entity_alphatest", "item_in_hand_entity_alphatest_color", "map", "minecart",
+        "mob_head", "mooshroom_mushrooms", "npc", "ocelot", "parrot", "piglin", "piglin_brute", "pillager",
+        "player_alphatest", "pufferfish", "ravager", "salmon", "shulker", "shulker_box", "shulker_bullet",
+        "silverfish_layers", "skeleton", "slime", "snowball", "stray", "stray_clothes", "strider",
+        "trident_riptide", "vex", "villager", "villager_v2", "vindicator", "wandering_trader", "witch",
+        "wither_boss", "wither_skull", "zoglin", "zombie", "zombie_villager", "zombie_villager_v2"
+      ]
+    },
+    {
+      "looks": ["cutout", "doubleSided", "overlay", "colorMask"],
+      "names": [
+        "armor_leather", "cat", "entity_alphatest_change_color"
+      ]
+    },
+    {
+      "looks": ["cutout", "doubleSided", "overlay", "colorMask", "layered"],
+      "names": [
+        "entity_multitexture_multiplicative_blend", "tropicalfish"
+      ]
+    },
+    {
+      "looks": ["cutout", "doubleSided", "overlay", "colorMask", "glint"],
+      "names": [
+        "armor_leather_enchanted", "entity_alphatest_change_color_glint"
+      ]
+    },
+    {
+      "looks": ["cutout", "doubleSided", "overlay", "layered"],
+      "names": [
+        "entity_multitexture_alpha_test", "entity_multitexture_alpha_test_color_mask",
+        "entity_multitexture_masked", "horse", "horse_leather_armor", "villager_v2_masked",
+        "zombie_villager_v2_masked"
+      ]
+    },
+    {
+      "looks": ["cutout", "doubleSided", "overlay", "scrolls"],
+      "names": [
+        "conduit_wind", "entity_beam", "player_animated"
+      ]
+    },
+    {
+      "looks": ["cutout", "doubleSided", "overlay", "glint"],
+      "names": [
+        "armor_enchanted", "elytra_glint", "entity_alphatest_glint", "entity_alphatest_glint_item",
+        "lingering_potion_enchanted", "splash_potion_enchanted", "xp_bottle"
+      ]
+    },
+    {
+      "looks": ["cutout", "glows", "overlay"],
+      "names": [
+        "ender_dragon", "entity_emissive_alpha_one_sided"
+      ]
+    },
+    {
+      "looks": ["cutout", "overlay", "colorMask"],
+      "names": [
+        "entity_alphatest_multicolor_tint"
+      ]
+    },
+    {
+      "looks": ["cutout", "overlay", "scrolls"],
+      "names": [
+        "experience_orb"
+      ]
+    },
+    {
+      "looks": ["blended"],
+      "names": [
+        "banner", "banner_pole", "block_overlay", "clouds", "cracks_overlay", "cracks_overlay_tile_entity",
+        "cubemap", "fullscreen_cube_overlay_blend", "holo_hand_pointer",
+        "hololens_UICursor_ingame_mainpart", "hololens_UICursor_ingame_pseudoshadow", "moving_block_blend",
+        "name_tag", "name_tag_depth_tested", "portal_base", "reality_frame_cutout", "selection_overlay",
+        "selection_overlay_alpha", "selection_overlay_block_entity", "selection_overlay_item",
+        "selection_overlay_level", "selection_overlay_opaque", "terrain_blend", "terrain_blend_far"
+      ]
+    },
+    {
+      "looks": ["blended", "additive"],
+      "names": [
+        "entity_beam_additive", "stars", "sun_moon"
+      ]
+    },
+    {
+      "looks": ["blended", "additive", "doubleSided"],
+      "names": [
+        "lightning"
+      ]
+    },
+    {
+      "looks": ["blended", "additive", "ignoresDepth", "glint"],
+      "names": [
+        "ui_inventory_item_glint"
+      ]
+    },
+    {
+      "looks": ["blended", "doubleSided"],
+      "names": [
+        "ash", "blue_spores", "holo_hud_quad", "hololens_LSRPlane", "hololens_LSRPlaneTextured",
+        "hololens_UICursor", "holoscreen_monoscopic_quad", "overlay_quad", "particles_blend", "plankton",
+        "precipitation", "rain", "red_spores", "rift_mirror_logo", "selection_overlay_double_sided", "snow",
+        "terrain_blend_no_culling", "white_ash"
+      ]
+    },
+    {
+      "looks": ["blended", "doubleSided", "ignoresDepth"],
+      "names": [
+        "im_gui", "shadow_overlay"
+      ]
+    },
+    {
+      "looks": ["blended", "doubleSided", "overlay"],
+      "names": [
+        "beacon_beam_transparent", "entity_lead_base"
+      ]
+    },
+    {
+      "looks": ["blended", "ignoresDepth"],
+      "names": [
+        "debug_array_texture", "debug_texture", "hologram_hit_effect", "reality_frame_skyfill", "ui_base",
+        "ui_crosshair", "ui_cubemap", "ui_fill_color", "ui_fill_gradient", "ui_fill_stencil",
+        "ui_grayscale", "ui_grayscale_bilinear", "ui_invert_overlay", "ui_text", "ui_text_msdf",
+        "ui_text_smooth", "ui_texture_and_color", "ui_texture_and_color_blur", "ui_textured",
+        "ui_textured_and_glcolor", "ui_textured_and_glcolor_bilinear_sprite",
+        "ui_textured_and_glcolor_sprite"
+      ]
+    },
+    {
+      "looks": ["blended", "ignoresDepth", "colorMask"],
+      "names": [
+        "ui_texture_and_color_tint"
+      ]
+    },
+    {
+      "looks": ["blended", "ignoresDepth", "glint"],
+      "names": [
+        "ui_item_glint"
+      ]
+    },
+    {
+      "looks": ["blended", "overlay"],
+      "names": [
+        "entity_alphablend", "entity_alphablend_nocolor", "slime_outer"
+      ]
+    },
+    {
+      "looks": ["blended", "overlay", "colorMask"],
+      "names": [
+        "guardian_ghost"
+      ]
+    },
+    {
+      "looks": ["doubleSided"],
+      "names": [
+        "fullscreen_cube_overlay_opaque", "holoscreen_level_quad", "moving_block_double_side",
+        "rift_mirror_texture", "rift_texture_copy_noalpha", "wireframe"
+      ]
+    },
+    {
+      "looks": ["doubleSided", "ignoresDepth"],
+      "names": [
+        "animated_texture_blit"
+      ]
+    },
+    {
+      "looks": ["doubleSided", "overlay"],
+      "names": [
+        "entity_nocull"
+      ]
+    },
+    {
+      "looks": ["doubleSided", "overlay", "colorMask"],
+      "names": [
+        "entity_change_color", "sheep", "wolf"
+      ]
+    },
+    {
+      "looks": ["doubleSided", "overlay", "scrolls"],
+      "names": [
+        "beacon_beam"
+      ]
+    },
+    {
+      "looks": ["doubleSided", "overlay", "glint"],
+      "names": [
+        "entity_loyalty_rope"
+      ]
+    },
+    {
+      "looks": ["ignoresDepth"],
+      "names": [
+        "passthru_postprocess"
+      ]
+    },
+    {
+      "looks": ["glows", "overlay"],
+      "names": [
+        "blaze_body", "entity_emissive"
+      ]
+    },
+    {
+      "looks": ["overlay"],
+      "names": [
+        "agent", "bell", "boat", "camera", "chalkboard", "chest", "chicken", "cow", "creeper", "dolphin",
+        "enchanting_table_book", "entity", "entity_dissolve_layer0", "entity_dissolve_layer1", "fox",
+        "item_in_hand", "leash_knot", "llama_spit", "mooshroom", "panda", "pig", "piston_arm", "player",
+        "polar_bear", "rabbit", "shield", "silverfish", "snow_golem", "snow_golem_pumpkin", "squid",
+        "trident", "turtle"
+      ]
+    },
+    {
+      "looks": ["overlay", "colorMask", "glint"],
+      "names": [
+        "entity_change_color_glint"
+      ]
+    },
+    {
+      "looks": ["overlay", "layered"],
+      "names": [
+        "entity_multitexture", "entity_multitexture_color_mask", "llama"
+      ]
+    },
+    {
+      "looks": ["overlay", "glint"],
+      "names": [
+        "dragon_head_glint", "entity_glint", "item_in_hand_glint", "mob_head_glint", "shield_glint",
+        "trident_glint"
+      ]
+    },
+    {
+      "looks": ["colorMask"],
+      "names": [
+        "item_in_hand_multicolor_tint"
+      ]
+    }
+  ]
+}

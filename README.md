@@ -25,7 +25,7 @@ salp data test   # check the data and the example files
 | `plainFields.json` | Fields that hold a name but don't need a reference | [Fields without a reference](https://github.com/salplabs/salp/blob/main/docs/catalog-policy.md#fields-without-a-reference) |
 | `minecraftVersions.json`, `formatVersions.json` | Known Minecraft and format versions | [New Minecraft version](https://github.com/salplabs/salp/blob/main/docs/catalog-policy.md#new-minecraft-version) |
 | `experimentalGameplay.json`, `packDefinitions.json` | Experiments and pack types | |
-| `vanillaMaterials.json` | The materials of Minecraft 1.16.201 | [Material files](https://github.com/salplabs/salp/blob/main/docs/material-files.md#vanilla-materials) |
+| `vanillaMaterialLooks.json` | How vanilla materials look | [Material files](https://github.com/salplabs/salp/blob/main/docs/material-files.md#vanilla-materials) |
 | `studio/` | Sprites, templates and block shapes for the app | [Studio data](bedrock/studio/README.md) |
 | `tests/` | Example files | [Contributing](CONTRIBUTING.md#examples) |
 
