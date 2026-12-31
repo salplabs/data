@@ -16,7 +16,7 @@
         ]
     },
     "lightningCache": "voxelShape.json",
-    "schema": "file:///data/packages/minecraftBedrock/schema/voxelShape/main.json",
+    "schema": "file:///data/bedrock/schema/voxelShape/main.json",
     "highlighterConfiguration": {
         "variables": [
             "description",

@@ -9,7 +9,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/tradeTable/main.json",
+	"schema": "file:///data/bedrock/schema/tradeTable/main.json",
 
 	"highlighterConfiguration": {
 		"keywords": ["tiers"],

@@ -1,6 +1,6 @@
 {
 	"id": "animationController",
-	"molangContext": "molang/contexts.json#/definitions/animationController",
+	"molangContext": "file:///data/bedrock/schema/molang/contexts.json#/definitions/animationController",
 	"icon": "mdi-movie-search-outline",
 	"detect": {
 		"packType": "behaviorPack",
@@ -9,7 +9,7 @@
 		"fileContent": ["animation_controllers"],
 		"fileExtensions": [".json"]
 	},
-	"schema": "file:///data/packages/minecraftBedrock/schema/animationController/main.json",
+	"schema": "file:///data/bedrock/schema/animationController/main.json",
 	"lightningCache": "animationController.json",
 
 	"documentation": {

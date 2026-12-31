@@ -9,7 +9,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/spawnRule/main.json",
+	"schema": "file:///data/bedrock/schema/spawnRule/main.json",
 	"lightningCache": "spawnRule.json",
 
 	"documentation": {

@@ -8,7 +8,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/skins/main.json",
+	"schema": "file:///data/bedrock/schema/skins/main.json",
 	"featureView": {
 		"category": "Skin Catalogs",
 		"label": "Skin Catalog",

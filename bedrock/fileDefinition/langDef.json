@@ -8,7 +8,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/langDef/main.json",
+	"schema": "file:///data/bedrock/schema/langDef/main.json",
 	"featureView": {
 		"category": "Language Definitions",
 		"label": "Language Definition",

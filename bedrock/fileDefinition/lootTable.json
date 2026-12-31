@@ -9,7 +9,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/lootTable/main.json",
+	"schema": "file:///data/bedrock/schema/lootTable/main.json",
 	"lightningCache": "lootTable.json",
 	"highlighterConfiguration": {
 		"keywords": ["pools"],

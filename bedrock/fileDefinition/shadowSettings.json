@@ -12,7 +12,7 @@
             ".json"
         ]
     },
-    "schema": "file:///data/packages/minecraftBedrock/schema/shadowSettings/main.json",
+    "schema": "file:///data/bedrock/schema/shadowSettings/main.json",
     "highlighterConfiguration": {
         "typeIdentifiers": [
             "format_version"

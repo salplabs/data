@@ -7,7 +7,7 @@
 		"relatedNameKeys": ["item.spawn_egg.entity.{identifier}.name"],
 		"skip": ["function", "script"]
 	},
-	"molangContext": "molang/contexts.json#/definitions/entity",
+	"molangContext": "file:///data/bedrock/schema/molang/contexts.json#/definitions/entity",
 	"icon": "mdi-minecraft",
 	"detect": {
 		"packType": "behaviorPack",
@@ -23,7 +23,7 @@
 			".json"
 		]
 	},
-	"schema": "file:///data/packages/minecraftBedrock/schema/entity/main.json",
+	"schema": "file:///data/bedrock/schema/entity/main.json",
 	"lightningCache": "entity.json",
 	"documentation": {
 		"baseUrl": "https://bedrock.dev/docs/stable/Entities"

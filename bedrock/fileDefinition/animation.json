@@ -1,6 +1,6 @@
 {
 	"id": "animation",
-	"molangContext": "molang/contexts.json#/definitions/animation",
+	"molangContext": "file:///data/bedrock/schema/molang/contexts.json#/definitions/animation",
 	"numericKeyOrder": [
 		"/animations/*/timeline"
 	],
@@ -12,7 +12,7 @@
 		"fileExtensions": [".json"]
 	},
 	"icon": "mdi-movie-open-outline",
-	"schema": "file:///data/packages/minecraftBedrock/schema/animation/main.json",
+	"schema": "file:///data/bedrock/schema/animation/main.json",
 	"lightningCache": "animation.json",
 
 	"documentation": {

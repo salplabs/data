@@ -9,7 +9,7 @@
 	},
 
 	"lightningCache": "musicDefinition.json",
-	"schema": "file:///data/packages/minecraftBedrock/schema/musicDefinition/main.json",
+	"schema": "file:///data/bedrock/schema/musicDefinition/main.json",
 	"packSpiderSeed": false,
 	"feature": {
 		"parts": ["soundDefinition"]

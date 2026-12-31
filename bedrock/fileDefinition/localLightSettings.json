@@ -12,7 +12,7 @@
             ".json"
         ]
     },
-    "schema": "file:///data/packages/minecraftBedrock/schema/localLightSettings/main.json",
+    "schema": "file:///data/bedrock/schema/localLightSettings/main.json",
     "highlighterConfiguration": {
         "variables": [
             "colors"

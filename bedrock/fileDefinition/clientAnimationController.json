@@ -1,6 +1,6 @@
 {
 	"id": "clientAnimationController",
-	"molangContext": "molang/contexts.json#/definitions/clientAnimationController",
+	"molangContext": "file:///data/bedrock/schema/molang/contexts.json#/definitions/clientAnimationController",
 	"icon": "mdi-movie-search-outline",
 	"detect": {
 		"packType": "resourcePack",
@@ -9,7 +9,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/clientAnimationController/main.json",
+	"schema": "file:///data/bedrock/schema/clientAnimationController/main.json",
 	"lightningCache": "clientAnimationController.json",
 
 	"documentation": {

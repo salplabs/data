@@ -9,7 +9,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/tick/main.json",
+	"schema": "file:///data/bedrock/schema/tick/main.json",
 	"packSpiderSeed": false,
 	"lightningCache": "functionTick.json",
 	"feature": {

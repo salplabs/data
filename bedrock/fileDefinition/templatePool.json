@@ -11,7 +11,7 @@
 		"fileContent": ["minecraft:template_pool"],
 		"fileExtensions": [".json"]
 	},
-	"schema": "file:///data/packages/minecraftBedrock/schema/templatePool/main.json",
+	"schema": "file:///data/bedrock/schema/templatePool/main.json",
 	"lightningCache": "templatePool.json",
 	"documentation": {
 		"baseUrl": "https://learn.microsoft.com/en-us/minecraft/creator/reference/content/worldgenreference/examples/jigsawtemplatepools?view=minecraft-bedrock-stable",

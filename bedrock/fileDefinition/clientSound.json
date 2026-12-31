@@ -9,7 +9,7 @@
 			".json"
 		]
 	},
-	"schema": "file:///data/packages/minecraftBedrock/schema/clientSound/main.json",
+	"schema": "file:///data/bedrock/schema/clientSound/main.json",
 	"lightningCache": "clientSound.json",
 	"highlighterConfiguration": {
 		"keywords": [

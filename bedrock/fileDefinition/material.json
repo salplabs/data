@@ -12,7 +12,7 @@
 		"language": "json"
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/material/main.json",
+	"schema": "file:///data/bedrock/schema/material/main.json",
 	"packSpiderSeed": false,
 	"lightningCache": "material.json",
 	"featureView": {

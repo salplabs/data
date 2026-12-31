@@ -4,7 +4,7 @@
 		"label": "Particle",
 		"owns": ["particle"]
 	},
-	"molangContext": "molang/contexts.json#/definitions/particle",
+	"molangContext": "file:///data/bedrock/schema/molang/contexts.json#/definitions/particle",
 	"icon": "mdi-snowflake",
 	"numericKeyOrder": [
 		"/particle_effect/components/minecraft:emitter_lifetime_events/timeline",
@@ -20,7 +20,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/particle/main.json",
+	"schema": "file:///data/bedrock/schema/particle/main.json",
 	"lightningCache": "particle.json",
 
 	"documentation": {

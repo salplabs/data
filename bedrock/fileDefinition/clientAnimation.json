@@ -1,6 +1,6 @@
 {
 	"id": "clientAnimation",
-	"molangContext": "molang/contexts.json#/definitions/clientAnimation",
+	"molangContext": "file:///data/bedrock/schema/molang/contexts.json#/definitions/clientAnimation",
 	"icon": "mdi-movie-open-outline",
 	"numericKeyOrder": [
 		"/animations/*/sound_effects",
@@ -21,7 +21,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/clientAnimation/main.json",
+	"schema": "file:///data/bedrock/schema/clientAnimation/main.json",
 	"lightningCache": "clientAnimation.json",
 
 	"documentation": {

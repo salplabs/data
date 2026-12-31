@@ -1,6 +1,6 @@
 {
 	"id": "feature",
-	"molangContext": "molang/contexts.json#/definitions/worldgen",
+	"molangContext": "file:///data/bedrock/schema/molang/contexts.json#/definitions/worldgen",
 	"icon": "mdi-flower",
 	"detect": {
 		"packType": "behaviorPack",
@@ -13,7 +13,7 @@
 			".json"
 		]
 	},
-	"schema": "file:///data/packages/minecraftBedrock/schema/feature/main.json",
+	"schema": "file:///data/bedrock/schema/feature/main.json",
 	"lightningCache": "feature.json",
 	"documentation": {
 		"baseUrl": "https://bedrock.dev/docs/stable/Features"

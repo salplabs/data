@@ -139,10 +139,10 @@
 		},
 		"locator.json": {"from": ["clientEntity.locator", "geometry.locator"]},
 		"musicDefinition.json": {"from": ["musicDefinition.identifier"]},
-		"paths.json#/definitions/loot_table_paths": {"from": ["general/reference/paths.json#/definitions/loot_table_paths"]},
-		"paths.json#/definitions/sound_paths": {"from": ["general/reference/paths.json#/definitions/sound_paths"]},
-		"paths.json#/definitions/texture_paths": {"from": ["general/reference/paths.json#/definitions/texture_paths"]},
-		"paths.json#/definitions/trade_table_paths": {"from": ["general/reference/paths.json#/definitions/trade_table_paths"]},
+		"paths.json#/definitions/loot_table_paths": {"from": ["bedrock/schema/general/reference/paths.json#/definitions/loot_table_paths"]},
+		"paths.json#/definitions/sound_paths": {"from": ["bedrock/schema/general/reference/paths.json#/definitions/sound_paths"]},
+		"paths.json#/definitions/texture_paths": {"from": ["bedrock/schema/general/reference/paths.json#/definitions/texture_paths"]},
+		"paths.json#/definitions/trade_table_paths": {"from": ["bedrock/schema/general/reference/paths.json#/definitions/trade_table_paths"]},
 		"renderController.json": {
 			"from": ["renderController.identifier"],
 			"elsewhere": {

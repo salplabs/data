@@ -9,7 +9,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/manifest/main.json",
+	"schema": "file:///data/bedrock/schema/manifest/main.json",
 	"lightningCache": "manifest.json",
 
 	"highlighterConfiguration": {

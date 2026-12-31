@@ -131,7 +131,7 @@
 					"argumentName": "scores",
 					"additionalData": {
 						"multipleInstancesAllowed": "never",
-						"keyReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json",
+						"keyReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json",
 						"valueType": "integerRange"
 					}
 				},
@@ -140,7 +140,7 @@
 					"type": "string",
 					"argumentName": "tag",
 					"additionalData": {
-						"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/entityTag.json",
+						"schemaReference": "/data/bedrock/schema/general/reference/entityTag.json",
 						"multipleInstancesAllowed": "always",
 						"supportsNegation": true
 					}
@@ -240,7 +240,7 @@
 					"additionalData": {
 						"multipleInstancesAllowed": "whenNegated",
 						"supportsNegation": true,
-						"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/entity_identifiers"
+						"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/entity_identifiers"
 					}
 				},
 				{
@@ -248,7 +248,7 @@
 					"type": "string",
 					"argumentName": "family",
 					"additionalData": {
-						"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/family.json",
+						"schemaReference": "/data/bedrock/schema/general/reference/family.json",
 						"multipleInstancesAllowed": "always",
 						"supportsNegation": true
 					}
@@ -339,7 +339,7 @@
 						{
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"argumentName": "itemName",
 							"description": "Specifies the item to be cleared. If not specified, all items are cleared.",
@@ -456,7 +456,7 @@
 						{
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 							},
 							"description": "Specifies the block id to copy in filtered mode."
 						},
@@ -507,7 +507,7 @@
 						{
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 							},
 							"description": "Specifies the block id to copy in filtered mode."
 						},
@@ -526,7 +526,7 @@
 							"description": "Specifies the new difficulty level.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/gameDifficulty.json"
+								"schemaReference": "/data/bedrock/schema/general/gameDifficulty.json"
 							}
 						}
 					]
@@ -564,7 +564,7 @@
 							"description": "Specifies the effect to be added or removed.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/effectName.json"
+								"schemaReference": "/data/bedrock/schema/general/effectName.json"
 							}
 						},
 						{
@@ -623,7 +623,7 @@
 							"description": "Specifies the enchantment to be added to the item held in main hand by the target.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/enchantName.json"
+								"schemaReference": "/data/bedrock/schema/general/enchantName.json"
 							}
 						},
 						{
@@ -656,7 +656,7 @@
 							"description": "Specifies the in-game event for the entity.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/entityEvent.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/entityEvent.json"
 							}
 						}
 					]
@@ -680,7 +680,7 @@
 							"description": "Specifies the block to fill the region with.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 							}
 						},
 						{
@@ -724,7 +724,7 @@
 							"description": "Specifies the block to fill the region with.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 							}
 						},
 						{
@@ -768,7 +768,7 @@
 							"description": "Specifies the block to fill the region with.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 							}
 						},
 						{
@@ -789,7 +789,7 @@
 							"description": "Specifies the block to fill the region with.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 							},
 							"isOptional": true
 						},
@@ -819,7 +819,7 @@
 							"description": "Specifies the block to fill the region with.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 							}
 						},
 						{
@@ -840,7 +840,7 @@
 							"description": "Specifies the block to fill the region with.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 							},
 							"isOptional": true
 						},
@@ -873,7 +873,7 @@
 							"description": "Should be in a fog definition name.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/fog_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/fog_identifiers"
 							}
 						},
 						{
@@ -919,7 +919,7 @@
 							"description": "Must be of the format path/to/function/file, which refers to a function.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/functions"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/functions"
 							}
 						}
 					]
@@ -1081,7 +1081,7 @@
 							"description": "Specifies the item to give.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							}
 						},
 						{
@@ -1266,7 +1266,7 @@
 							"description": "Specifies the particle to create.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/particle_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/particle_identifiers"
 							}
 						},
 						{
@@ -1290,7 +1290,7 @@
 							"description": "Should be an animation name.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/clientAnimation.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/clientAnimation.json"
 							}
 						},
 						{
@@ -1298,7 +1298,7 @@
 							"description": "Should be an animation name.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/clientAnimation.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/clientAnimation.json"
 							},
 							"isOptional": true
 						},
@@ -1313,7 +1313,7 @@
 							"description": "Specifies the conditions for stopping animation.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/molang/embedded.json"
+								"schemaReference": "/data/bedrock/schema/molang/embedded.json"
 							},
 							"isOptional": true
 						},
@@ -1322,7 +1322,7 @@
 							"description": "Should be an animation controller name.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/clientAnimationController.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/clientAnimationController.json"
 							},
 							"isOptional": true
 						}
@@ -1337,7 +1337,7 @@
 							"description": "Specifies the sound to play.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/soundDefinition.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/soundDefinition.json"
 							}
 						},
 						{
@@ -1423,7 +1423,7 @@
 							"description": "Specifies the item to be placed in the block or entity's inventory slot.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							}
 						},
 						{
@@ -1468,7 +1468,7 @@
 							"description": "Specifies the inventory slot to be modified. Valid values depend on whether a block or an entity is being modified.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/slotType.json"
+								"schemaReference": "/data/bedrock/schema/general/slotType.json"
 							}
 						},
 						{
@@ -1481,7 +1481,7 @@
 							"description": "Specifies the item to be placed in the block or entity's inventory slot.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							}
 						},
 						{
@@ -1549,7 +1549,7 @@
 							"description": "Specifies the item to be placed in the block or entity's inventory slot.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							}
 						},
 						{
@@ -1594,7 +1594,7 @@
 							"description": "Specifies the inventory slot to be modified. Valid values depend on whether a block or an entity is being modified.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/slotType.json"
+								"schemaReference": "/data/bedrock/schema/general/slotType.json"
 							}
 						},
 						{
@@ -1617,7 +1617,7 @@
 							"description": "Specifies the item to be placed in the block or entity's inventory slot.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							}
 						},
 						{
@@ -1746,7 +1746,7 @@
 							"description": "Specifies the entities to be summoned.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/entity_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/entity_identifiers"
 							}
 						},
 						{
@@ -1754,7 +1754,7 @@
 							"description": "Specifies the in-game event for the to-be-summoned entities.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/entityEvent.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/entityEvent.json"
 							},
 							"isOptional": true
 						},
@@ -1788,7 +1788,7 @@
 							"description": "Specifies the entities to be summoned.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/entity_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/entity_identifiers"
 							}
 						},
 						{
@@ -1808,7 +1808,7 @@
 							"description": "Specifies the in-game event for the to-be-summoned entities.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/entityEvent.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/entityEvent.json"
 							},
 							"isOptional": true
 						},
@@ -1867,7 +1867,7 @@
 							"description": "Specify the function to be cleared.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/functions"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/functions"
 							}
 						}
 					]
@@ -1915,7 +1915,7 @@
 							"description": "Specify the function to be cleared.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/functions"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/functions"
 							}
 						}
 					]
@@ -1958,7 +1958,7 @@
 							"description": "Specify the function to be cleared.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/functions"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/functions"
 							}
 						}
 					]
@@ -2048,7 +2048,7 @@
 							"argumentName": "objective",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 							}
 						}
 					]
@@ -2085,7 +2085,7 @@
 							"argumentName": "objective",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 							},
 							"isOptional": true
 						}
@@ -2124,7 +2124,7 @@
 							"argumentName": "objective",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 							},
 							"isOptional": true
 						},
@@ -2197,7 +2197,7 @@
 							"argumentName": "objective",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 							},
 							"isOptional": true
 						}
@@ -2232,7 +2232,7 @@
 							"argumentName": "objective",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 							}
 						},
 						{
@@ -2275,7 +2275,7 @@
 							"argumentName": "objective",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 							}
 						},
 						{
@@ -2319,7 +2319,7 @@
 							"argumentName": "objective",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 							}
 						},
 						{
@@ -2357,7 +2357,7 @@
 							"argumentName": "targetObjective",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 							}
 						},
 						{
@@ -2386,7 +2386,7 @@
 							"argumentName": "objective",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 							}
 						}
 					]
@@ -2405,7 +2405,7 @@
 							"description": "Specifies the new block.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 							}
 						},
 						{
@@ -2443,7 +2443,7 @@
 							"description": "Specifies the new block.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 							}
 						},
 						{
@@ -2546,7 +2546,7 @@
 							"description": "Specifies the sound to stop.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/soundDefinition.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/soundDefinition.json"
 							},
 							"isOptional": true
 						}
@@ -2568,7 +2568,7 @@
 							"argumentName": "name",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/saved_structure_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/saved_structure_identifiers"
 							}
 						},
 						{
@@ -2611,7 +2611,7 @@
 							"argumentName": "name",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/saved_structure_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/saved_structure_identifiers"
 							}
 						},
 						{
@@ -2666,7 +2666,7 @@
 							"argumentName": "name",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/structure_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/structure_identifiers"
 							}
 						},
 						{
@@ -2744,7 +2744,7 @@
 							"argumentName": "name",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/structure_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/structure_identifiers"
 							}
 						},
 						{
@@ -2840,7 +2840,7 @@
 							"argumentName": "name",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/structure_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/structure_identifiers"
 							}
 						}
 					]
@@ -2854,7 +2854,7 @@
 							"description": "Specifies the entity to be summoned.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/entity_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/entity_identifiers"
 							}
 						},
 						{
@@ -2892,7 +2892,7 @@
 							"description": "Specifies the name of the tag to be added into or removed from the targets.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/entityTag.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/entityTag.json"
 							}
 						}
 					]
@@ -2919,7 +2919,7 @@
 							"description": "Specifies the name of the tag to be added into or removed from the targets.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/entityTag.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/entityTag.json"
 							}
 						}
 					]
@@ -3225,7 +3225,7 @@
 							"description": "Specifies the message to send.",
 							"type": "jsonData",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/tellraw.json"
+								"schemaReference": "/data/bedrock/schema/general/tellraw.json"
 							}
 						}
 					]
@@ -3255,7 +3255,7 @@
 							"description": "Specifies the block to test for.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 							}
 						},
 						{
@@ -3665,7 +3665,7 @@
 							"argumentName": "rawJsontitleText",
 							"description": "Specifies the text to display as a title, subtitle, or on the action bar.",
 							"type": "jsonData",
-							"additionalData": {"schemaReference": "/data/packages/minecraftBedrock/schema/general/tellraw.json"}
+							"additionalData": {"schemaReference": "/data/bedrock/schema/general/tellraw.json"}
 						}
 					]
 				},
@@ -4072,7 +4072,7 @@
 							"type": "string",
 							"argumentName": "sceneName",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/dialogue_scenes"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/dialogue_scenes"
 							}
 						},
 						{
@@ -4106,7 +4106,7 @@
 							"type": "string",
 							"argumentName": "sceneName",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/dialogue_scenes"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/dialogue_scenes"
 							},
 							"isOptional": true
 						}
@@ -4235,14 +4235,14 @@
 							"type": "string",
 							"argumentName": "lootTable",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
 							}
 						},
 						{
 							"argumentName": "tool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -4277,7 +4277,7 @@
 							"type": "string",
 							"argumentName": "lootTable",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
 							}
 						},
 						{
@@ -4321,7 +4321,7 @@
 							"argumentName": "cause",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/vanilla/damageType.json"
+								"schemaReference": "/data/bedrock/schema/general/vanilla/damageType.json"
 							},
 							"description": "Specifies the type of the damage. Affects death messages for example.",
 							"isOptional": true
@@ -4346,7 +4346,7 @@
 							"argumentName": "cause",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/vanilla/damageType.json"
+								"schemaReference": "/data/bedrock/schema/general/vanilla/damageType.json"
 							},
 							"description": "Specifies the type of the damage. Affects death messages for example."
 						},
@@ -4384,10 +4384,10 @@
 						"supportsNegation": false,
 						"allowArray": true,
 						"fields": [
-							{"argumentName": "item", "type": "string", "additionalData": {"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"}},
+							{"argumentName": "item", "type": "string", "additionalData": {"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"}},
 							{"argumentName": "data", "type": "number"},
 							{"argumentName": "quantity", "type": "integerRange", "additionalData": {"supportsNegation": true}},
-							{"argumentName": "location", "type": "string", "additionalData": {"schemaReference": "/data/packages/minecraftBedrock/schema/general/slotType.json"}},
+							{"argumentName": "location", "type": "string", "additionalData": {"schemaReference": "/data/bedrock/schema/general/slotType.json"}},
 							{"argumentName": "slot", "type": "integerRange", "additionalData": {"supportsNegation": true}}
 						]
 					}
@@ -4412,7 +4412,7 @@
 							"description": "Identifier of the volume to be added.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/volume_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/volume_identifiers"
 							}
 						},
 						{
@@ -4547,7 +4547,7 @@
 							"argumentName": "tool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -4627,7 +4627,7 @@
 							"argumentName": "tool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -4702,14 +4702,14 @@
 							"type": "string",
 							"argumentName": "lootTable",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
 							}
 						},
 						{
 							"argumentName": "tool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -4743,7 +4743,7 @@
 							"type": "string",
 							"argumentName": "lootTable",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
 							}
 						},
 						{
@@ -4928,7 +4928,7 @@
 							"argumentName": "tool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -5005,14 +5005,14 @@
 							"type": "string",
 							"argumentName": "lootTable",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
 							}
 						},
 						{
 							"argumentName": "tool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -5047,7 +5047,7 @@
 							"type": "string",
 							"argumentName": "lootTable",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
 							}
 						},
 						{
@@ -5101,7 +5101,7 @@
 							"argumentName": "slotType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/slotType.json"
+								"schemaReference": "/data/bedrock/schema/general/slotType.json"
 							}
 						},
 						{
@@ -5128,7 +5128,7 @@
 							"argumentName": "tool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -5162,7 +5162,7 @@
 							"argumentName": "slotType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/slotType.json"
+								"schemaReference": "/data/bedrock/schema/general/slotType.json"
 							}
 						},
 						{
@@ -5226,7 +5226,7 @@
 							"argumentName": "slotType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/slotType.json"
+								"schemaReference": "/data/bedrock/schema/general/slotType.json"
 							}
 						},
 						{
@@ -5249,7 +5249,7 @@
 							"argumentName": "tool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -5283,7 +5283,7 @@
 							"argumentName": "slotType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/slotType.json"
+								"schemaReference": "/data/bedrock/schema/general/slotType.json"
 							}
 						},
 						{
@@ -5343,7 +5343,7 @@
 							"argumentName": "slotType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/slotType.json"
+								"schemaReference": "/data/bedrock/schema/general/slotType.json"
 							}
 						},
 						{
@@ -5366,14 +5366,14 @@
 							"type": "string",
 							"argumentName": "lootTable",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
 							}
 						},
 						{
 							"argumentName": "tool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -5407,7 +5407,7 @@
 							"argumentName": "slotType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/slotType.json"
+								"schemaReference": "/data/bedrock/schema/general/slotType.json"
 							}
 						},
 						{
@@ -5430,7 +5430,7 @@
 							"type": "string",
 							"argumentName": "lootTable",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
 							}
 						},
 						{
@@ -5474,7 +5474,7 @@
 							"argumentName": "slotType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/slotType.json"
+								"schemaReference": "/data/bedrock/schema/general/slotType.json"
 							}
 						},
 						{
@@ -5493,14 +5493,14 @@
 							"type": "string",
 							"argumentName": "lootTable",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
 							}
 						},
 						{
 							"argumentName": "tool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -5534,7 +5534,7 @@
 							"argumentName": "slotType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/slotType.json"
+								"schemaReference": "/data/bedrock/schema/general/slotType.json"
 							}
 						},
 						{
@@ -5553,7 +5553,7 @@
 							"type": "string",
 							"argumentName": "lootTable",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
 							}
 						},
 						{
@@ -5588,7 +5588,7 @@
 							"description": "Specifies the structure to locate.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/structure.json"
+								"schemaReference": "/data/bedrock/schema/general/structure.json"
 							}
 						}
 					]
@@ -5657,7 +5657,7 @@
 							"description": "Specifies the block ID that the block at detectPos, must match for the command to run.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 							}
 						},
 						{
@@ -5739,7 +5739,7 @@
 							"description": "Specifies the block ID that the block at detectPos, must match for the command to run.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 							}
 						},
 						{
@@ -5780,7 +5780,7 @@
 							"type": "string",
 							"argumentName": "biome",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/biome_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/biome_identifiers"
 							}
 						}
 					]
@@ -5811,7 +5811,7 @@
 							"type": "string",
 							"argumentName": "biome",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/prefixed_biome_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/prefixed_biome_identifiers"
 							}
 						}
 					]
@@ -5828,7 +5828,7 @@
 							"type": "string",
 							"argumentName": "feature",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/structure.json"
+								"schemaReference": "/data/bedrock/schema/general/structure.json"
 							}
 						},
 						{
@@ -5854,7 +5854,7 @@
 							"type": "string",
 							"argumentName": "structure",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/structure.json"
+								"schemaReference": "/data/bedrock/schema/general/structure.json"
 							}
 						},
 						{
@@ -5978,7 +5978,7 @@
 									"argumentName": "block",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+										"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 									}
 								},
 								{
@@ -6009,7 +6009,7 @@
 									"argumentName": "block",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+										"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 									}
 								},
 								{
@@ -6098,7 +6098,7 @@
 									"argumentName": "objective",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+										"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 									}
 								},
 								{
@@ -6122,7 +6122,7 @@
 									"argumentName": "objective",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+										"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 									}
 								}
 							]
@@ -6149,7 +6149,7 @@
 									"argumentName": "objective",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+										"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 									}
 								},
 								{
@@ -6188,7 +6188,7 @@
 									"argumentName": "block",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+										"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 									}
 								},
 								{
@@ -6219,7 +6219,7 @@
 									"argumentName": "block",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+										"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 									}
 								},
 								{
@@ -6308,7 +6308,7 @@
 									"argumentName": "objective",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+										"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 									}
 								},
 								{
@@ -6332,7 +6332,7 @@
 									"argumentName": "objective",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+										"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 									}
 								}
 							]
@@ -6359,7 +6359,7 @@
 									"argumentName": "objective",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+										"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 									}
 								},
 								{
@@ -6617,7 +6617,7 @@
 							"argumentName": "tool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -6740,7 +6740,7 @@
 							"argumentName": "tool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -6859,14 +6859,14 @@
 							"type": "string",
 							"argumentName": "lootTable",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
 							}
 						},
 						{
 							"argumentName": "tool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -6924,7 +6924,7 @@
 							"type": "string",
 							"argumentName": "lootTable",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
 							}
 						},
 						{
@@ -6988,14 +6988,14 @@
 							"type": "string",
 							"argumentName": "lootTable",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
 							}
 						},
 						{
 							"argumentName": "tool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -7049,7 +7049,7 @@
 							"type": "string",
 							"argumentName": "lootTable",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/loot_table_paths"
 							}
 						},
 						{
@@ -7074,7 +7074,7 @@
 							"description": "Specifies the entity to be summoned.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/entity_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/entity_identifiers"
 							}
 						},
 						{
@@ -7100,7 +7100,7 @@
 							"description": "Specifies the in-game event for the entity.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/entityEvent.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/entityEvent.json"
 							},
 							"isOptional": true
 						},
@@ -7131,7 +7131,7 @@
 							"description": "Specifies the entity to be summoned.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/entity_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/entity_identifiers"
 							}
 						},
 						{
@@ -7145,7 +7145,7 @@
 							"description": "Specifies the in-game event for the entity.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/entityEvent.json"
+								"schemaReference": "/data/bedrock/schema/general/reference/entityEvent.json"
 							},
 							"isOptional": true
 						},
@@ -7269,7 +7269,7 @@
 									"argumentName": "block",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+										"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 									}
 								}
 							]
@@ -7296,7 +7296,7 @@
 									"argumentName": "block",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+										"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 									}
 								},
 								{
@@ -7327,7 +7327,7 @@
 									"argumentName": "block",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+										"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 									}
 								},
 								{
@@ -7416,7 +7416,7 @@
 									"argumentName": "objective",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+										"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 									}
 								},
 								{
@@ -7440,7 +7440,7 @@
 									"argumentName": "objective",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+										"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 									}
 								}
 							]
@@ -7467,7 +7467,7 @@
 									"argumentName": "objective",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+										"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 									}
 								},
 								{
@@ -7506,7 +7506,7 @@
 									"argumentName": "block",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+										"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 									}
 								},
 								{
@@ -7537,7 +7537,7 @@
 									"argumentName": "block",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
+										"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/block_identifiers"
 									}
 								},
 								{
@@ -7626,7 +7626,7 @@
 									"argumentName": "objective",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+										"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 									}
 								},
 								{
@@ -7650,7 +7650,7 @@
 									"argumentName": "objective",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+										"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 									}
 								}
 							]
@@ -7677,7 +7677,7 @@
 									"argumentName": "objective",
 									"type": "string",
 									"additionalData": {
-										"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/scoreboardObjective.json"
+										"schemaReference": "/data/bedrock/schema/general/reference/scoreboardObjective.json"
 									}
 								},
 								{
@@ -8120,7 +8120,7 @@
 							"description": "Specifies the function to be cleared.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/functions"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/functions"
 							}
 						}
 					]
@@ -8158,7 +8158,7 @@
 							"description": "Specifies the function to be cleared.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/functions"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/functions"
 							}
 						}
 					]
@@ -8201,7 +8201,7 @@
 							"description": "Specifies the function to be cleared.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/functions"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/functions"
 							}
 						}
 					]
@@ -8220,7 +8220,7 @@
 							"description": "Specifies the effect to be added or removed.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/effectName.json"
+								"schemaReference": "/data/bedrock/schema/general/effectName.json"
 							}
 						},
 						{
@@ -8267,7 +8267,7 @@
 							"description": "Specifies the effect to be added or removed.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/effectName.json"
+								"schemaReference": "/data/bedrock/schema/general/effectName.json"
 							}
 						}
 					]
@@ -8307,7 +8307,7 @@
 							"description": "Specify the function to be delayed.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/functions"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/functions"
 							}
 						},
 						{
@@ -8351,7 +8351,7 @@
 							"description": "Specify the function to be cleared.",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/commandValues.json#/definitions/functions"
+								"schemaReference": "/data/bedrock/schema/general/commandValues.json#/definitions/functions"
 							}
 						}
 					]
@@ -8420,7 +8420,7 @@
 							"argumentName": "presetId",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/aim_assist_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/aim_assist_preset_identifiers"
 							}
 						}
 					]
@@ -8451,7 +8451,7 @@
 							"argumentName": "pool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/template_pool_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/template_pool_identifiers"
 							}
 						},
 						{
@@ -8501,7 +8501,7 @@
 							"argumentName": "structure",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/jigsaw_structure_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/jigsaw_structure_identifiers"
 							}
 						},
 						{
@@ -8556,7 +8556,7 @@
 							"argumentName": "feature",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/feature_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/feature_identifiers"
 							}
 						},
 						{
@@ -8581,7 +8581,7 @@
 							"argumentName": "featurerule",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/feature_rule_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/feature_rule_identifiers"
 							}
 						},
 						{
@@ -8606,7 +8606,7 @@
 							"argumentName": "pool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/template_pool_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/template_pool_identifiers"
 							}
 						},
 						{
@@ -8645,7 +8645,7 @@
 							"argumentName": "structure",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/jigsaw_structure_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/jigsaw_structure_identifiers"
 							}
 						},
 						{
@@ -8859,7 +8859,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -8892,7 +8892,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -8911,7 +8911,7 @@
 							"argumentName": "easeType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/easeType.json"
+								"schemaReference": "/data/bedrock/schema/general/easeType.json"
 							}
 						},
 						{
@@ -8944,7 +8944,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -8963,7 +8963,7 @@
 							"argumentName": "easeType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/easeType.json"
+								"schemaReference": "/data/bedrock/schema/general/easeType.json"
 							}
 						},
 						{
@@ -8999,7 +8999,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -9018,7 +9018,7 @@
 							"argumentName": "easeType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/easeType.json"
+								"schemaReference": "/data/bedrock/schema/general/easeType.json"
 							}
 						},
 						{
@@ -9054,7 +9054,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -9073,7 +9073,7 @@
 							"argumentName": "easeType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/easeType.json"
+								"schemaReference": "/data/bedrock/schema/general/easeType.json"
 							}
 						},
 						{
@@ -9109,7 +9109,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -9128,7 +9128,7 @@
 							"argumentName": "easeType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/easeType.json"
+								"schemaReference": "/data/bedrock/schema/general/easeType.json"
 							}
 						},
 						{
@@ -9176,7 +9176,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -9195,7 +9195,7 @@
 							"argumentName": "easeType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/easeType.json"
+								"schemaReference": "/data/bedrock/schema/general/easeType.json"
 							}
 						},
 						{
@@ -9243,7 +9243,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -9262,7 +9262,7 @@
 							"argumentName": "easeType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/easeType.json"
+								"schemaReference": "/data/bedrock/schema/general/easeType.json"
 							}
 						},
 						{
@@ -9316,7 +9316,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -9335,7 +9335,7 @@
 							"argumentName": "easeType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/easeType.json"
+								"schemaReference": "/data/bedrock/schema/general/easeType.json"
 							}
 						},
 						{
@@ -9377,7 +9377,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -9421,7 +9421,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -9465,7 +9465,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -9501,7 +9501,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -9537,7 +9537,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -9573,7 +9573,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -9621,7 +9621,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -9669,7 +9669,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -9723,7 +9723,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -9765,7 +9765,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -9827,7 +9827,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -9885,7 +9885,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -9963,7 +9963,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -10003,7 +10003,7 @@
 							"argumentName": "preset",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/camera_preset_identifiers"
 							}
 						},
 						{
@@ -10201,7 +10201,7 @@
 						{
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -10275,7 +10275,7 @@
 						{
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							}
 						}
 					]
@@ -10308,7 +10308,7 @@
 							"argumentName": "slotType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/slotType.json"
+								"schemaReference": "/data/bedrock/schema/general/slotType.json"
 							}
 						},
 						{
@@ -10335,7 +10335,7 @@
 							"argumentName": "tool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -10369,7 +10369,7 @@
 							"argumentName": "slotType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/slotType.json"
+								"schemaReference": "/data/bedrock/schema/general/slotType.json"
 							}
 						},
 						{
@@ -10433,7 +10433,7 @@
 							"argumentName": "slotType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/slotType.json"
+								"schemaReference": "/data/bedrock/schema/general/slotType.json"
 							}
 						},
 						{
@@ -10456,7 +10456,7 @@
 							"argumentName": "tool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -10490,7 +10490,7 @@
 							"argumentName": "slotType",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/slotType.json"
+								"schemaReference": "/data/bedrock/schema/general/slotType.json"
 							}
 						},
 						{
@@ -10574,7 +10574,7 @@
 							"argumentName": "tool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -10697,7 +10697,7 @@
 							"argumentName": "tool",
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							},
 							"isOptional": true
 						}
@@ -10836,7 +10836,7 @@
 						{
 							"type": "string",
 							"additionalData": {
-								"schemaReference": "/data/packages/minecraftBedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
+								"schemaReference": "/data/bedrock/schema/general/reference/identifiers.json#/definitions/item_identifiers"
 							}
 						}
 					]

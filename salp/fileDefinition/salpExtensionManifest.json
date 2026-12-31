@@ -4,7 +4,7 @@
 	"detect": {
 		"matcher": "salp/extensions/*/manifest.json"
 	},
-	"schema": "file:///data/packages/minecraftBedrock/schema/extensionManifest/main.json",
+	"schema": "file:///data/salp/schema/extensionManifest/main.json",
 	"documentation": {
 		"baseUrl": "https://salp.app/docs/extensions/manifest",
 		"supportsQuerying": false

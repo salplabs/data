@@ -12,7 +12,7 @@
 		],
 		"fileExtensions": [".json"]
 	},
-	"schema": "file:///data/packages/minecraftBedrock/schema/textureSet/main.json",
+	"schema": "file:///data/bedrock/schema/textureSet/main.json",
 
 	"documentation": {
 		"baseUrl": "https://bedrock.dev/docs/stable/Texture%20Sets"

@@ -9,7 +9,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/cameraPreset/main.json",
+	"schema": "file:///data/bedrock/schema/cameraPreset/main.json",
 
 	"lightningCache": "cameraPreset.json",
 	"documentation": {

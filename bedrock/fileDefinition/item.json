@@ -6,7 +6,7 @@
 		"nameKey": "item.{identifier}.name",
 		"skip": ["craftingItemCatalog", "script"]
 	},
-	"molangContext": "molang/contexts.json#/definitions/item",
+	"molangContext": "file:///data/bedrock/schema/molang/contexts.json#/definitions/item",
 	"icon": "mdi-sword",
 	"detect": {
 		"packType": "behaviorPack",
@@ -28,7 +28,7 @@
 		"1.18.20": "1.18.0",
 		"1.18.10": "1.18.0"
 	},
-	"schema": "file:///data/packages/minecraftBedrock/schema/item/main.json",
+	"schema": "file:///data/bedrock/schema/item/main.json",
 	"lightningCache": "item.json",
 	"documentation": {
 		"baseUrl": "https://bedrock.dev/docs/stable/Item",

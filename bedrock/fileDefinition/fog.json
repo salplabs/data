@@ -28,7 +28,7 @@
 		"1.19.40": "1.16.100"
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/fog/main.json",
+	"schema": "file:///data/bedrock/schema/fog/main.json",
 	"lightningCache": "fog.json",
 
 	"documentation": {

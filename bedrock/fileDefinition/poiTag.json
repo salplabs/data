@@ -15,7 +15,7 @@
 			".json"
 		]
 	},
-	"schema": "file:///data/packages/minecraftBedrock/schema/poiTag/main.json",
+	"schema": "file:///data/bedrock/schema/poiTag/main.json",
 	"lightningCache": "poiTag.json",
 	"highlighterConfiguration": {
 		"typeIdentifiers": [

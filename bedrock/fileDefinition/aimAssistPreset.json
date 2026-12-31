@@ -9,7 +9,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/aimAssistPreset/main.json",
+	"schema": "file:///data/bedrock/schema/aimAssistPreset/main.json",
 
 	"lightningCache": "aimAssistPreset.json",
 	"highlighterConfiguration": {

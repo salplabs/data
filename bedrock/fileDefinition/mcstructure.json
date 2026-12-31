@@ -8,7 +8,7 @@
 		"matcher": ["structures/**/*", "structures/*"],
 		"fileExtensions": [".mcstructure"]
 	},
-	"schema": "file:///data/packages/minecraftBedrock/schema/mcstructure/main.json",
+	"schema": "file:///data/bedrock/schema/mcstructure/main.json",
 	"lightningCache": "mcstructure.json",
 	"feature": {
 		"parts": ["templatePool"]

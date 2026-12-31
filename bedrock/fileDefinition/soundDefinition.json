@@ -8,7 +8,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/soundDefinition/main.json",
+	"schema": "file:///data/bedrock/schema/soundDefinition/main.json",
 	"lightningCache": "soundDefinition.json",
 
 	"highlighterConfiguration": {

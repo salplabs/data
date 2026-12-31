@@ -16,7 +16,7 @@
         ]
     },
     "lightningCache": "atmosphereSettings.json",
-    "schema": "file:///data/packages/minecraftBedrock/schema/atmosphereSettings/main.json",
+    "schema": "file:///data/bedrock/schema/atmosphereSettings/main.json",
     "highlighterConfiguration": {
         "variables": [
             "description",

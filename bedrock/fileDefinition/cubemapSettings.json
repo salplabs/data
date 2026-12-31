@@ -16,7 +16,7 @@
 		]
 	},
 	"lightningCache": "cubemapSettings.json",
-	"schema": "file:///data/packages/minecraftBedrock/schema/cubemapSettings/main.json",
+	"schema": "file:///data/bedrock/schema/cubemapSettings/main.json",
 	"highlighterConfiguration": {
 		"variables": [
 			"description",

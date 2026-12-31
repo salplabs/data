@@ -8,7 +8,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/terrainTexture/main.json",
+	"schema": "file:///data/bedrock/schema/terrainTexture/main.json",
 	"lightningCache": "terrainTexture.json",
 
 	"feature": {

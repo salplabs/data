@@ -8,7 +8,7 @@
 		"fileExtensions": [".json"],
 		"pathContent": ["nineslice_size", "base_size"]
 	},
-	"schema": "file:///data/packages/minecraftBedrock/schema/uiTexture/main.json",
+	"schema": "file:///data/bedrock/schema/uiTexture/main.json",
 	"featureView": {
 		"category": "Textures",
 		"label": "UI Texture Metadata",

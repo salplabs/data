@@ -8,7 +8,7 @@
 			".json"
 		]
 	},
-	"schema": "file:///data/packages/minecraftBedrock/schema/serverSoundDefinition/main.json",
+	"schema": "file:///data/bedrock/schema/serverSoundDefinition/main.json",
 	"highlighterConfiguration": {
 		"typeIdentifiers": [
 			"format_version"

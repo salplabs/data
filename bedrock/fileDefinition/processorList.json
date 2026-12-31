@@ -8,7 +8,7 @@
 		"fileContent": ["minecraft:processor_list"],
 		"fileExtensions": [".json"]
 	},
-	"schema": "file:///data/packages/minecraftBedrock/schema/processorList/main.json",
+	"schema": "file:///data/bedrock/schema/processorList/main.json",
 	"lightningCache": "processorList.json",
 	"documentation": {
 		"baseUrl": "https://learn.microsoft.com/en-us/minecraft/creator/reference/content/worldgenreference/examples/jigsawprocessors?view=minecraft-bedrock-stable",

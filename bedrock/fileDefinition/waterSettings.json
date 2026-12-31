@@ -16,7 +16,7 @@
         ]
     },
     "lightningCache": "waterSettings.json",
-    "schema": "file:///data/packages/minecraftBedrock/schema/waterSettings/main.json",
+    "schema": "file:///data/bedrock/schema/waterSettings/main.json",
     "highlighterConfiguration": {
         "variables": [
             "description",

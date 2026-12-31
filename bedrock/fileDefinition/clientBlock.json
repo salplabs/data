@@ -8,7 +8,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/clientBlock/main.json",
+	"schema": "file:///data/bedrock/schema/clientBlock/main.json",
 	"lightningCache": "clientBlock.json",
 
 

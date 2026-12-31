@@ -6,7 +6,7 @@
 		"nameKey": "tile.{identifier}.name",
 		"skip": ["craftingItemCatalog", "script"]
 	},
-	"molangContext": "molang/contexts.json#/definitions/block",
+	"molangContext": "file:///data/bedrock/schema/molang/contexts.json#/definitions/block",
 	"icon": "mdi-cube-outline",
 	"detect": {
 		"packType": "behaviorPack",
@@ -22,7 +22,7 @@
 		"1.18.10": "1.18.0"
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/block/main.json",
+	"schema": "file:///data/bedrock/schema/block/main.json",
 	"lightningCache": "block.json",
 
 

@@ -24,7 +24,7 @@
 			".json"
 		]
 	},
-	"schema": "file:///data/packages/minecraftBedrock/schema/jigsawStructure/main.json",
+	"schema": "file:///data/bedrock/schema/jigsawStructure/main.json",
 	"lightningCache": "jigsawStructure.json",
 	"documentation": {
 		"baseUrl": "https://learn.microsoft.com/en-us/minecraft/creator/reference/content/worldgenreference/examples/jigsawjigsawstructures?view=minecraft-bedrock-stable",

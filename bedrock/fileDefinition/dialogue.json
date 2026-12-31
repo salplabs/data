@@ -9,7 +9,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/dialogue/main.json",
+	"schema": "file:///data/bedrock/schema/dialogue/main.json",
 	"lightningCache": "dialogue.json",
 
 	"documentation": {

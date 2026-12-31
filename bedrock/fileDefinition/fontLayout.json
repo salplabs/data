@@ -8,7 +8,7 @@
 			".json"
 		]
 	},
-	"schema": "file:///data/packages/minecraftBedrock/schema/fontLayout/main.json",
+	"schema": "file:///data/bedrock/schema/fontLayout/main.json",
 	"featureView": {
 		"category": "Font Layouts",
 		"label": "Font Layout",

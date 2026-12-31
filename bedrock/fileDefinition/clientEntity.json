@@ -1,6 +1,6 @@
 {
 	"id": "clientEntity",
-	"molangContext": "molang/contexts.json#/definitions/clientEntity",
+	"molangContext": "file:///data/bedrock/schema/molang/contexts.json#/definitions/clientEntity",
 	"icon": "mdi-minecraft",
 	"detect": {
 		"packType": "resourcePack",
@@ -10,7 +10,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/clientEntity/main.json",
+	"schema": "file:///data/bedrock/schema/clientEntity/main.json",
 	"lightningCache": "clientEntity.json",
 
 

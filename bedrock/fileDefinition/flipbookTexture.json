@@ -8,7 +8,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/flipbookTexture/main.json",
+	"schema": "file:///data/bedrock/schema/flipbookTexture/main.json",
 	"lightningCache": "flipbookTexture.json",
 
 	"feature": {

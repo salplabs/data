@@ -8,7 +8,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/itemTexture/main.json",
+	"schema": "file:///data/bedrock/schema/itemTexture/main.json",
 	"lightningCache": "itemTexture.json",
 
 	"feature": {

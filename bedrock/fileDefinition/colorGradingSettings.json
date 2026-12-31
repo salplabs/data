@@ -16,7 +16,7 @@
         ]
     },
     "lightningCache": "colorGradingSettings.json",
-    "schema": "file:///data/packages/minecraftBedrock/schema/colorGradingSettings/main.json",
+    "schema": "file:///data/bedrock/schema/colorGradingSettings/main.json",
     "highlighterConfiguration": {
         "variables": [
             "description",

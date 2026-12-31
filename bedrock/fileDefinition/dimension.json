@@ -9,7 +9,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/dimension/main.json",
+	"schema": "file:///data/bedrock/schema/dimension/main.json",
 
 	"documentation": {
 		"baseUrl": "https://docs.microsoft.com/en-us/minecraft/creator/documents/datadrivenoverworldheight",

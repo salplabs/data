@@ -7,7 +7,7 @@
 		"matcher": "item_catalog/crafting_item_catalog.json",
 		"fileExtensions": [".json"]
 	},
-	"schema": "file:///data/packages/minecraftBedrock/schema/craftingItemCatalog/main.json",
+	"schema": "file:///data/bedrock/schema/craftingItemCatalog/main.json",
 	"lightningCache": "craftingItemCatalog.json",
 
 	"highlighterConfiguration": {

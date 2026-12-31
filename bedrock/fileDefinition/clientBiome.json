@@ -8,7 +8,7 @@
 		"fileContent": ["minecraft:client_biome"],
 		"fileExtensions": [".json"]
 	},
-	"schema": "file:///data/packages/minecraftBedrock/schema/clientBiome/main.json",
+	"schema": "file:///data/bedrock/schema/clientBiome/main.json",
 	"lightningCache": "clientBiome.json",
 	"documentation": {
 		"baseUrl": "https://bedrock.dev/docs/beta/Client%20Biomes",

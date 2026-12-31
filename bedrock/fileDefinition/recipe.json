@@ -18,7 +18,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/recipe/main.json",
+	"schema": "file:///data/bedrock/schema/recipe/main.json",
 	"lightningCache": "recipe.json",
 
 	"documentation": {

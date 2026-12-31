@@ -5,7 +5,7 @@
 		"matcher": ["config.json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/projectConfig/main.json",
+	"schema": "file:///data/salp/schema/projectConfig/main.json",
 
 	"documentation": {
 		"baseUrl": "https://github.com/bedrock-oss/project-config-standard",

@@ -9,7 +9,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/volume/main.json",
+	"schema": "file:///data/bedrock/schema/volume/main.json",
 	"lightningCache": "volume.json",
 
 	"documentation": {

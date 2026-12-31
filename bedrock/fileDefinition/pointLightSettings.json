@@ -12,7 +12,7 @@
             ".json"
         ]
     },
-    "schema": "file:///data/packages/minecraftBedrock/schema/pointLightSettings/main.json",
+    "schema": "file:///data/bedrock/schema/pointLightSettings/main.json",
     "highlighterConfiguration": {
         "variables": [
             "colors"

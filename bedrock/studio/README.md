@@ -1,20 +1,9 @@
-# Studio authoring data
+# Studio data
 
-This directory contains Salp's maintained authoring catalogs and starter artwork,
-separate from Minecraft's schemas and runtime reference data. Each studio owns a
-subdirectory: Particle Studio (`particle/`), the settings Create Feature offers
-(`feature/`) and the voxel studio's vanilla block geometry (`voxel/`).
+What the studios of the Salp app offer: Particle Studio (`particle/`), Create Feature (`feature/`) and the block shapes (`voxel/`).
 
-Each data set ships through one channel. The IDE imports the particle and
-feature catalogs and texture URLs from this source directory at build time, so
-the Bedrock bundle leaves them out; rebuild the IDE after catalog changes.
+The app imports `particle/` and `feature/` when it is built, so they aren't in the data file and `salp data dev` doesn't show changes to them. `voxel/` is in the data file.
 
-Each catalog declares a local `$schema` for JSON editor validation/autocomplete
-and a `formatVersion`. Schemas are shipped alongside their catalogs. No catalog
-contains JavaScript expressions or executable source-edit logic.
+Every catalog names its `$schema`, so editors check it, and has a `formatVersion`. Raise that only for a change that Salp's code must follow. Catalogs hold data only, never code.
 
-The voxel catalogs are the exception: the IDE does not import them. The bundle
-carries `studio/voxel/*.json`, and the stateless `vanillaBlockModels` language
-request serves them from it.
-
-See [Particle Studio's editing guide](particle/README.md).
+[How to change Particle Studio's data](particle/README.md).

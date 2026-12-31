@@ -11,7 +11,7 @@
 		"fileContent": ["minecraft:structure_set"],
 		"fileExtensions": [".json"]
 	},
-	"schema": "file:///data/packages/minecraftBedrock/schema/structureSet/main.json",
+	"schema": "file:///data/bedrock/schema/structureSet/main.json",
 	"lightningCache": "structureSet.json",
 	"documentation": {
 		"baseUrl": "https://learn.microsoft.com/en-us/minecraft/creator/reference/content/worldgenreference/examples/jigsawstructuresets?view=minecraft-bedrock-stable",

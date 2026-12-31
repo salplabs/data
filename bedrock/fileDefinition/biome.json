@@ -4,7 +4,7 @@
 		"label": "Biome",
 		"owns": ["biome", "clientBiome"]
 	},
-	"molangContext": "molang/contexts.json#/definitions/worldgen",
+	"molangContext": "file:///data/bedrock/schema/molang/contexts.json#/definitions/worldgen",
 	"icon": "mdi-island",
 	"detect": {
 		"packType": "behaviorPack",
@@ -14,7 +14,7 @@
 		"fileExtensions": [".json"]
 	},
 
-	"schema": "file:///data/packages/minecraftBedrock/schema/biome/main.json",
+	"schema": "file:///data/bedrock/schema/biome/main.json",
 	"lightningCache": "biome.json",
 
 	"documentation": {

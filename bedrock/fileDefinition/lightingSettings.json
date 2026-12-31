@@ -9,7 +9,7 @@
 		"fileExtensions": [".json"]
 	},
 	"lightningCache": "lightingSettings.json",
-	"schema": "file:///data/packages/minecraftBedrock/schema/lightingSettings/main.json",
+	"schema": "file:///data/bedrock/schema/lightingSettings/main.json",
 	"highlighterConfiguration": {
 		"variables": [
 			"description",

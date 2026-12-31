@@ -17,15 +17,10 @@ studio/particle/
     particle-halo.png
 ```
 
-Edit these files directly. They are part of the maintained `bedrock_data`
-source; the IDE consumes them through
-`apps/ide/app/features/particle/particleStudioData.ts`, and the Bedrock data
-bundle leaves them out. Artwork is imported by filename automatically; adding a
-PNG does not require another TypeScript import.
+Artwork is imported by file name; a new PNG needs no code.
 
-The Recipe's sections, their choices and the values they start with are code,
-not data: they live in `packages/editor-particle/src/effect/recipe.ts` beside the
-edits that keep them consistent.
+The Recipe's sections, their choices and their first values are code in Salp:
+`packages/editor-particle/src/effect/recipe.ts`.
 
 Both catalogs use `formatVersion: 1` and a relative `$schema`. Normal edits to
 labels, ordering, artwork or recipe values do not require a version bump. A
@@ -79,11 +74,11 @@ Static PNGs are 8×8. If you change dimensions, frame count or rows, update
 `layout` and all affected artwork together. The catalog test checks dimensions
 and atlas-row bounds.
 
-## Verification
+## Tests
 
-From the repository root:
+In a Salp checkout that uses this folder (see `data.local.json` in
+[Contributing](../../../CONTRIBUTING.md#see-your-changes)):
 
 ```sh
 pnpm -C apps/ide test app/features/particle/particleTemplates.test.ts app/features/particle/particleStudioData.test.ts
-pnpm -C apps/ide typecheck
 ```
