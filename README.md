@@ -37,8 +37,10 @@ You can use the schemas in other tools too. They are JSON Schema draft 7 with so
 
 ## License
 
-[MIT](LICENSE). Salp itself is AGPL-3.0.
+[MIT](LICENSE), except for the texts named below. Salp itself is AGPL-3.0.
 
 Parts of this data come from [`bridge-core/editor-packages`](https://github.com/bridge-core/editor-packages) (base `10e360dc`, some files from `a1e052c1`), which is MIT too: [LICENSE.bridge-core](LICENSE.bridge-core). In `bedrock/` these are parts of `schema/`, `fileDefinition/`, `lightningCache/`, `language/`, `packDefinitions.json`, `formatVersions.json` and `experimentalGameplay.json`; in `salp/`, the file type of `config.json`.
+
+Many descriptions and titles in `bedrock/schema/` come from Microsoft's [Minecraft creator documentation](https://github.com/MicrosoftDocs/minecraft-creator), partly with changes, and are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) instead of MIT: [LICENSE-DOCS](LICENSE-DOCS).
 
 Minecraft is a trademark of Mojang. This repository isn't affiliated with Mojang or Microsoft and doesn't contain any of their files.

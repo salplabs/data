@@ -3,7 +3,7 @@
 	"additionalProperties": false,
 	"type": "object",
 	"title": "Move Towards Home Restriction",
-	"description": "Allows Guardians, Iron Golems and Villagers to move within their pre-defined area that the mob should be restricted to. Other mobs don't have a restriction defined.",
+	"description": "Makes the mob go back to the area it is bound to. Components such as minecraft:home set this area.",
 	"properties": {
 		"priority": { "$ref": "../general/behaviorPriority.json" },
 		"speed_multiplier": {

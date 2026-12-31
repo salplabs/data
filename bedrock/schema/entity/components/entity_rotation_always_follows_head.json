@@ -2,5 +2,5 @@
 	"type": "object",
 	"additionalProperties": false,
 	"properties": {},
-	"description": "Keeps the entity yaw aligned with its head after look goals run."
+	"description": "The entity's body always turns to where its head faces, once its look goals have run."
 }

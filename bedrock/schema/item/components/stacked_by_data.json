@@ -5,7 +5,7 @@
 			"x-salp-requires": { "formatVersion": { "exclusiveMaximum": "1.20.20" } },
 			"additionalProperties": false,
 			"type": "boolean",
-			"description": "Stacked by data aux value or not."
+			"description": "Whether the item's data value (aux value) decides which items stack."
 		},
 		{
 			"x-salp-requires": { "formatVersion": { "minimum": "1.20.20" } },

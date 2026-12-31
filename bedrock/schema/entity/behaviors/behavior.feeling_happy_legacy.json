@@ -2,7 +2,7 @@
     "$schema": "http://json-schema.org/draft-07/schema",
     "additionalProperties": false,
     "title": "Feeling Happy",
-    "description": "Allows this entity to feel happy for a specified duration.",
+    "description": "Makes the entity happy for a limited time.",
     "type": "object",
     "properties": {
         "priority": { "$ref": "../general/behaviorPriority.json" },

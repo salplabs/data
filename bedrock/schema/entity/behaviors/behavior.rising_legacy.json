@@ -2,7 +2,7 @@
     "$schema": "http://json-schema.org/draft-07/schema",
     "additionalProperties": false,
     "title": "Scenting",
-    "description": "Allows this entity to rise for a specified duration.",
+    "description": "Makes the entity rise for a limited time.",
     "type": "object",
     "properties": {
         "priority": { "$ref": "../general/behaviorPriority.json" },
