@@ -10,6 +10,15 @@
 				"format_version": { "enum": ["1.8.0", "1.10.0"] },
 				"debug": { "type": "boolean" }
 			},
+			"propertyNames": {
+				"description": "`name` or `name:parent`. The model has its own bones and those of its parent.",
+				"x-salp-reference": {
+					"kind": "geometry",
+					"key": "identifier",
+					"symbolKey": "parentIdentifier",
+					"unknown": { "never": "The name before the colon is new here, and nothing checks the parent yet." }
+				}
+			},
 			"patternProperties": {
 				"^geometry\\.": {
 					"type": "object",

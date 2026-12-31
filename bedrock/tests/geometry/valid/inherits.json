@@ -1,0 +1,24 @@
+{
+	"format_version": "1.8.0",
+	"geometry.knight": {
+		"texturewidth": 64,
+		"textureheight": 64,
+		"bones": [
+			{
+				"name": "head",
+				"pivot": [0, 24, 0],
+				"cubes": [{ "origin": [-4, 24, -4], "size": [8, 8, 8], "uv": [0, 0] }]
+			}
+		]
+	},
+	"geometry.king:geometry.knight": {
+		"bones": [
+			{
+				"name": "crown",
+				"parent": "head",
+				"pivot": [0, 32, 0],
+				"cubes": [{ "origin": [-4, 32, -4], "size": [8, 2, 8], "uv": [32, 0] }]
+			}
+		]
+	}
+}

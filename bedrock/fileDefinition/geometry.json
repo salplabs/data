@@ -31,6 +31,9 @@
 		]
 	},
 	"packSpiderSeed": false,
+	"feature": {
+		"parts": ["geometry"]
+	},
 	"featureView": {
 		"category": "Models",
 		"label": "Geometry",
