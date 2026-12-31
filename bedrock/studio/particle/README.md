@@ -1,83 +1,37 @@
-# Maintaining Particle Studio data
+# Particle Studio data
 
-## Layout and ownership
+The sprites and starter effects of Particle Studio.
 
-```text
-studio/particle/
-  sprites.json             # Bundled sprites and the shared sprite layout
-  templates.json           # Complete starter effects for the start gallery
-  schemas/
-    sprites.schema.json
-    templates.schema.json
-  textures/
-    particle-atlas.png     # Animated sprites, one row each
-    particle-ember.png
-    particle-bubble.png
-    particle-shard.png
-    particle-halo.png
-```
-
-Artwork is imported by file name; a new PNG needs no code.
-
-The Recipe's sections, their choices and their first values are code in Salp:
-`packages/editor-particle/src/effect/recipe.ts`.
-
-Both catalogs use `formatVersion: 1` and a relative `$schema`. Normal edits to
-labels, ordering, artwork or recipe values do not require a version bump. A
-breaking change to the catalog structure requires a version bump, schema update
-and matching consumer change. The schema IDs identify local schemas; they are
-not network endpoints.
+| File | Holds |
+| --- | --- |
+| `sprites.json` | The sprites to choose from |
+| `templates.json` | The effects in the start gallery |
+| `textures/` | The images of the sprites |
 
 ## Sprites
 
-`sprites.json` lists the sprites the Look section offers and templates use.
-Each has a stable `value`, label, description, icon, tone, swatch, `mode`
-(`static` or `animated`), its PNG and, for animated sprites, a zero-based
-`atlasRow`. `layout` is the shared contract for frame size, frames per row,
-atlas rows and playback rate; it drives thumbnails, PNG validation and the UVs
-written into the particle.
+Each sprite has a name, a description, an image and a `mode`:
 
-Choosing a sprite copies its artwork into the project once. Existing generated
-copies are preserved, so edits made in the Texture Studio survive.
+- **`static`:** the image is one picture of 8×8 pixels.
+- **`animated`:** the sprite is a row of `particle-atlas.png`. `atlasRow` is the number of the row, counted from 0.
+
+The atlas is 64×56 pixels: seven rows with eight pictures of 8×8 pixels each, which play from left to right at 12 pictures per second. `layout` holds these numbers. If you add a row or change a size, change `layout` too.
+
+Keep the background of the images transparent. New images need no code.
+
+Don't change the `value` of a sprite, because templates refer to it. Projects keep their own copy of an image, so a new image doesn't change them.
 
 ## Templates
 
-`templates.json` lists complete starter effects shown in the start gallery.
-Each names a `sprite`, a `material` and the full `components` object (plus
-optional `curves`). `preview` says what the example is attached to and how that
-moves, for effects that need it (an aura, a trail). Applying one replaces the effect's components and curves,
-sets the material and copies the sprite. The identifier, events and other
-description data are kept, and one undo restores the previous effect.
+A template names a `sprite` and a `material`, and holds the `components` of the particle file. `curves` is optional. `preview` says what the effect is attached to and how that moves, such as for a trail.
 
-Write components as they should appear in the particle file. The sprite pass
-adds the billboard `uv` block, so templates leave `uv` out. Template tests apply
-every template and simulate it in the renderer: each must emit particles
-without warnings.
+Leave out `uv` in the billboard component. Salp adds it for the sprite.
 
-## Replacing artwork
+A template replaces the components, curves, material and sprite of an effect. It keeps the identifier and the events.
 
-Open the PNG in a pixel editor and retain alpha. The atlas is 64×56: seven
-rows, each with eight 8×8 frames running left to right at 12 FPS. Row mapping
-is explicit in `sprites[].atlasRow`:
+## Test
 
-| Row | Sprite |
-| --- | --- |
-| 0 | Ball |
-| 1 | Dirt |
-| 2 | Leaves |
-| 3 | Smoke |
-| 4 | Dust |
-| 5 | Sparkle |
-| 6 | Magic |
-
-Static PNGs are 8×8. If you change dimensions, frame count or rows, update
-`layout` and all affected artwork together. The catalog test checks dimensions
-and atlas-row bounds.
-
-## Tests
-
-In a Salp checkout that uses this folder (see `data.local.json` in
-[Contributing](../../../CONTRIBUTING.md#see-your-changes)):
+Run this in a [Salp checkout that uses your data](../../../CONTRIBUTING.md#changes-that-also-need-salp-code). It checks the images and plays every template:
 
 ```sh
 pnpm -C apps/ide test app/features/particle/particleTemplates.test.ts app/features/particle/particleStudioData.test.ts

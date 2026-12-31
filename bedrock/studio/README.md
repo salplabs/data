@@ -1,9 +1,15 @@
 # Studio data
 
-What the studios of the Salp app offer: Particle Studio (`particle/`), Create Feature (`feature/`) and the block shapes (`voxel/`).
+What the studios of the Salp app offer:
 
-The app imports `particle/` and `feature/` when it is built, so they aren't in the data file and `salp data dev` doesn't show changes to them. `voxel/` is in the data file.
+| Folder | Holds | See your change with |
+| --- | --- | --- |
+| `particle/` | [Sprites and templates of Particle Studio](particle/README.md) | A Salp checkout |
+| `feature/` | The settings in **Create Feature** | A Salp checkout |
+| `voxel/` | The shapes of vanilla blocks | `salp data dev` |
 
-Every catalog names its `$schema`, so editors check it, and has a `formatVersion`. Raise that only for a change that Salp's code must follow. Catalogs hold data only, never code.
+`particle/` and `feature/` are built into the app, so you need a [Salp checkout that uses your data](../../CONTRIBUTING.md#changes-that-also-need-salp-code) to see changes to them.
 
-[How to change Particle Studio's data](particle/README.md).
+In `voxel/`, edit only `blockModels.json`. `specialModels.json` is [generated](https://github.com/salplabs/salp/blob/main/docs/catalog-policy.md#block-shapes).
+
+`$schema` in a file lets your editor check it. Raise `formatVersion` only if Salp's code has to change with the file.
