@@ -1,0 +1,14 @@
+{
+	"entity_sounds": {
+		"entities": {
+			"player": {
+				"events": {
+					"hurt": "",
+					"death": {
+						"sound": ""
+					}
+				}
+			}
+		}
+	}
+}

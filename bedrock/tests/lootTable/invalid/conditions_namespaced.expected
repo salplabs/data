@@ -1,0 +1,4 @@
+16:6 error [std/schema/invalid-value] Expected integer, found a string.
+20:6 error [std/schema/invalid-value] Expected boolean, found a number.
+24:6 error [std/schema/invalid-value] Expected string, found a boolean.
+28:6 error [std/schema/invalid-value] Expected number, found a boolean.

@@ -1,0 +1,30 @@
+{
+	"namespace": "example",
+	"root": {
+		"type": "panel"
+	},
+	"bound": {
+		"collection_name": "new_runtime_collection",
+		"bindings": [
+			{
+				"binding_name": "#wishlist_button_visible"
+			},
+			{
+				"binding_name": "#gamerscore_value"
+			},
+			{
+				"binding_name": "#item_id_aux"
+			}
+		]
+	},
+	"enchant": {
+		"collection_name": "#enchant_buttons"
+	},
+	"sized": {
+		"focus_navigation_mode_left": "none",
+		"size": [
+			"100% + 2 px",
+			"50% - 1.5px"
+		]
+	}
+}

@@ -1,0 +1,6 @@
+9:8 error [std/schema/invalid-value] Expected at least 3 items; found 2.
+29:8 error [std/schema/invalid-value] Expected at most 3 items; found 4.
+52:9 error [std/schema/invalid-value] Expected string or number, found a boolean.
+73:9 error [std/schema/missing-property] Missing required property `expression`.
+73:9 error [std/schema/missing-property] Missing required property `version`.
+73:9 error [std/schema/invalid-value] Expected string or number, found an object.

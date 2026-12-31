@@ -1,0 +1,21 @@
+{
+	"format_version": "1.10.0",
+	"particle_effect": {
+		"description": {
+			"identifier": "example:spores",
+			"basic_render_parameters": {
+				"material": "particles_alpha",
+				"texture": "textures/particle/particles"
+			}
+		},
+		"components": {
+			"minecraft:emitter_shape_disc": {
+				"radius": 0.9,
+				"plane_normal": [
+					0,
+					1
+				]
+			}
+		}
+	}
+}

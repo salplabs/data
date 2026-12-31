@@ -1,0 +1,36 @@
+{
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "item",
+					"name": "minecraft:apple",
+					"weight": 1,
+					"functions": []
+				}
+			],
+			"conditions": [
+				{
+					"condition": "has_variant",
+					"value": "zero"
+				},
+				{
+					"condition": "bool_property",
+					"value": 1
+				},
+				{
+					"condition": "entity_killed",
+					"entity_type": false
+				},
+				{
+					"condition": "random_chance",
+					"chance": false
+				},
+				{
+					"condition": "unknown"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,13 @@
+{
+	"type": "minecraftBedrock",
+	"name": "Reef",
+	"namespace": "reef",
+	"authors": [
+		""
+	],
+	"targetVersion": "1.21.0",
+	"packs": {
+		"behaviorPack": "./BP",
+		"resourcePack": "./RP"
+	}
+}

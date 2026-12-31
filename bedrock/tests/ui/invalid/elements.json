@@ -1,0 +1,25 @@
+{
+	"namespace": "example",
+	"boolean": false,
+	"typo": {
+		"typo": true
+	},
+	"bound": {
+		"collection_name": "new_runtime_collection",
+		"bindings": [
+			{
+				"binding_name": false
+			},
+			{
+				"binding_name": "unprefixed_name"
+			}
+		]
+	},
+	"sized": {
+		"focus_nagivation_mode_left": "none",
+		"size": [
+			"not_a_size",
+			1
+		]
+	}
+}

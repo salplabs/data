@@ -1,0 +1,3 @@
+12:7 error [std/schema/invalid-value] Expected integer, found a string.
+19:7 warning [std/schema/unknown-property] Unknown property `typo`.
+25:6 error [std/schema/invalid-value] Expected object, found a boolean.

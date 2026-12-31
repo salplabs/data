@@ -1,0 +1,32 @@
+{
+	"format_version": "1.16.0",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "minecraft:mooshroom"
+		},
+		"components": {
+			"minecraft:interact": {
+				"interactions": [
+					{
+						"particle_on_start": {
+							"particle_type": "smoke"
+						},
+						"vibration": "shear"
+					},
+					{
+						"particle_on_start": {
+							"particle_type": "largeexplode"
+						},
+						"vibration": "shear"
+					},
+					{
+						"particle_on_start": {
+							"particle_type": "minecraft:basic_smoke_particle"
+						},
+						"vibration": "shear"
+					}
+				]
+			}
+		}
+	}
+}

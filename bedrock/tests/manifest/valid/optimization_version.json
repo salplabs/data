@@ -1,0 +1,30 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "Vanilla",
+		"description": "Vanilla",
+		"uuid": "5a3a5c54-3b0f-4b7e-9d3e-6b9a3a1c0d11",
+		"version": [
+			0,
+			0,
+			1
+		],
+		"min_engine_version": [
+			1,
+			13,
+			0
+		],
+		"pack_optimization_version": "0.1.0"
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "0c1d9f6e-52a5-4a55-8a49-7d3d0d1b8f42",
+			"version": [
+				0,
+				0,
+				1
+			]
+		}
+	]
+}

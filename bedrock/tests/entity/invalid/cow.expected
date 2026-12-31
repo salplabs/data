@@ -1,0 +1,4 @@
+10:4 hint [std/entity/unreferenced-component-group] No event of this entity adds or removes component group "example:baby", and no transformation into it adds it.
+16:26 error [std/schema/invalid-value] Expected object or integer, found a string.
+17:4 warning [std/schema/unknown-property] Unknown property `minecraft:movemnt`. Did you mean `minecraft:movement`?
+21:35 error [std/schema/unknown-reference] Expected one of "example:baby"; found "example:calf".

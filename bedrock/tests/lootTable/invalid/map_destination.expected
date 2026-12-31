@@ -1,0 +1,1 @@
+13:8 error [std/schema/invalid-value] Expected one of "ancientcity", "ancient_city" or 35 other candidates; found "not_a_structure".

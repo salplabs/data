@@ -1,0 +1,2 @@
+4:3 error [std/schema/invalid-value] Expected integer, found a boolean.
+5:3 error [std/schema/invalid-value] Expected array, found a boolean.

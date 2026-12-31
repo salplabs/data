@@ -1,0 +1,5 @@
+16:6 error [std/schema/invalid-value] Expected integer, found a string.
+20:6 error [std/schema/invalid-value] Expected boolean, found a number.
+24:6 error [std/schema/invalid-value] Expected string, found a boolean.
+28:6 error [std/schema/invalid-value] Expected number, found a boolean.
+31:6 error [std/schema/invalid-value] Expected one of "biome_has_tag", "minecraft:biome_has_tag" or 32 other candidates; found "unknown".

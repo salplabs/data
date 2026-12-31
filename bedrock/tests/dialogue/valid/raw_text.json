@@ -1,0 +1,72 @@
+{
+	"format_version": "1.17",
+	"minecraft:npc_dialogue": {
+		"scenes": [
+			{
+				"scene_tag": "scene_0",
+				"text": {
+					"rawtext": [
+						{
+							"text": "Go softly, "
+						},
+						{
+							"selector": "@initiator"
+						}
+					]
+				}
+			},
+			{
+				"scene_tag": "scene_1",
+				"text": {
+					"rawtext": [
+						{
+							"text": "Go softly, "
+						},
+						{
+							"score": {
+								"name": "@initiator",
+								"objective": "depth"
+							}
+						}
+					]
+				}
+			},
+			{
+				"scene_tag": "scene_2",
+				"text": {
+					"rawtext": [
+						{
+							"text": "Go softly, "
+						},
+						{
+							"translate": "demo.hello",
+							"with": [
+								"Lull"
+							]
+						}
+					]
+				}
+			},
+			{
+				"scene_tag": "scene_3",
+				"text": {
+					"rawtext": [
+						{
+							"text": "Go softly, "
+						},
+						{
+							"translate": "demo.hello",
+							"with": {
+								"rawtext": [
+									{
+										"selector": "@initiator"
+									}
+								]
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}

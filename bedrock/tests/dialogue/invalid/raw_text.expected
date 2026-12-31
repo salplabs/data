@@ -1,0 +1,3 @@
+13:8 error [std/schema/invalid-value] Expected string, found a number.
+26:8 error [std/schema/missing-property] Missing required property `objective`.
+41:8 warning [std/schema/unknown-property] Unknown property `unknown`.

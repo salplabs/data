@@ -1,0 +1,26 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.example.molang": {
+			"bones": {
+				"root": {
+					"rotation": {
+						"0.5": {
+							"pre": [
+								0,
+								"variable.angle",
+								1
+							],
+							"post": [
+								"math.lerp(this, 1, 0.5)",
+								0,
+								0
+							],
+							"lerp_mode": "catmullrom"
+						}
+					}
+				}
+			}
+		}
+	}
+}

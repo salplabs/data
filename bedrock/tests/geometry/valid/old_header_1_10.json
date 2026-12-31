@@ -1,0 +1,17 @@
+{
+	"format_version": "1.10.0",
+	"geometry.example": {
+		"texturewidth": 64,
+		"textureheight": 64,
+		"bones": [
+			{
+				"name": "root",
+				"pivot": [
+					0,
+					0,
+					0
+				]
+			}
+		]
+	}
+}

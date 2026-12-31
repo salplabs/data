@@ -1,0 +1,74 @@
+{
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "item",
+					"name": "minecraft:apple",
+					"weight": 1,
+					"functions": [
+						{
+							"function": "minecraft:set_count",
+							"count": {
+								"min": false
+							}
+						},
+						{
+							"function": "minecraft:enchant_randomly",
+							"treasure": 1
+						},
+						{
+							"function": "minecraft:set_banner_details",
+							"type": 2
+						},
+						{
+							"function": "minecraft:random_aux_value",
+							"values": {
+								"min": "zero"
+							}
+						},
+						{
+							"function": "minecraft:set_potion",
+							"id": 42
+						},
+						{
+							"function": "minecraft:set_stew_effect",
+							"effects": [
+								{
+									"id": "zero"
+								}
+							]
+						},
+						{
+							"function": "minecraft:set_ominous_bottle_amplifier",
+							"amplifier": {
+								"min": false
+							}
+						},
+						{
+							"function": "minecraft:set_ominous_bottle_amplifier",
+							"amplifier": 5
+						},
+						{
+							"function": "minecraft:set_ominous_bottle_amplifier",
+							"amplifier": {
+								"min": 0,
+								"max": 5
+							}
+						},
+						{
+							"function": "minecraft:set_potion",
+							"id": "not_a_potion"
+						},
+						{
+							"function": "minecraft:set_armor_trim",
+							"material": 0
+						}
+					]
+				}
+			],
+			"conditions": []
+		}
+	]
+}

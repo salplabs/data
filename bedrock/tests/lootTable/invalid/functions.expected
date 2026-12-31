@@ -1,0 +1,13 @@
+14:9 error [std/schema/invalid-value] Expected number, found a boolean.
+19:8 error [std/schema/invalid-value] Expected boolean, found a number.
+23:8 error [std/schema/invalid-value] Expected one of "default", "illager_captain" or 2 other candidates; found 2.
+28:9 error [std/schema/invalid-value] Expected number, found a string.
+33:8 error [std/schema/invalid-value] Expected string, found a number.
+33:8 error [std/schema/invalid-value] Expected one of "water", "mundane" or 45 other candidates; found 42.
+39:10 error [std/schema/invalid-value] Expected integer, found a string.
+46:9 error [std/schema/invalid-value] Expected integer, found a boolean.
+51:8 error [std/schema/invalid-value] Expected a number of at most 4; found 5.
+57:9 error [std/schema/invalid-value] Expected a number of at most 4; found 5.
+62:8 error [std/schema/invalid-value] Expected one of "water", "mundane" or 45 other candidates; found "not_a_potion".
+66:8 error [std/schema/invalid-value] Expected string, found a number.
+69:8 error [std/schema/invalid-value] Expected one of "enchant_book_for_trading", "minecraft:enchant_book_for_trading" or 56 other candidates; found "unknown".

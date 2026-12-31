@@ -1,0 +1,25 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "example:cow",
+			"is_spawnable": true,
+			"is_summonable": true
+		},
+		"component_groups": {
+			"example:baby": {
+				"minecraft:is_baby": {},
+				"minecraft:scale": { "value": 0.5 }
+			}
+		},
+		"components": {
+			"minecraft:health": { "value": 10, "max": 10 },
+			"minecraft:movement": { "value": 0.25 }
+		},
+		"events": {
+			"minecraft:entity_spawned": {
+				"add": { "component_groups": ["example:baby"] }
+			}
+		}
+	}
+}

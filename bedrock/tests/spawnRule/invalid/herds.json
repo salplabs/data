@@ -1,0 +1,30 @@
+{
+	"format_version": "1.17.0",
+	"minecraft:spawn_rules": {
+		"description": {
+			"identifier": "minecraft:tropicalfish",
+			"population_control": "water_animal"
+		},
+		"conditions": [
+			{
+				"minecraft:herd": [
+					{
+						"min_size": "three"
+					}
+				]
+			},
+			{
+				"minecraft:herd": [
+					{
+						"typo": 1
+					}
+				]
+			},
+			{
+				"minecraft:herd": [
+					false
+				]
+			}
+		]
+	}
+}

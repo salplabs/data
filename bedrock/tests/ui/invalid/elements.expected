@@ -1,0 +1,7 @@
+3:2 error [std/schema/invalid-value] Expected object, found a boolean.
+5:3 warning [std/schema/unknown-property] Unknown property `typo`. Did you mean `type`?
+11:5 error [std/schema/invalid-value] Expected string, found a boolean.
+11:5 error [std/schema/invalid-value] Expected one of "#visible", "#text" or 62 other candidates; found false.
+14:5 error [std/schema/invalid-value] "unprefixed_name" is not valid here. Text here must be a binding such as `#name`, a variable such as `$name`, or an expression in parentheses.
+19:3 warning [std/schema/unknown-property] Unknown property `focus_nagivation_mode_left`. Did you mean `focus_navigation_mode_left`?
+21:4 error [std/schema/invalid-value] Expected a string matching `^(fill|default|((\s*(\+|-)+\s*)?\s*\d+(\.\d+)?\s*(c%|px|%(c|y|x|cm|sm)?)\s*){1,})$`; found "not_a_size".

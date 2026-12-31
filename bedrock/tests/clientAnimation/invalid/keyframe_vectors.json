@@ -1,0 +1,89 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.example.two_numbers": {
+			"bones": {
+				"root": {
+					"rotation": {
+						"0.5": {
+							"pre": [
+								0,
+								1
+							],
+							"post": [
+								"math.lerp(this, 1, 0.5)",
+								0,
+								0
+							],
+							"lerp_mode": "catmullrom"
+						}
+					}
+				}
+			}
+		},
+		"animation.example.four_numbers": {
+			"bones": {
+				"root": {
+					"rotation": {
+						"0.5": {
+							"pre": [
+								0,
+								1,
+								2,
+								3
+							],
+							"post": [
+								"math.lerp(this, 1, 0.5)",
+								0,
+								0
+							],
+							"lerp_mode": "catmullrom"
+						}
+					}
+				}
+			}
+		},
+		"animation.example.boolean": {
+			"bones": {
+				"root": {
+					"rotation": {
+						"0.5": {
+							"pre": [
+								false,
+								0,
+								0
+							],
+							"post": [
+								"math.lerp(this, 1, 0.5)",
+								0,
+								0
+							],
+							"lerp_mode": "catmullrom"
+						}
+					}
+				}
+			}
+		},
+		"animation.example.object": {
+			"bones": {
+				"root": {
+					"rotation": {
+						"0.5": {
+							"pre": [
+								{},
+								0,
+								0
+							],
+							"post": [
+								"math.lerp(this, 1, 0.5)",
+								0,
+								0
+							],
+							"lerp_mode": "catmullrom"
+						}
+					}
+				}
+			}
+		}
+	}
+}

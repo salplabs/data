@@ -1,0 +1,73 @@
+{
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "item",
+					"name": "minecraft:apple",
+					"weight": 1,
+					"functions": [
+						{
+							"function": "exploration_map",
+							"destination": "abandoned_camp_dappled_forest"
+						},
+						{
+							"function": "exploration_map",
+							"destination": "abandoned_camp_bamboo_jungle"
+						},
+						{
+							"function": "exploration_map",
+							"destination": "abandoned_camp_cherry_grove"
+						},
+						{
+							"function": "exploration_map",
+							"destination": "abandoned_camp_birch_forest"
+						},
+						{
+							"function": "exploration_map",
+							"destination": "abandoned_camp_flower_forest"
+						},
+						{
+							"function": "exploration_map",
+							"destination": "abandoned_camp_pale_garden"
+						},
+						{
+							"function": "exploration_map",
+							"destination": "abandoned_camp_swampland"
+						},
+						{
+							"function": "exploration_map",
+							"destination": "abandoned_camp_extreme_hills_plus_trees"
+						},
+						{
+							"function": "exploration_map",
+							"destination": "trial_chambers"
+						},
+						{
+							"function": "exploration_map",
+							"destination": "jungle_temple"
+						},
+						{
+							"function": "exploration_map",
+							"destination": "buried_mineshaft"
+						},
+						{
+							"function": "exploration_map",
+							"destination": "buried_ancient_city"
+						},
+						{
+							"function": "exploration_map",
+							"destination": "desert_pyramid"
+						},
+						{
+							"function": "exploration_map",
+							"destination": "warm_ocean_ruins"
+						}
+					]
+				}
+			],
+			"conditions": []
+		}
+	]
+}
