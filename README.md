@@ -15,14 +15,14 @@ The schemas use [keywords of their own](docs/schema-keywords.md), such as `x-sal
 
 | Folder or file | Holds | More |
 | --- | --- | --- |
-| `schema/` | JSON schemas | [Schema keywords](docs/schema-keywords.md) |
+| `schema/` | JSON schemas | [Writing schemas](docs/writing-schemas.md) |
 | `fileDefinition/` | File types and how they belong together | [PackSpider](https://github.com/salplabs/salp/blob/main/docs/pack-spider.md) |
 | `tests/` | Example files for `salp data test` | [Contributing](CONTRIBUTING.md#tests) |
 | `minecraftVersions.json` | The latest stable and preview version the data covers | [New Minecraft version](https://github.com/salplabs/salp/blob/main/docs/catalog-policy.md#new-minecraft-version) |
 | `formatVersions.json` | Every format version, oldest first, up to that preview | |
 | `schema/general/vanilla/`, `vanillaDefinitions.json` | Vanilla names, written by `cargo vanilla-names` in Salp | |
 | `lightningCache/` | Which values Salp indexes | [Lightning cache](https://github.com/salplabs/salp/blob/main/docs/lightning-cache.md) |
-| `referenceKinds.json` | What happens when a name isn't defined | [Names](docs/schema-keywords.md#names-a-bundled-schema-refers-to) |
+| `referenceKinds.json` | What happens when a name isn't defined | [Names](docs/schema-keywords.md#missing-names) |
 | `plainFields.json` | Fields `cargo vanilla-fields` leaves out, and why | [Data policy](https://github.com/salplabs/salp/blob/main/docs/catalog-policy.md#fields-without-a-reference) |
 | `language/mcfunction/` | Commands | [Command arguments](https://github.com/salplabs/salp/blob/main/docs/mcfunction-language.md) |
 | `vanillaMaterials.json` | Vanilla materials of 1.16.201 | [Material files](https://github.com/salplabs/salp/blob/main/docs/material-files.md) |

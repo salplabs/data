@@ -10,11 +10,15 @@ salp data dev
 
 It checks the data and rebuilds it whenever you save. A mistake is printed with its file and line, and the last working data stays in use. The command prints how to open Salp with your data:
 
-- **Web app:** open the printed link. The page reloads after every change.
+- **Web app:** open the printed link in Chrome or Firefox, and allow it to reach your local network if it asks. The page reloads after every change.
 - **VS Code:** set `salp.dataPath` to the printed file. Only the language server restarts.
 - **Desktop app:** start it with the printed `SALP_BEDROCK_DATA`, and restart it after a change.
 
 To build Salp itself with your data, put `{ "path": "../data" }` into `data.local.json` in your Salp checkout and run `cargo bedrock-data`.
+
+## Schemas
+
+[Writing schemas](docs/writing-schemas.md) says how to add, limit and remove members. [Schema keywords](docs/schema-keywords.md) lists the `x-salp-*` keywords.
 
 ## Tests
 

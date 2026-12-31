@@ -1,65 +1,101 @@
 # Schema keywords
 
-The schemas in this repository are normal JSON Schema files with a few keywords of their own. The keywords describe what plain JSON Schema can't, such as "the name of an entity in this project". [Salp](https://github.com/salplabs/salp) reads them. Other tools can ignore them, or support them as described here.
+The schemas in this repository are JSON Schema (draft 7), so any tool that reads JSON Schema can use them. A plain schema can say that a field is a string. It can't say that the string must be the name of an entity in your project. For that, these schemas have extra keywords that start with `x-salp-`.
 
-| Keyword | Use it to |
+This page is for you if you change the schemas, or if you want your own tool to understand the keywords. A tool that doesn't know them can ignore them: it still checks everything else.
+
+## An example
+
+An add-on has an entity file and a file that mentions the entity:
+
+```json
+{ "description": { "identifier": "reef:turtle" } }
+```
+
+```json
+{ "entity_type": "reef:turtle" }
+```
+
+The schema of the first file **collects** the name:
+
+```json
+"identifier": {
+  "type": "string",
+  "x-salp-index": { "key": "identifier" }
+}
+```
+
+The schema of the second file **refers to** it:
+
+```json
+"entity_type": {
+  "type": "string",
+  "x-salp-reference": { "kind": "entity", "key": "identifier" }
+}
+```
+
+An editor can now suggest `reef:turtle` in the second file, jump from there to the entity, and rename both together.
+
+`entity` is a **file type**: the `id` of a file in `bedrock/fileDefinition/`. `identifier` is a **key**: a label for one kind of name in files of that type. Most keywords below use these two terms.
+
+## All keywords
+
+| Keyword | What it says |
 | --- | --- |
-| [`x-salp-index`](#collect-names) | Collect a name that others can refer to |
-| [`x-salp-reference`](#refer-to-names-and-files) | Refer to a collected name or a file |
-| [`x-salp-completion`](#suggest-values) | Suggest a value without checking it |
-| [`x-salp-requires`](#requirements-and-format-versions) | Require a Minecraft version, a format version or an experiment |
-| [`x-salp-version`](#the-format_version-field) | List the allowed format versions |
-| [`x-salp-namespace`](#vanilla-names-with-a-namespace) | Allow `minecraft:` in front of a list of names |
-| [`x-salp-removed`](#deprecated-and-removed) | Report something that Minecraft no longer accepts |
-| [`x-salp-embedded-language`](#molang) | Set up Molang or commands inside a string |
+| [`x-salp-index`](#x-salp-index) | This value is a name that others can refer to |
+| [`x-salp-reference`](#x-salp-reference) | This value is such a name, or the path of a file |
+| [`x-salp-completion`](#x-salp-completion) | Suggest this value, but allow others |
+| [`x-salp-requires`](#x-salp-requires) | This only works in some versions of Minecraft or with an experiment |
+| [`x-salp-version`](#x-salp-version) | These format versions are allowed |
+| [`x-salp-removed`](#x-salp-removed) | Minecraft no longer accepts this |
+| [`x-salp-namespace`](#x-salp-namespace) | These names can have `minecraft:` in front |
+| [`x-salp-embedded-language`](#x-salp-embedded-language) | This string holds Molang or a command |
 
-Salp rejects keywords and options it doesn't know. `salp data dev` checks a schema whenever you save it.
+The schemas also use some keywords that VS Code knows: `doNotSuggest`, `deprecationMessage`, `markdownDescription`, `enumDescriptions`, `defaultSnippets` and [`patternErrorMessage`](writing-schemas.md#patterns).
 
-## Paths
+`$ref` takes a path relative to its file. It can also be a URL, where `file:///data/` stands for this repository: `file:///data/bedrock/schema/entity/main.json` is `bedrock/schema/entity/main.json`.
 
-`$ref` takes a path relative to the file, or a URL: `file:///data/` stands for this repository, so `file:///data/bedrock/schema/entity/main.json` is `bedrock/schema/entity/main.json`.
-
-A `$ref` in `bedrock/` may lead to `salp/`. One in `salp/` stays in `salp/`.
-
-## Collect names
+## `x-salp-index`
 
 ```json
 { "type": "string", "x-salp-index": { "key": "identifier" } }
 ```
 
-This stores the value under the key `identifier` of its file type. Set `kind` to store it for another file type. For names of properties, put it in `propertyNames`.
+Collects the value under `key`, for the file type of the file it is in. Set `kind` to collect it for another file type. If the names are property names, put the keyword into `propertyNames`.
 
-Most names are collected by the [lightning cache](https://github.com/salplabs/salp/blob/main/docs/lightning-cache.md) instead, which can read other languages too.
+Only few schemas need it. Most names are collected by the files in `bedrock/lightningCache/`, which can also read scripts and other languages. [How they work](https://github.com/salplabs/salp/blob/main/docs/lightning-cache.md)
 
-## Refer to names and files
+## `x-salp-reference`
 
 ```json
 { "type": "string", "x-salp-reference": { "kind": "entity", "key": "identifier" } }
 ```
 
-This gives the field suggestions, go-to-definition, rename and hover. `kind` is a file type and `key` is a key that is collected from it. To allow several kinds, put several references in an `anyOf`.
+The value is a name that is collected under `key` in files of the type `kind`. If several kinds are possible, put one reference for each into an `anyOf`.
 
 | Option | Meaning |
 | --- | --- |
-| `scope` | Where to look: `project` (default), `document` for the open file, a pack such as `resourcePack`, or `pack` for the `texts` folder beside the file |
+| `scope` | Where to look: `project` (default), `document` for only this file, a pack such as `resourcePack`, or `pack` for the `texts` folder beside the file |
 | `prefix` | Text to put in front of suggestions |
 | `transform: "shortName"` | Suggest only the last part of the name |
-| `output: "properties"` | Suggest the names as property names |
-| `symbolKey` | The key under which this value itself is collected, so that rename treats both as one name |
+| `output: "properties"` | The names are property names of this object |
+| `symbolKey` | The key under which this value is itself collected, so that a rename changes both |
 | `provider` | Use names that Salp works out: `recipeKeys`, `entityProperties` or `customComponents` |
-| `check` | Report a missing name. See below |
+| `owner`, `usedBy` | [Look only in the file that the name belongs to](#names-that-belong-to-something) |
+| `path` | [Refer to a file](#files) instead of a name |
+| `check`, `unknown` | [What a missing name means](#missing-names) |
 
-### Names that belong to an owner
+### Names that belong to something
 
-An entity's event exists only in that entity. `owner` points to the field that names the entity, relative to this one:
+Two entities can have an event with the same name. `owner` says where this file names the entity, so that only its events count:
 
 ```json
 { "x-salp-reference": { "kind": "entity", "key": "event", "owner": "1/entity_type" } }
 ```
 
-The number says how many levels to go up, and `1` is the object around this field. The field can also be in a `description` there: `4/description/identifier`.
+The path starts with how many levels to go up. `1` is the object that holds this field, so `1/entity_type` is the field `entity_type` next to it. `4/description/identifier` goes up four levels and then down again.
 
-Some files don't say who uses them, such as animation controllers. `usedBy` finds the users instead:
+Some files don't say what they belong to. An animation controller doesn't name the entities that use it, for example. `usedBy` finds them the other way round:
 
 ```json
 {
@@ -75,11 +111,9 @@ Some files don't say who uses them, such as animation controllers. `usedBy` find
 }
 ```
 
-Read it as: find the client entities and attachables that use this animation controller, then look for the locator in their geometries. Salp warns when some of the users don't have the name. It reports nothing if it doesn't know any user.
+This field names a locator. Salp takes all client entities and attachables that use this animation controller, and looks for the locator in the geometries they use. It warns if some of them don't have it, and stays quiet if nothing uses the controller.
 
 ### Files
-
-`path` refers to a file in a pack:
 
 ```json
 {
@@ -96,35 +130,41 @@ Read it as: find the client entities and attachables that use this animation con
 }
 ```
 
-`output` says how the file is written: `relative` to `directory` (default), `packRelative` with the directory, `name`, `structureIdentifier`, or `properties` for property names. Leave out `pack` to search all packs.
+This is the path of a texture, written without its extension: `textures/entity/turtle`. Leave out `pack` to look in all packs. `output` says how the path is written:
+
+| `output` | `RP/textures/entity/turtle.png` is written as |
+| --- | --- |
+| `relative` (default) | `entity/turtle`, starting in `directory` |
+| `packRelative` | `textures/entity/turtle`, starting in the pack |
+| `name` | `turtle` |
+| `structureIdentifier` | The way commands name a structure file |
+| `properties` | The paths are property names of this object |
 
 ### Missing names
 
-| `check` | A name that nothing defines |
+`check` says what it means if nothing defines the name:
+
+| `check` | A missing name |
 | --- | --- |
 | not set | is fine |
-| `declared` | is a warning. Use it when a script, a player or another add-on could define the name |
+| `declared` | is a warning, because a script, a player or another add-on could define it |
 | `exists` | is an error |
 
-Schemas in extensions set `check` themselves. Salp's own schemas must not: see the next section.
-
-Salp only reports a missing name when it knows all of them. In the editor, before a build, it stays quiet if a generator or another source could still add the name. Users can list names from elsewhere in `salp.check.definedElsewhere`.
-
-### Names a bundled schema refers to
-
-`bedrock/referenceKinds.json` decides for each kind of name what a missing one means. Salp turns this into `check` when it packs the data:
+Extensions write `check` into their schemas. The schemas in this repository don't: `bedrock/referenceKinds.json` decides it for each kind of name, and gives a reason:
 
 | Setting | A missing name |
 | --- | --- |
 | `"report"` | is an error. The schema must also list the vanilla names |
 | `{ "reportWithoutVanilla": "why" }` | is an error, although there is no list of vanilla names |
 | `{ "undeclared": "why" }` | is a warning |
-| `{ "unchecked": "why" }` | is fine for now. We would like to check it |
+| `{ "unchecked": "why" }` | is fine for now, but should be checked one day |
 | `{ "never": "why" }` | is fine and always will be |
 
-A single field can be less strict than its kind with `"unknown": { "never": "why" }` in its reference. Names that are checked must also be in one of the `declare` groups, which are the lists users can fill in `definedElsewhere`.
+A single field can be less strict than its kind: add `"unknown": { "never": "why" }` to its reference. Checked names also need a place in one of the `declare` groups of that file. Users add names from outside their project to these groups in `salp.check.definedElsewhere`.
 
-## Suggest values
+Salp only reports a missing name if it can know all names. While you edit, it stays quiet if a generator could still add the name.
+
+## `x-salp-completion`
 
 ```json
 {
@@ -136,9 +176,9 @@ A single field can be less strict than its kind with `"unknown": { "never": "why
 }
 ```
 
-This suggests a name from the project's namespace and the file name. Other sources are `uuid` and `formatVersions`. To suggest names or files from the project, use a reference.
+Suggests a value, but allows any other. This one puts the project's namespace and the file name together: `reef:turtle` in `turtle.json`. The other sources are `uuid` and `formatVersions`. To suggest names or files of the project, use [`x-salp-reference`](#x-salp-reference).
 
-## Requirements and format versions
+## `x-salp-requires`
 
 ```json
 {
@@ -150,76 +190,34 @@ This suggests a name from the project's namespace and the file name. Other sourc
 }
 ```
 
-A field whose requirements aren't met isn't suggested and is an error when used. The options are:
+The rest of the schema only holds if all requirements are met. Otherwise the field isn't suggested, and using it is an error.
 
-- `targetVersion`: the Minecraft version the project is made for.
-- `experimentalGameplay`: experiments the project turned on.
-- `bdsProject`: whether the project is for a dedicated server.
-- `formatVersion`: the `format_version` of the file, with `minimum`, `maximum` or `exclusiveMaximum`. Use `"beta"` for `"format_version": "beta"`, or add `"includeBeta": true` to a range.
+| Requirement | Meaning |
+| --- | --- |
+| `targetVersion` | The Minecraft version that the project is made for |
+| `formatVersion` | The `format_version` of the file: `minimum`, `maximum` or `exclusiveMaximum`. `"beta"` stands for `"format_version": "beta"`, and `"includeBeta": true` adds it to a range |
+| `experimentalGameplay` | Experiments that the project turned on |
+| `bdsProject` | Whether the project is for a dedicated server |
 
-How to write it depends on the object:
+[How to limit a member](writing-schemas.md#limit-a-member-to-some-versions)
 
-- **The object allows only listed members** (`additionalProperties: false`): put the requirement on the member.
-- **The object allows any member**, such as a list of components: use `if`. Otherwise the member is an error in older files that simply don't know it.
-
-  ```json
-  {
-    "minecraft:kinetic_weapon": {
-      "if": { "x-salp-requires": { "formatVersion": { "minimum": "1.21.130" } } },
-      "then": { "$ref": "./kinetic_weapon.json" }
-    }
-  }
-  ```
-
-- **The member changed between versions:** add the older one in `else`. Start with the newest version.
-
-To limit one value of a list, put it in its own `anyOf` branch with `const`.
-
-### The `format_version` field
+## `x-salp-version`
 
 ```json
 { "x-salp-version": { "minimum": "1.16.200", "maximum": "1.16.210" } }
 ```
 
-This allows all known versions in the range. Add `"target": true` to leave out versions newer than the project's Minecraft version.
+For the `format_version` field: allows every version of `bedrock/formatVersions.json` in this range. `"target": true` leaves out versions that are newer than the project's Minecraft version.
 
-## Deprecated and removed
-
-- `deprecationMessage` gives a warning. Minecraft still accepts the value.
-- `"x-salp-removed": true` with a `deprecationMessage` gives an error. Combine it with the `formatVersion` from which Minecraft rejects the value.
-
-Take that version from the server's content log ("this component was found in the input, but is not present in the Schema"), not from the changelog. Many things keep working long after they are deprecated.
-
-## Unknown members
-
-Salp warns about every member that no schema lists. A schema doesn't have to ask for it. The warning is off for an object that has `propertyNames`, `patternProperties`, an `additionalProperties` other than `false`, or a reference with `output: "properties"`. Names with a namespace other than `minecraft` are never reported.
-
-When you add or limit a member:
-
-- **Mojang's packs use it, but nobody documents it:** add it with `"doNotSuggest": true`.
-- **Only Mojang's published JSON schemas list it:** do the same and leave out its type and version. Those schemas have been wrong before.
-- **A Mojang file uses it below your `minimum`:** the limit is wrong. Remove it.
-- **The changelog says which release added it:** use `targetVersion`. It says nothing about the format version.
-- **It is in the wrong place:** set the member to `false`. If the version is the problem, use `x-salp-removed`, which gives a better message.
-
-## Pattern messages
-
-`patternErrorMessage` replaces the error for a `pattern`:
+## `x-salp-removed`
 
 ```json
-{
-  "propertyNames": {
-    "pattern": "^animation\\..+$",
-    "patternErrorMessage": "Start the name with `animation.`, such as `animation.player.walk`."
-  }
-}
+{ "x-salp-removed": true, "deprecationMessage": "Use `minecraft:block_climber` instead." }
 ```
 
-Say what to write instead, in a full sentence. If different branches allow different patterns, name all allowed forms in the first branch's message.
+Using this is an error with that message. Combine it with the `formatVersion` from which Minecraft rejects the value. With only a `deprecationMessage`, it is a warning, because Minecraft still accepts the value.
 
-Validation ignores keywords beside a `$ref`, so put both in an `allOf`. Lookaheads don't work, except at the start to exclude a fixed text: `^(?!minecraft:)`.
-
-## Vanilla names with a namespace
+## `x-salp-namespace`
 
 ```json
 {
@@ -228,11 +226,15 @@ Validation ignores keywords beside a `$ref`, so put both in an `allOf`. Lookahea
 }
 ```
 
-This allows `set_count` and `minecraft:set_count`. Without `optional`, only the form with `minecraft:` is allowed.
+Allows `set_count` and `minecraft:set_count`. Without `optional`, only `minecraft:set_count` is allowed.
 
-## Molang
+## `x-salp-embedded-language`
 
-`"contentMediaType": "text/x-molang"` marks a string as Molang. Which queries work depends on where the string is. Use a profile from `bedrock/schema/molang/contexts.json` with `$ref`, or add one there. The file type's `molangContext` is the default for its strings.
+`"contentMediaType": "text/x-molang"` says that a string holds Molang, and `text/x-mcfunction` that it holds a command. `x-salp-embedded-language` adds the details.
+
+### Molang
+
+Which queries work depends on where the string is. The profiles in `bedrock/schema/molang/contexts.json` describe the places: use one with `$ref`, or add one there. For strings without a profile, the `molangContext` of the file type counts.
 
 | Option | Meaning |
 | --- | --- |
@@ -244,7 +246,7 @@ This allows `set_count` and `minecraft:set_count`. Without `optional`, only the 
 
 The queries themselves are listed [in Salp](https://github.com/salplabs/salp/blob/main/crates/molang/data/molang_signatures.txt).
 
-## Commands in scripts
+### Commands in scripts
 
 Scripts have no schema. `bedrock/fileDefinition/script.json` lists which strings hold commands:
 
