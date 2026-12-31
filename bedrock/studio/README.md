@@ -54,6 +54,6 @@ Blocks that look alike share a shape. `like` takes the boxes and textures of ano
 "rose_bush_top": { "like": "cross", "textures": { "*": "textures/blocks/double_plant_rose_top" } }
 ```
 
-Some shapes have no textures, such as signs and fence gates. Salp picks those by the block's wood or color. The names of shapes and textures are used in Salp's code, so you can't rename them here alone.
+Some shapes have no textures, such as signs, doors and candles. Salp picks those by the block's wood, color or state. The names of shapes and textures are used in Salp's code, so you can't rename them here alone.
 
-The entries at the top with `bones` are [Bedrock geometry](https://learn.microsoft.com/en-us/minecraft/creator/reference/content/schemasreference/schemas/minecraftschema_geometry_1.12.0). Use shapes for new blocks.
+The four entries with `bones`, such as `minecraft:geometry.full_block`, are shapes that the game offers to custom blocks. They are written as [Bedrock geometry](https://learn.microsoft.com/en-us/minecraft/creator/reference/content/schemasreference/schemas/minecraftschema_geometry_1.12.0). Don't add more of them.
