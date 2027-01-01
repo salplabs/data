@@ -39,7 +39,7 @@
 		"query.current_squish_value",
 		"query.day",
 		"query.death_ticks",
-		"query.debug_ouptut",
+		"query.debug_output",
 		"query.delta_time",
 		"query.distance_from_camera",
 		"query.effect_emitter_count",
