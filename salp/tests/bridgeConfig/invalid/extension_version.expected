@@ -1,0 +1,1 @@
+4:28 error [std/schema/invalid-value] Expected a string matching `^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$`; found "^1.0.0".
