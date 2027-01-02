@@ -9,6 +9,7 @@
 		"math.atan2",
 		"math.ceil",
 		"math.clamp",
+		"math.copy_sign",
 		"math.cos",
 		"math.die_roll",
 		"math.die_roll_integer",
@@ -26,6 +27,7 @@
 		"math.random",
 		"math.random_integer",
 		"math.round",
+		"math.sign",
 		"math.sin",
 		"math.sqrt",
 		"math.trunc"

@@ -1,0 +1,28 @@
+{
+	"format_version": "1.10.0",
+	"particle_effect": {
+		"description": {
+			"identifier": "example:molang_math_and_versioned",
+			"basic_render_parameters": {
+				"material": "particles_alpha",
+				"texture": "textures/particle/particles"
+			}
+		},
+		"components": {
+			"minecraft:emitter_lifetime_once": {
+				"active_time": {
+					"expression": "math.ease_in_out_quad(0, 1, 0.5)",
+					"version": 13
+				}
+			},
+			"minecraft:particle_appearance_tinting": {
+				"color": [
+					"math.abs(math.sign(variable.particle_age))",
+					"math.abs(math.copy_sign(0.5, -1))",
+					"math.lerprotate(0, 90, 0.5) / 90",
+					1
+				]
+			}
+		}
+	}
+}
