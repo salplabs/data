@@ -1,0 +1,5 @@
+{
+	"name": "Ember",
+	"packs": { "behaviorPack": "./BP" },
+	"salp": { "extensions": { "blockbench": "^1.0.0" } }
+}

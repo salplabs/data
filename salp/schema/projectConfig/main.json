@@ -196,6 +196,17 @@
 			"type": "object",
 			"additionalProperties": false,
 			"properties": {
+				"extensions": {
+					"description": "The extensions the project needs, each with its exact version. Salp installs them from the registry.",
+					"type": "object",
+					"propertyNames": {
+						"pattern": "^[a-z][a-z0-9-]{1,63}$"
+					},
+					"additionalProperties": {
+						"type": "string",
+						"pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)$"
+					}
+				},
 				"build": {
 					"description": "How your files are processed.",
 					"type": "object",
